@@ -1,0 +1,53 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Netflix | Portfolio review</title>
+<style>
+*{box-sizing:border-box}body{background:#101218;color:#fafafa;font:15px Arial;margin:auto;max-width:1230px;padding:32px}header,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}b{color:#ff5965;letter-spacing:2px;font-size:13px}h1{font-size:clamp(28px,4vw,46px);margin:12px 0}p,small{color:#bec5d2;line-height:1.55}select,button,input{border:1px solid #45495a;background:#1b1f2a;color:white;border-radius:7px;padding:11px;max-width:100%;font:inherit}button{cursor:pointer}button:hover,button:focus{background:#ac1835}section,.cards{display:grid;gap:16px;margin:20px 0;grid-template-columns:1fr 1fr}.cards{grid-template-columns:repeat(4,1fr)}article{padding:22px;background:#1c202b;border-radius:12px;min-width:0}strong{display:block;font-size:30px;margin-top:8px}h2{font-size:19px;margin:0 0 10px}.row{margin-top:15px;flex-wrap:nowrap;font-size:14px}.row span{width:32%;overflow-wrap:anywhere}.row em{width:45%;font-style:normal;display:flex}.row i{height:12px;border-radius:2px;background:#ff5869}.row i+i{background:#67dacb}a{color:#6edacb}.note{border-left:3px solid #ff5869;padding-left:14px}#list button{display:block;width:100%;text-align:left;margin:5px 0}#list,#matches{overflow-wrap:anywhere}input{width:100%}
+@media(max-width:780px){section{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}body{padding:14px}article{padding:14px}}
+</style>
+<header><b>NETFLIX &nbsp; / &nbsp; CATALOGUE STUDY</b><small>Historical snapshot &nbsp; · &nbsp; 25 Sep 2021 &nbsp; / &nbsp; Independent analysis</small></header>
+<h1>What changed in the catalogue?</h1>
+<p class=note>Through 25 September, additions rose 9.9% in 2021 versus 2020. TV shows contributed 86 of the 135 extra titles. &nbsp; <a href="#similar">Explore similar titles ↓</a></p>
+<nav><select aria-label="Format" id=kind></select><select aria-label="Country" id=country></select><select aria-label="Genre" id=genre></select><select aria-label="Year" id=yr></select><button id=reset>Reset</button></nav>
+<div class=cards id=cards></div>
+<section><article><h2>Recorded additions</h2><small><span style="color:#ff5869">● Movies</span> &nbsp; <span style="color:#67dacb">● TV shows</span> &nbsp; · &nbsp; * Partial year</small><div id=trend></div></article>
+<article><h2>Production countries</h2><small>Each listed country gets one credit per title.</small><div id=geo></div></article>
+<article><h2>Genre tags</h2><small>Titles can appear under multiple tags.</small><div id=tags></div></article>
+<article><h2>Maturity classifications</h2><small>Age guidance for the selected titles.</small><div id=ratings></div></article></section>
+<p>Annual bars exclude undated titles. Country rankings include co-production partners of the selected country. The opening comparison always uses the unfiltered snapshot.</p>
+<section id=similar><article><h2>Find a title</h2><small>Search across all titles. Choose a seed to compare plot descriptions.</small><input aria-label="Title search" id=query value="Money Heist"><div id=list></div></article><article><h2 id=seed></h2><small>Five closest synopses by cosine similarity. Scores measure shared language.</small><div id=matches></div></article></section>
+<script>
+const [data,links]=PAYLOAD, el=id=>document.getElementById(id), fmt=n=>n.toLocaleString('en-US');
+const filters=['kind','country','genre','yr'];
+filters.forEach((id,i)=>{
+ let sel=el(id);sel.add(new Option(['All formats','All countries','All genres','All years'][i],''));
+ let options=[...new Set(data.flatMap(r=>r[i]))].sort();
+ if(i===3)options.reverse();options.forEach(v=>sel.add(new Option(v,v)));sel.onchange=draw;
+});
+function bars(id,rows){
+ let box=el(id);box.replaceChildren();let max=Math.max(...rows.map(r=>r[1]+(r[2]||0)));
+ if(!rows.length)box.textContent='No matching records';
+ for(let [label,a,b=0] of rows){
+ let row=document.createElement('div');row.className='row';row.innerHTML='<span></span><em><i></i><i></i></em>';
+ row.firstChild.textContent=label;row.title=b?a+' movies, '+b+' series':String(a);
+ [...row.querySelectorAll('i')].forEach((s,i)=>s.style.width=100*[a,b][i]/max+'%');
+ row.append(fmt(a+b));box.append(row)}
+}
+function draw(){
+ let rows=data.filter(r=>filters.every((id,i)=>!el(id).value||[r[i]].flat().includes(el(id).value)));
+ let n=rows.length,m=rows.filter(r=>r[0]=='Movie').length;
+ el('cards').innerHTML=['Titles','Movies','TV shows','Missing date'].map((x,i)=>'<article><small>'+x+'</small><strong>'+fmt([n,m,n-m,rows.filter(r=>r[3]=='Undated').length][i])+'</strong></article>').join('');
+ for(let [id,i] of [['geo',1],['tags',2],['ratings',4]]){
+ let counts=new Map;for(let v of rows.flatMap(r=>r[i]))counts.set(v,(counts.get(v)||0)+1);
+ bars(id,[...counts].sort((a,b)=>b[1]-a[1]).slice(0,8))}
+ let years={};for(let r of rows)if(r[3]!='Undated'){let y=+r[3]<2015?'2008–14':r[3]+(r[3]=='2021'?'*':'');(years[y]??=[0,0])[+(r[0]!='Movie')]++}
+ bars('trend',Object.keys(years).sort().map(y=>[y,...years[y]]))
+}
+el('reset').onclick=()=>{filters.forEach(id=>el(id).selectedIndex=0);draw()};draw();
+function show(i){
+ el('seed').textContent=data[i][5];el('matches').replaceChildren();
+ for(let [j,s] of links[i]){let p=document.createElement('p');p.textContent=data[j][5]+' · '+s.toFixed(3)+' — '+data[j][2].join(', ');el('matches').append(p)}
+}
+el('query').oninput=()=>{
+ el('list').replaceChildren();el('matches').replaceChildren();el('seed').textContent='No results';
+ let found=0;data.some((r,i)=>{if(r[5].toLowerCase().includes(el('query').value.toLowerCase())){
+ let b=document.createElement('button');b.textContent=r[5];b.onclick=()=>show(i);el('list').append(b);if(!found++)show(i)}return found>=8})};el('query').oninput();
+</script></html>
