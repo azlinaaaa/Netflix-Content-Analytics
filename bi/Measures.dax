@@ -1,0 +1,11 @@
+Titles Count = DISTINCTCOUNT(Titles[show_id])
+
+Movie Share = DIVIDE(CALCULATE([Titles Count], KEEPFILTERS(Titles[kind]="Movie")), [Titles Count])
+
+Dated Titles = CALCULATE([Titles Count], Titles[added_on] <> BLANK())
+
+Participating Titles = DISTINCTCOUNT(Countries[show_id])
+
+Allocated Titles = SUM(Countries[weight])
+
+Comparable Additions = CALCULATE([Titles Count], FILTER(Titles, NOT ISBLANK(Titles[added_on]) && Titles[added_on] <= DATE(Titles[added_year],9,25)))
