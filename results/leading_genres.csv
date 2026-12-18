@@ -1,0 +1,419 @@
+country,genre,titles_count,position_no
+Afghanistan,Documentaries,1,1
+Afghanistan,International Movies,1,1
+Albania,Dramas,1,1
+Albania,International Movies,1,1
+Algeria,Dramas,3,1
+Algeria,International Movies,3,1
+Algeria,Classic Movies,1,2
+Algeria,Independent Movies,1,2
+Angola,Action & Adventure,1,1
+Angola,International Movies,1,1
+Argentina,International Movies,58,1
+Argentina,Dramas,35,2
+Argentina,Spanish-Language TV Shows,18,3
+Armenia,Documentaries,1,1
+Armenia,International Movies,1,1
+Australia,Dramas,38,1
+Australia,International TV Shows,31,2
+Australia,International Movies,30,3
+Austria,International Movies,9,1
+Austria,Dramas,6,2
+Austria,Independent Movies,4,3
+Azerbaijan,International TV Shows,1,1
+Azerbaijan,Romantic TV Shows,1,1
+Azerbaijan,TV Dramas,1,1
+Bahamas,Action & Adventure,1,1
+Bangladesh,Dramas,4,1
+Bangladesh,Independent Movies,4,1
+Bangladesh,International Movies,3,2
+Bangladesh,Comedies,1,3
+Belarus,British TV Shows,1,1
+Belarus,Kids' TV,1,1
+Belarus,TV Comedies,1,1
+Belgium,International Movies,58,1
+Belgium,Dramas,44,2
+Belgium,Comedies,20,3
+Bermuda,Documentaries,1,1
+Botswana,Documentaries,1,1
+Brazil,International Movies,43,1
+Brazil,Dramas,26,2
+Brazil,International TV Shows,26,2
+Brazil,Comedies,20,3
+Bulgaria,Action & Adventure,5,1
+Bulgaria,International Movies,4,2
+Bulgaria,Thrillers,3,3
+Burkina Faso,Dramas,1,1
+Burkina Faso,Independent Movies,1,1
+Burkina Faso,International Movies,1,1
+Cambodia,Dramas,3,1
+Cambodia,International Movies,3,1
+Cambodia,Action & Adventure,2,2
+Cambodia,Comedies,2,2
+Cambodia,Children & Family Movies,1,3
+Cambodia,Sci-Fi & Fantasy,1,3
+Cameroon,Dramas,1,1
+Cameroon,International Movies,1,1
+Canada,Comedies,94,1
+Canada,Dramas,82,2
+Canada,Children & Family Movies,80,3
+Cayman Islands,Children & Family Movies,2,1
+Cayman Islands,Comedies,2,1
+Chile,International Movies,17,1
+Chile,Dramas,12,2
+Chile,Independent Movies,8,3
+China,International Movies,71,1
+China,Action & Adventure,63,2
+China,International TV Shows,40,3
+Colombia,International TV Shows,31,1
+Colombia,Spanish-Language TV Shows,30,2
+Colombia,Crime TV Shows,18,3
+Croatia,Dramas,2,1
+Croatia,Independent Movies,2,1
+Croatia,International Movies,2,1
+Croatia,Comedies,1,2
+Croatia,International TV Shows,1,2
+Croatia,TV Dramas,1,2
+Cuba,Crime TV Shows,1,1
+Cuba,International TV Shows,1,1
+Cuba,Spanish-Language TV Shows,1,1
+Cyprus,Kids' TV,1,1
+Cyprus,TV Comedies,1,1
+Czech Republic,International Movies,10,1
+Czech Republic,Dramas,7,2
+Czech Republic,Action & Adventure,5,3
+Denmark,International Movies,23,1
+Denmark,Dramas,16,2
+Denmark,Documentaries,11,3
+Dominican Republic,Horror Movies,1,1
+Dominican Republic,International Movies,1,1
+Dominican Republic,Thrillers,1,1
+East Germany,Children & Family Movies,1,1
+East Germany,Classic Movies,1,1
+East Germany,Comedies,1,1
+Ecuador,Documentaries,1,1
+Egypt,International Movies,99,1
+Egypt,Comedies,57,2
+Egypt,Dramas,44,3
+Ethiopia,Dramas,1,1
+Ethiopia,Independent Movies,1,1
+Ethiopia,International Movies,1,1
+Finland,International Movies,6,1
+Finland,Documentaries,3,2
+Finland,Comedies,2,3
+Finland,Crime TV Shows,2,3
+Finland,Dramas,2,3
+Finland,International TV Shows,2,3
+Finland,Kids' TV,2,3
+Finland,TV Comedies,2,3
+Finland,TV Dramas,2,3
+France,International Movies,207,1
+France,Dramas,167,2
+France,Independent Movies,73,3
+Georgia,International Movies,2,1
+Georgia,Documentaries,1,2
+Georgia,Dramas,1,2
+Georgia,Independent Movies,1,2
+Germany,International Movies,94,1
+Germany,Dramas,80,2
+Germany,Comedies,42,3
+Ghana,Dramas,5,1
+Ghana,International Movies,5,1
+Ghana,Comedies,2,2
+Ghana,Independent Movies,2,2
+Greece,Dramas,3,1
+Greece,Action & Adventure,2,2
+Greece,British TV Shows,2,2
+Greece,Docuseries,2,2
+Greece,Independent Movies,2,2
+Greece,Movies,2,2
+Greece,Comedies,1,3
+Greece,Documentaries,1,3
+Greece,International Movies,1,3
+Greece,International TV Shows,1,3
+Greece,LGBTQ Movies,1,3
+Greece,Romantic Movies,1,3
+Greece,Sci-Fi & Fantasy,1,3
+Greece,Science & Nature TV,1,3
+Guatemala,International Movies,2,1
+Guatemala,Documentaries,1,2
+Guatemala,Dramas,1,2
+Guatemala,Independent Movies,1,2
+Hong Kong,International Movies,82,1
+Hong Kong,Action & Adventure,66,2
+Hong Kong,Comedies,33,3
+Hong Kong,Dramas,33,3
+Hungary,Dramas,6,1
+Hungary,Action & Adventure,4,2
+Hungary,International Movies,4,2
+Hungary,Sci-Fi & Fantasy,2,3
+Iceland,Dramas,6,1
+Iceland,Independent Movies,3,2
+Iceland,International TV Shows,3,2
+Iceland,TV Dramas,3,2
+Iceland,Crime TV Shows,2,3
+Iceland,International Movies,2,3
+Iceland,Thrillers,2,3
+India,International Movies,864,1
+India,Dramas,662,2
+India,Comedies,323,3
+Indonesia,International Movies,80,1
+Indonesia,Dramas,63,2
+Indonesia,Romantic Movies,27,3
+Iran,Dramas,3,1
+Iran,International Movies,3,1
+Iran,Independent Movies,2,2
+Iran,Classic Movies,1,3
+Iran,Horror Movies,1,3
+Iran,Thrillers,1,3
+Iraq,Documentaries,2,1
+Iraq,International Movies,2,1
+Ireland,Dramas,15,1
+Ireland,International Movies,12,2
+Ireland,Independent Movies,7,3
+Ireland,TV Dramas,7,3
+Israel,International Movies,14,1
+Israel,Dramas,9,2
+Israel,International TV Shows,8,3
+Italy,International Movies,52,1
+Italy,Dramas,32,2
+Italy,Documentaries,17,3
+Jamaica,Dramas,1,1
+Jamaica,International Movies,1,1
+Jamaica,Sports Movies,1,1
+Japan,International TV Shows,151,1
+Japan,Anime Series,143,2
+Japan,International Movies,72,3
+Jordan,International Movies,7,1
+Jordan,Dramas,5,2
+Jordan,Comedies,2,3
+Jordan,International TV Shows,2,3
+Jordan,TV Dramas,2,3
+Jordan,Thrillers,2,3
+Kazakhstan,Children & Family Movies,1,1
+Kenya,International Movies,4,1
+Kenya,Dramas,3,2
+Kenya,Comedies,2,3
+Kenya,Thrillers,2,3
+Kuwait,International Movies,5,1
+Kuwait,Comedies,4,2
+Kuwait,International TV Shows,3,3
+Kuwait,TV Dramas,3,3
+Latvia,Dramas,1,1
+Latvia,International Movies,1,1
+Lebanon,International Movies,22,1
+Lebanon,Dramas,18,2
+Lebanon,International TV Shows,7,3
+Lebanon,TV Dramas,7,3
+Liechtenstein,Classic Movies,1,1
+Liechtenstein,Dramas,1,1
+Liechtenstein,Romantic Movies,1,1
+Lithuania,Dramas,1,1
+Lithuania,International Movies,1,1
+Luxembourg,Dramas,8,1
+Luxembourg,International Movies,6,2
+Luxembourg,Action & Adventure,3,3
+Luxembourg,Children & Family Movies,3,3
+Malawi,Children & Family Movies,1,1
+Malawi,Dramas,1,1
+Malawi,Independent Movies,1,1
+Malaysia,International Movies,17,1
+Malaysia,Dramas,11,2
+Malaysia,Comedies,7,3
+Malta,Crime TV Shows,1,1
+Malta,Dramas,1,1
+Malta,Romantic Movies,1,1
+Malta,TV Action & Adventure,1,1
+Malta,TV Dramas,1,1
+Malta,Thrillers,1,1
+Mauritius,Children & Family Movies,1,1
+Mauritius,Comedies,1,1
+Mauritius,International TV Shows,1,1
+Mauritius,TV Dramas,1,1
+Mexico,International Movies,70,1
+Mexico,Spanish-Language TV Shows,47,2
+Mexico,Dramas,44,3
+Mongolia,Documentaries,1,1
+Mongolia,International Movies,1,1
+Montenegro,Dramas,1,1
+Montenegro,International Movies,1,1
+Morocco,Dramas,4,1
+Morocco,International Movies,3,2
+Morocco,Faith & Spirituality,2,3
+Mozambique,Dramas,1,1
+Mozambique,International Movies,1,1
+Mozambique,Thrillers,1,1
+Namibia,International Movies,2,1
+Namibia,Documentaries,1,2
+Namibia,Dramas,1,2
+Nepal,Comedies,2,1
+Nepal,International Movies,2,1
+Nepal,Action & Adventure,1,2
+Nepal,Dramas,1,2
+Netherlands,International Movies,37,1
+Netherlands,Dramas,19,2
+Netherlands,Documentaries,11,3
+New Zealand,Dramas,11,1
+New Zealand,International Movies,9,2
+New Zealand,Action & Adventure,7,3
+New Zealand,Documentaries,7,3
+Nicaragua,Documentaries,1,1
+Nigeria,International Movies,88,1
+Nigeria,Dramas,64,2
+Nigeria,Comedies,41,3
+Norway,International Movies,16,1
+Norway,Dramas,13,2
+Norway,International TV Shows,8,3
+Pakistan,International Movies,19,1
+Pakistan,Dramas,13,2
+Pakistan,Comedies,7,3
+Palestine,Documentaries,1,1
+Palestine,International Movies,1,1
+Panama,Documentaries,1,1
+Panama,Sports Movies,1,1
+Paraguay,Action & Adventure,1,1
+Paraguay,International Movies,1,1
+Peru,International Movies,10,1
+Peru,Documentaries,4,2
+Peru,Comedies,3,3
+Philippines,International Movies,79,1
+Philippines,Dramas,50,2
+Philippines,Romantic Movies,35,3
+Poland,International Movies,26,1
+Poland,Dramas,25,2
+Poland,International TV Shows,9,3
+Portugal,Dramas,5,1
+Portugal,International Movies,4,2
+Portugal,Comedies,2,3
+Portugal,Independent Movies,2,3
+Puerto Rico,Crime TV Shows,1,1
+Puerto Rico,International TV Shows,1,1
+Puerto Rico,Spanish-Language TV Shows,1,1
+Qatar,International Movies,9,1
+Qatar,Dramas,7,2
+Qatar,Independent Movies,4,3
+Romania,International Movies,11,1
+Romania,Dramas,9,2
+Romania,Comedies,5,3
+Russia,International TV Shows,10,1
+Russia,TV Dramas,7,2
+Russia,Crime TV Shows,6,3
+Russia,International Movies,6,3
+Russia,Kids' TV,6,3
+Samoa,Documentaries,1,1
+Samoa,Sports Movies,1,1
+Saudi Arabia,International Movies,9,1
+Saudi Arabia,Comedies,6,2
+Saudi Arabia,Dramas,4,3
+Senegal,Crime TV Shows,1,1
+Senegal,Documentaries,1,1
+Senegal,Dramas,1,1
+Senegal,Independent Movies,1,1
+Senegal,International Movies,1,1
+Senegal,International TV Shows,1,1
+Senegal,TV Dramas,1,1
+Serbia,Dramas,3,1
+Serbia,International Movies,3,1
+Serbia,Action & Adventure,2,2
+Serbia,Sci-Fi & Fantasy,2,2
+Serbia,Documentaries,1,3
+Serbia,Horror Movies,1,3
+Serbia,Independent Movies,1,3
+Serbia,Thrillers,1,3
+Singapore,International TV Shows,19,1
+Singapore,TV Dramas,15,2
+Singapore,International Movies,14,3
+Slovakia,Dramas,1,1
+Slovakia,International Movies,1,1
+Slovenia,Independent Movies,2,1
+Slovenia,International Movies,2,1
+Slovenia,Comedies,1,2
+Slovenia,Dramas,1,2
+Slovenia,Horror Movies,1,2
+Slovenia,Sci-Fi & Fantasy,1,2
+Somalia,Dramas,1,1
+South Africa,International Movies,39,1
+South Africa,Dramas,21,2
+South Africa,Comedies,17,3
+South Korea,International TV Shows,152,1
+South Korea,Korean TV Shows,132,2
+South Korea,Romantic TV Shows,77,3
+Soviet Union,International Movies,3,1
+Soviet Union,Dramas,2,2
+Soviet Union,Action & Adventure,1,3
+Soviet Union,Music & Musicals,1,3
+Soviet Union,Romantic Movies,1,3
+Soviet Union,Sci-Fi & Fantasy,1,3
+Spain,International Movies,140,1
+Spain,Dramas,76,2
+Spain,International TV Shows,54,3
+Sri Lanka,Documentaries,1,1
+Sri Lanka,International Movies,1,1
+Sudan,Dramas,1,1
+Sweden,International Movies,19,1
+Sweden,Dramas,15,2
+Sweden,Documentaries,10,3
+Sweden,International TV Shows,10,3
+Switzerland,International Movies,14,1
+Switzerland,Dramas,13,2
+Switzerland,Documentaries,4,3
+Syria,Dramas,2,1
+Syria,Independent Movies,2,1
+Syria,Comedies,1,2
+Syria,International Movies,1,2
+Syria,International TV Shows,1,2
+Syria,TV Dramas,1,2
+Taiwan,International TV Shows,70,1
+Taiwan,Romantic TV Shows,48,2
+Taiwan,TV Comedies,36,3
+Thailand,International Movies,40,1
+Thailand,International TV Shows,24,2
+Thailand,TV Dramas,16,3
+Turkey,International Movies,80,1
+Turkey,Comedies,58,2
+Turkey,Dramas,30,3
+Turkey,International TV Shows,30,3
+Uganda,Documentaries,1,1
+Ukraine,International TV Shows,2,1
+Ukraine,Crime TV Shows,1,2
+Ukraine,Documentaries,1,2
+Ukraine,International Movies,1,2
+Ukraine,TV Comedies,1,2
+Ukraine,TV Dramas,1,2
+United Arab Emirates,International Movies,26,1
+United Arab Emirates,Dramas,19,2
+United Arab Emirates,Comedies,11,3
+United Kingdom,British TV Shows,225,1
+United Kingdom,Dramas,197,2
+United Kingdom,International Movies,170,3
+United States,Dramas,835,1
+United States,Comedies,680,2
+United States,Documentaries,512,3
+Uruguay,International Movies,12,1
+Uruguay,Documentaries,7,2
+Uruguay,Dramas,6,3
+Vatican City,Documentaries,1,1
+Vatican City,Faith & Spirituality,1,1
+Vatican City,International Movies,1,1
+Venezuela,Documentaries,3,1
+Venezuela,International Movies,3,1
+Venezuela,Dramas,1,2
+Venezuela,Thrillers,1,2
+Vietnam,International Movies,7,1
+Vietnam,Dramas,4,2
+Vietnam,Action & Adventure,2,3
+Vietnam,Comedies,2,3
+West Germany,International Movies,2,1
+West Germany,Children & Family Movies,1,2
+West Germany,Classic Movies,1,2
+West Germany,Comedies,1,2
+West Germany,Documentaries,1,2
+West Germany,Horror Movies,1,2
+West Germany,International TV Shows,1,2
+West Germany,TV Comedies,1,2
+West Germany,TV Dramas,1,2
+West Germany,Thrillers,1,2
+Zimbabwe,International Movies,3,1
+Zimbabwe,Documentaries,2,2
+Zimbabwe,Comedies,1,3
+Zimbabwe,Romantic Movies,1,3

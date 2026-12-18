@@ -1,0 +1,6978 @@
+show_id,label,weight
+s1,Kirsten Johnson,1.0
+s3,Julien Leclercq,1.0
+s6,Mike Flanagan,1.0
+s7,Robert Cullen,0.5
+s7,José Luis Ucha,0.5
+s8,Haile Gerima,1.0
+s9,Andy Devonshire,1.0
+s10,Theodore Melfi,1.0
+s12,Kongkiat Komesiri,1.0
+s13,Christian Schwochow,1.0
+s14,Bruno Garotti,1.0
+s17,Pedro de Echave García,0.5
+s17,Pablo Azorín Williams,0.5
+s19,Adam Salky,1.0
+s21,Olivier Megaton,1.0
+s23,K.S. Ravikumar,1.0
+s24,Alex Woo,0.5
+s24,Stanley Moore,0.5
+s25,S. Shankar,1.0
+s27,Rajiv Menon,1.0
+s28,Dennis Dugan,1.0
+s29,Scott Stewart,1.0
+s30,Robert Luketic,1.0
+s31,Ashwiny Iyer Tiwari,0.3333333333333333
+s31,Abhishek Chaubey,0.3333333333333333
+s31,Saket Chaudhary,0.3333333333333333
+s36,Daniel Sandu,1.0
+s37,Cédric Jimenez,1.0
+s39,George Nolfi,1.0
+s42,Steven Spielberg,1.0
+s43,Jeannot Szwarc,1.0
+s44,Joe Alves,1.0
+s45,Joseph Sargent,1.0
+s46,Tyler Greco,1.0
+s47,Daniel Espinosa,1.0
+s48,Bunmi Ajakaiye,1.0
+s49,Antoine Fuqua,1.0
+s52,Toshiya Shinohara,1.0
+s53,Toshiya Shinohara,1.0
+s54,Toshiya Shinohara,1.0
+s55,Toshiya Shinohara,1.0
+s57,Masahiko Murata,1.0
+s58,Hajime Kamegaki,1.0
+s59,Masahiko Murata,1.0
+s60,Hajime Kamegaki,1.0
+s61,Masahiko Murata,1.0
+s62,Hirotsugu Kawasaki,1.0
+s63,Toshiyuki Tsuru,1.0
+s64,Tensai Okamura,1.0
+s65,David Yarovesky,1.0
+s69,Hanns-Bruno Kammertöns,0.3333333333333333
+s69,Vanessa Nöcker,0.3333333333333333
+s69,Michael Wech,0.3333333333333333
+s72,David A. Vargas,1.0
+s74,Kemi Adetiba,1.0
+s76,Ben Simms,1.0
+s78,Prakash Satam,1.0
+s79,Delhiprasad Deenadayalan,1.0
+s80,Delhiprasad Deenadayalan,1.0
+s81,Tomer Eshed,1.0
+s82,Cedric Nicolas-Troyan,1.0
+s85,JJC Skillz,0.5
+s85,Funke Akindele,0.5
+s87,Thomas Sieben,1.0
+s89,Marcus Clarke,1.0
+s91,Alice Waddington,1.0
+s92,Mona Achache,0.5
+s92,Patricia Tourancheau,0.5
+s94,Alexis Almström,1.0
+s95,Raja Gosnell,1.0
+s97,Stephen Kijak,1.0
+s102,Chapman Way,0.5
+s102,Maclain Way,0.5
+s103,Jason Hehir,1.0
+s104,Yemi Amodu,1.0
+s106,Lijo Jose Pellissery,1.0
+s108,David de Vos,1.0
+s111,Luis Alfaro,0.5
+s111,Javier Gómez Santander,0.5
+s113,Sara Colangelo,1.0
+s114,Stephen Herek,1.0
+s115,Rahul Rawail,1.0
+s116,Jane Campion,1.0
+s117,Nagesh Kukunoor,1.0
+s118,Luke Holland,1.0
+s119,Shanker Raman,1.0
+s120,JP Habac,1.0
+s123,Jane Campion,1.0
+s127,Vidhu Vinod Chopra,1.0
+s128,Mark Rosman,1.0
+s129,Gilles Paquet-Brenner,1.0
+s130,Lasse Hallström,1.0
+s131,Scott Pleydell-Pearce,1.0
+s132,Ridley Scott,1.0
+s134,Neill Blomkamp,1.0
+s135,Phillip Noyce,1.0
+s136,Renny Harlin,1.0
+s137,Anthony Minghella,1.0
+s138,Simon Wincer,1.0
+s139,Lasse Hallström,1.0
+s140,Spike Lee,1.0
+s141,Sebastián Schindel,1.0
+s142,Steven C. Miller,1.0
+s143,Richard LaGravenese,1.0
+s144,Martin Campbell,1.0
+s145,Reginald Hudlin,1.0
+s146,George Jackson,0.5
+s146,Doug McHenry,0.5
+s147,Eric Meza,1.0
+s149,Gerhard Mostert,1.0
+s150,Michael Martin,1.0
+s151,Michael Rymer,1.0
+s152,Andrew Lau Wai-keung,0.5
+s152,Alan Mak,0.5
+s153,Brett Weiner,1.0
+s156,Jim Henson,1.0
+s157,Gary Winick,1.0
+s158,Danishka Esterhazy,1.0
+s159,Troy Byer,1.0
+s160,Pang Ho-cheung,1.0
+s162,Tim Burton,1.0
+s163,Reginald Hudlin,1.0
+s164,David Zucker,1.0
+s165,Kinka Usher,1.0
+s167,Sergio Leone,1.0
+s168,Matthew O'Callaghan,0.5
+s168,Todd Wilderman,0.5
+s169,Bobby Farrelly,0.5
+s169,Peter Farrelly,0.5
+s170,Wolfgang Petersen,1.0
+s171,Peter Spirer,1.0
+s172,Michael Carney,1.0
+s173,Richard Linklater,1.0
+s174,Amy Rice,1.0
+s175,Antoine Fuqua,1.0
+s176,Randal Kleiser,1.0
+s177,Michael Ritchie,1.0
+s178,J. Lee Thompson,1.0
+s179,Evan Goldberg,0.5
+s179,Seth Rogen,0.5
+s180,Tom Shadyac,1.0
+s181,Peter Segal,1.0
+s183,Malcolm D. Lee,1.0
+s184,Wolfgang Petersen,1.0
+s186,Chapman Way,0.5
+s186,Maclain Way,0.5
+s189,Ramzy Bedia,0.5
+s189,Éric Judor,0.5
+s191,Sharan Koppisetty,1.0
+s192,Taylor Sheridan,1.0
+s193,Sachin Yardi,1.0
+s196,Saurabh Kabra,1.0
+s197,Mark Waters,1.0
+s199,Kemi Adetiba,1.0
+s200,Partho Mitra,1.0
+s201,Santram Varma,1.0
+s202,Anil V. Kumar,0.5
+s202,Anurag Basu,0.5
+s203,Sangeeth Sivan,1.0
+s204,Umesh Ghadge,1.0
+s205,Sachin Yardi,1.0
+s206,David Dhawan,1.0
+s207,Dibakar Banerjee,1.0
+s208,Apoorva Lakhia,1.0
+s209,Milan Luthria,1.0
+s210,Milan Luthria,1.0
+s211,Pawan Kripalani,1.0
+s212,Bhushan Patel,1.0
+s215,Magnus Martens,1.0
+s216,Apoorva Lakhia,1.0
+s217,Raj Nidimoru,0.5
+s217,Krishna D.K.,0.5
+s218,Milan Luthria,1.0
+s222,Joshua Rofé,1.0
+s223,Brad Anderson,1.0
+s224,Mauricio Dias,0.5
+s224,Tatiana Villela,0.5
+s228,Angel Kristi Williams,1.0
+s229,Roger Donaldson,1.0
+s230,Christopher Alender,1.0
+s231,Rush Sturges,1.0
+s232,David Oyelowo,1.0
+s234,Mark Lo,1.0
+s236,Crystal Moselle,1.0
+s237,Rathindran R Prasad,1.0
+s238,Rathindran R Prasad,1.0
+s239,Rathindran R Prasad,1.0
+s240,Rathindran R Prasad,1.0
+s241,Han Kwang Il,1.0
+s245,Karim El Shenawy,1.0
+s247,Yin Chen-hao,1.0
+s248,Brian Andrew Mendoza,1.0
+s250,Dave Needham,1.0
+s251,Veronica Velasco,1.0
+s252,Drake Doremus,1.0
+s253,Miguel Alexandre,1.0
+s254,Mani Ratnam,1.0
+s256,Michael Harte,1.0
+s257,Tosin Igho,1.0
+s258,Mani Ratnam,1.0
+s259,Alice Filippi,1.0
+s260,Paakhi Tyrewala,1.0
+s262,Bruno Garotti,1.0
+s263,Laura Brownson,1.0
+s265,Steve Brill,1.0
+s268,Jane Campion,1.0
+s269,Moses Inwang,1.0
+s271,Ferdinando Cito Filomarino,1.0
+s274,Juan Carlos Medina,1.0
+s277,Inma Torrente,1.0
+s279,Julián Gaviria,1.0
+s280,Steven Yamamoto,1.0
+s282,Charles Uwagbai,1.0
+s283,Julián Hernández,1.0
+s284,Sam Hobkinson,1.0
+s285,Vince Marcello,1.0
+s286,Jonathan Teplitzky,1.0
+s288,Sakon Tiacharoen,1.0
+s291,Floyd Russ,1.0
+s293,Dustin Hoffman,1.0
+s294,Adze Ugah,1.0
+s295,Hideaki Takizawa,1.0
+s296,Quoc Bao Tran,1.0
+s298,Bejoy Nambiar,0.1111111111111111
+s298,Priyadarshan,0.1111111111111111
+s298,Karthik Narain,0.1111111111111111
+s298,Vasanth Sai,0.1111111111111111
+s298,Karthik Subbaraj,0.1111111111111111
+s298,Arvind Swamy,0.1111111111111111
+s298,Rathindran R Prasad,0.1111111111111111
+s298,Sarjun,0.1111111111111111
+s298,Gautham Vasudev Menon,0.1111111111111111
+s299,Kayode Kasum,1.0
+s300,Just Philippot,1.0
+s301,Kirk DeMicco,0.5
+s301,Brandon Jeffords,0.5
+s302,Rohit Shetty,1.0
+s303,Cavi Borges,0.5
+s303,Luciano Vidigal,0.5
+s304,Alejandro Doria,1.0
+s305,Laura Fairrie,1.0
+s306,Marcelo Piñeyro,1.0
+s307,Izu Ojukwu,1.0
+s308,Peter Winther,1.0
+s309,Susan Lacy,1.0
+s311,Billy Corben,1.0
+s315,James Mangold,1.0
+s316,Chineze Anyaene,1.0
+s317,Hsu Fu-chun,1.0
+s318,Kristine Stolakis,1.0
+s319,Eva Müller,0.5
+s319,Michael Schmitt,0.5
+s326,Brian Levant,1.0
+s327,Rod Daniel,1.0
+s328,Robert Zemeckis,1.0
+s329,Todor Chapkanov,1.0
+s330,Steven Spielberg,1.0
+s331,Phil Lord,0.5
+s331,Christopher Miller,0.5
+s333,Renny Harlin,1.0
+s334,John Hughes,1.0
+s335,Justin Baldoni,1.0
+s336,Joe Roth,1.0
+s338,Mark Helfrich,1.0
+s340,Mag Hsu,0.5
+s340,Hsu Chih-yen,0.5
+s341,Christopher Nolan,1.0
+s342,Paul Thomas Anderson,1.0
+s343,Nick Castle,1.0
+s344,Howard Zieff,1.0
+s345,Howard Zieff,1.0
+s346,David Feiss,1.0
+s347,David Gordon Green,1.0
+s348,Jorge Blanco,1.0
+s349,Zara Hayes,1.0
+s350,Gary Ross,1.0
+s351,Clint Eastwood,1.0
+s352,Trey Parker,1.0
+s353,Kelly Fremon Craig,1.0
+s354,Tom Elkins,1.0
+s355,Tony Scott,1.0
+s356,Brad Furman,1.0
+s357,Sylvain White,1.0
+s358,Brad Anderson,1.0
+s359,Irwin Winkler,1.0
+s360,Spike Lee,1.0
+s361,Garry Marshall,1.0
+s363,Kenneth Gyang,1.0
+s364,Jaume Balagueró,1.0
+s366,Najwa Najjar,1.0
+s368,Selçuk Metin,1.0
+s372,Najwa Najjar,1.0
+s373,Keishi Otomo,1.0
+s374,David Charhon,1.0
+s375,Michelle Bello,1.0
+s376,Steven Tsuchida,1.0
+s378,Daniel Markowicz,1.0
+s379,Louie Schwartzberg,1.0
+s381,Glen Winter,1.0
+s384,Ram Gopal Varma,1.0
+s385,David Benullo,1.0
+s388,Laxman Utekar,1.0
+s389,Royale Watkins,0.5
+s389,Rich Schlansker,0.5
+s390,Yuval Adler,1.0
+s393,Quentin Tarantino,1.0
+s394,Clay Glen,1.0
+s395,Muzi Mthembu,1.0
+s396,Marcos Bucay,1.0
+s397,Peter Thorwarth,1.0
+s399,Kim Seong-hun,1.0
+s403,Augustine Frizzell,1.0
+s406,Sidheswar Shukla,1.0
+s407,Rajiv Chilaka,1.0
+s408,Rajiv Chilaka,1.0
+s409,Rajiv Chilaka,1.0
+s410,Rajiv Chilaka,1.0
+s411,Rajiv Chilaka,1.0
+s412,Rajiv Chilaka,1.0
+s413,Rajiv Chilaka,1.0
+s414,Rajiv Chilaka,1.0
+s415,Rajiv Chilaka,1.0
+s416,Rajiv Chilaka,1.0
+s417,Rajiv Chilaka,1.0
+s418,Binayak Das,1.0
+s419,Arpan Sarkar,0.5
+s419,Shyamal Chaulia,0.5
+s420,Rajiv Chilaka,1.0
+s421,Rajiv Chilaka,1.0
+s422,Rajiv Chilaka,0.5
+s422,Owll Mina,0.5
+s423,Rajiv Chilaka,1.0
+s424,Rajiv Chilaka,1.0
+s425,Rajiv Chilaka,1.0
+s427,Ainsley Gardiner,0.5
+s427,Briar Grace-Smith,0.5
+s428,Mahmoud Karim,1.0
+s429,Kyohei Ishiguro,1.0
+s430,Seyi Babatope,1.0
+s433,Johane Matte,0.3333333333333333
+s433,Andrew L. Schmidt,0.3333333333333333
+s433,Francisco Ruiz Velasco,0.3333333333333333
+s434,Morgan Ingari,1.0
+s437,Abdulaziz Alshlahei,1.0
+s438,Edward Drake,1.0
+s439,Kathryn Fasegha,1.0
+s440,Sita Likitvanichkul,0.2
+s440,Jetarin Ratanaserikiat,0.2
+s440,Apirak Samudkitpaisan,0.2
+s440,Thanabodee Uawithya,0.2
+s440,Adirek Wattaleela,0.2
+s442,Leigh Janiak,1.0
+s444,Luis Estrada,1.0
+s445,Garrett Bradley,1.0
+s446,Sofia Coppola,1.0
+s447,Colin Trevorrow,1.0
+s448,Bill Condon,1.0
+s449,Bill Condon,1.0
+s450,David Slade,1.0
+s451,Chris Weitz,1.0
+s452,Catherine Hardwicke,1.0
+s453,Hadrah Daeng Ratu,1.0
+s455,Tommy Chong,1.0
+s456,Fred Ouro Preto,1.0
+s458,Mayye Zayed,1.0
+s459,Alessandra de Rossi,1.0
+s461,Ash Brannon,0.5
+s461,Chris Buck,0.5
+s462,Alaa Eddine Aljem,1.0
+s463,Tom Donahue,1.0
+s464,Roberto De Feo,0.5
+s464,Paolo Strippoli,0.5
+s465,Navot Papushado,1.0
+s468,Manuel Alcalá,1.0
+s469,Ricardo Trogi,1.0
+s470,Semi Chellas,1.0
+s472,Akay Mason,0.5
+s472,Abosi Ogba,0.5
+s474,Viridiana Lieberman,1.0
+s475,Nima Nourizadeh,1.0
+s476,Daniel Růžička,1.0
+s477,Juraj Šajmovič,1.0
+s480,Leigh Janiak,1.0
+s481,Femi D. Ogunsanwo,1.0
+s482,Douglas Attal,1.0
+s485,Kim Joo-hyung,1.0
+s486,Avi Federgreen,1.0
+s487,Jericca Cleland,0.5
+s487,Kevin Munroe,0.5
+s490,Ahmed Siddiqui,1.0
+s492,Hallie Meyers-Shyer,1.0
+s493,Scott Speer,1.0
+s495,Barry Levinson,1.0
+s496,Tolulope Itegboje,1.0
+s497,Camille Delamarre,1.0
+s499,Pascal Atuma,1.0
+s501,Oleg Trofim,1.0
+s502,Seyi Babatope,1.0
+s503,Mahmood Ali-Balogun,1.0
+s504,Jan Holoubek,1.0
+s506,Anurin Nwunembom,0.5
+s506,Musing Derrick,0.5
+s507,Christine Luby,1.0
+s508,Udoka Oyeka,1.0
+s509,Yeo Siew Hua,1.0
+s519,Hardik Mehta,1.0
+s529,Rajveer Singh Maan,0.5
+s529,Harpeet Singh,0.5
+s530,Youssef Chahine,1.0
+s532,Saw Teong Hin,0.3333333333333333
+s532,Nik Amir Mustapha,0.3333333333333333
+s532,M.S. Prem Nath,0.3333333333333333
+s535,Rano Karno,1.0
+s542,Pramod Pawar,1.0
+s543,Naresh Saigal,1.0
+s551,Leigh Janiak,1.0
+s552,Vinil Mathew,1.0
+s553,Neri Parenti,1.0
+s555,Ramsey Nouah,1.0
+s556,Bong Joon Ho,1.0
+s557,Kim Tae-hyung,1.0
+s558,Michael Spierig,0.5
+s558,Peter Spierig,0.5
+s559,Ernie Barbarash,1.0
+s560,Wolfgang Petersen,1.0
+s561,Matt Ogens,1.0
+s562,Jay Roach,1.0
+s563,Jay Roach,1.0
+s564,Jay Roach,1.0
+s565,Paul Thomas Anderson,1.0
+s567,McG,1.0
+s568,Frank Marshall,1.0
+s569,Nick Castle,1.0
+s570,Victor Vu,1.0
+s571,Chow Hin Yeung Roy,1.0
+s573,Joel Hopkins,1.0
+s574,John Stevenson,0.5
+s574,Mark Osborne,0.5
+s575,Jennifer Yuh Nelson,1.0
+s576,Greg Berlanti,1.0
+s577,Garth Davis,1.0
+s578,Malik Nejer,1.0
+s579,Rob Marshall,1.0
+s580,Martin Brest,1.0
+s581,Shuko Murase,1.0
+s582,Paul W.S. Anderson,1.0
+s583,Garry Marshall,1.0
+s584,Ivan Reitman,1.0
+s585,Joel Gallen,1.0
+s586,Claire McCarthy,1.0
+s587,Mary Lambert,1.0
+s588,Sidharta Tata,0.2
+s588,Aco Tenriyagelli,0.2
+s588,Dian Sastrowardoyo,0.2
+s588,Ifa Isfansyah,0.2
+s588,Jason Iskandar,0.2
+s590,Trevor Nunn,1.0
+s592,Gabriele Muccino,1.0
+s593,Jim Field Smith,1.0
+s594,Chris Koch,1.0
+s595,J.J. Abrams,1.0
+s596,Rob Minkoff,1.0
+s597,Lynn Shelton,1.0
+s598,Adam McKay,1.0
+s599,Anton Corbijn,1.0
+s600,Robin Bissell,1.0
+s601,David Fincher,1.0
+s602,John G. Avildsen,1.0
+s603,John G. Avildsen,1.0
+s604,John G. Avildsen,1.0
+s605,Alan Parker,1.0
+s606,Walter Hill,1.0
+s607,Stephen Frears,1.0
+s608,Bryan Bertino,1.0
+s609,Phil Alden Robinson,1.0
+s610,Florian Henckel von Donnersmarck,1.0
+s611,Len Wiseman,1.0
+s612,Måns Mårlind,0.5
+s612,Björn Stein,0.5
+s613,Patrick Tatopoulos,1.0
+s614,Robert O. Peters,1.0
+s615,Vincent Ward,1.0
+s616,Gregory Nava,1.0
+s617,Mary Harron,1.0
+s619,Matt Thompson,1.0
+s620,Jameel Buari,1.0
+s622,Shen Leping,1.0
+s623,Matt Aselton,1.0
+s624,Jose Javier Reyes,1.0
+s625,Jakub Piątek,1.0
+s627,John Dower,1.0
+s630,B. T Thomas,1.0
+s631,Andrew Dominik,1.0
+s633,Nibal Arakji,1.0
+s634,Sofie Šustková,1.0
+s635,Anissa Bonnefont,1.0
+s636,Bahij Hojeij,1.0
+s637,Jonathan Hensleigh,1.0
+s638,Srijit Mukherji,0.3333333333333333
+s638,Vasan Bala,0.3333333333333333
+s638,Abhishek Chaubey,0.3333333333333333
+s644,Justin P. Lange,1.0
+s645,Kimmy Gatewood,1.0
+s646,Tània Balló,1.0
+s647,Manolo Caro,1.0
+s650,Anurin Nwunembom,1.0
+s651,Jayme Monjardim,1.0
+s652,Kingsley Ogoro,1.0
+s653,Kingsley Ogoro,1.0
+s655,Cristina Jacob,1.0
+s656,Cristina Jacob,1.0
+s657,Cristina Jacob,1.0
+s665,Fernando Moro,1.0
+s667,Ivan Andrew Payawal,1.0
+s671,Yoshiyuki Tomino,0.5
+s671,Yoshikazu Yasuhiko,0.5
+s672,Yoshiyuki Tomino,0.5
+s672,Yoshikazu Yasuhiko,0.5
+s673,Yoshiyuki Tomino,1.0
+s677,Rob Seidenglanz,1.0
+s682,Simon Frederick,1.0
+s684,Michihito Fujii,1.0
+s686,Paul Weitz,1.0
+s688,Karthik Subbaraj,1.0
+s689,Kayode Kasum,1.0
+s690,Yoshiyuki Tomino,0.5
+s690,Yoshikazu Yasuhiko,0.5
+s691,Keishi Otomo,1.0
+s693,Hsu Fu-chun,1.0
+s694,Lucky Kuswandi,1.0
+s695,Soudade Kaadan,1.0
+s696,Soudade Kaadan,1.0
+s699,Antoinette Jadaone,1.0
+s702,Marie Clements,1.0
+s703,David O. Russell,1.0
+s705,Achille Brice,1.0
+s706,Max Jabs,1.0
+s708,Sarawut Wichiensarn,1.0
+s709,Ricardo de Montreuil,1.0
+s712,Peter Chelsom,1.0
+s713,Michael Lockshin,1.0
+s717,Francine Parker,1.0
+s719,Daniel Schechter,1.0
+s722,Mike Gunther,1.0
+s723,David Zeiger,1.0
+s724,Michael Simon,1.0
+s725,Jerry Rothwell,1.0
+s727,Joe Berlinger,0.5
+s727,Bruce Sinofsky,0.5
+s728,Ian Cheney,0.5
+s728,Sharon Shattuck,0.5
+s729,Bradley Parker,1.0
+s736,Prabhakaran,1.0
+s737,Manjari Makijany,1.0
+s738,Jay Oliva,1.0
+s740,Chris Appelhans,1.0
+s741,Michael Tiddes,1.0
+s742,Lara Saba,1.0
+s743,Bao Nhan,0.5
+s743,Namcito,0.5
+s744,Mark Raso,1.0
+s746,Tariq Alkazim,1.0
+s747,Mark Raso,1.0
+s748,Kenneth Gyang,1.0
+s751,Yulene Olaizola,1.0
+s753,Mark Waters,1.0
+s755,Matthew Heineman,1.0
+s757,Robert Peters,1.0
+s758,Jonathan Clay,1.0
+s759,Ally Pankiw,1.0
+s760,George Ford,1.0
+s761,George Ford,1.0
+s763,Lee Kae-byeok,1.0
+s765,Jayan Moodley,1.0
+s766,Daniel Benmayor,1.0
+s767,Alex Díaz,1.0
+s769,Helena Bergström,1.0
+s770,Alejandro De Grazia,0.5
+s770,Juan Stadler,0.5
+s771,Myriam Fares,1.0
+s772,Chiaki Kon,1.0
+s774,Rae Red,1.0
+s775,Lance Hool,1.0
+s776,Nicole Conn,1.0
+s777,Les Mayfield,1.0
+s778,Ellen Seidler,0.5
+s778,Megan Siler,0.5
+s780,Roger Christian,1.0
+s782,Peter Galison,1.0
+s783,Lance Young,1.0
+s784,Leandro Neri,1.0
+s785,Thom Fitzgerald,1.0
+s787,Don Michael Paul,1.0
+s788,Andrzej Bartkowiak,1.0
+s789,Harold Becker,1.0
+s791,Andrew Jenks,1.0
+s792,Ric Roman Waugh,1.0
+s793,Rob Reiner,1.0
+s794,Andy Tennant,1.0
+s795,Tade Ogidan,1.0
+s797,Scott Spiegel,1.0
+s798,Jessie Nelson,1.0
+s799,Theodore Witcher,1.0
+s800,Clint Eastwood,1.0
+s801,Aurora Guerrero,1.0
+s802,Michael Jai White,1.0
+s803,James McTeigue,1.0
+s804,Takuya Igarashi,1.0
+s805,Michelle MacLaren,1.0
+s807,Hidenori Inoue,1.0
+s808,Hidenori Inoue,1.0
+s809,Don Michael Paul,1.0
+s810,Todd Phillips,1.0
+s811,Walter Hill,1.0
+s812,Steve Ball,1.0
+s813,Dominic Sena,1.0
+s815,Alan Alda,1.0
+s816,Mika Kaurismäki,1.0
+s817,Sydney Pollack,1.0
+s818,Lorene Scafaria,1.0
+s819,Barbra Streisand,1.0
+s820,Clint Eastwood,1.0
+s822,Michael Winterbottom,1.0
+s823,Emma Tammi,1.0
+s824,Peter Hutchings,1.0
+s825,George Ratliff,1.0
+s827,Bo Burnham,1.0
+s828,Ekene Som Mekwunye,1.0
+s829,David Frankel,1.0
+s830,Kevin Johnson,1.0
+s832,José Larraza,0.5
+s832,Marc Pons,0.5
+s833,Gary Sing,1.0
+s835,Julio Quintana,1.0
+s837,Paween Purijitpanya,1.0
+s839,Pablo Faro,1.0
+s840,Soudade Kaadan,1.0
+s841,Letizia Lamartire,1.0
+s842,Ray Jiang,1.0
+s845,Daniel Vernon,1.0
+s846,Steve Gukas,1.0
+s847,Tim Johnson,1.0
+s851,Vishwesh Krishnamoorthy,1.0
+s854,Zack Snyder,1.0
+s857,Uduak-Obong Patrick,1.0
+s859,Mohamed Diab,1.0
+s860,Amr Salama,1.0
+s861,Christopher Amos,1.0
+s862,Prakash Satam,1.0
+s864,Robert Rodriguez,1.0
+s865,Milan Luthria,1.0
+s866,David Ayer,1.0
+s867,Eshom Nelms,0.5
+s867,Ian Nelms,0.5
+s868,James Moll,1.0
+s871,James Redford,1.0
+s872,Kaashvie Nair,1.0
+s873,J.D. Dillard,1.0
+s874,Nikhil Pherwani,1.0
+s876,Mae Czarina Cruz,1.0
+s878,Praveen Kandregula,1.0
+s879,Cecilia Verheyden,1.0
+s880,Daniel Minahan,1.0
+s882,Donovan Marsh,1.0
+s883,Brent Dawes,1.0
+s886,Leli Maki,1.0
+s887,Uzodinma Okpechi,1.0
+s888,Daniel Prochaska,1.0
+s890,Joe Wright,1.0
+s892,Matthew Vaughn,1.0
+s893,Aditya Kripalani,1.0
+s894,Adriano Rudiman,1.0
+s895,David Pablos,1.0
+s896,Alexandre Aja,1.0
+s898,Cai Cong,1.0
+s899,Samuel Olatunji,1.0
+s900,Ramon Térmens,1.0
+s902,Svetlana Cvetko,1.0
+s904,Martin Prakkat,1.0
+s905,Baran bo Odar,1.0
+s906,Zhang Chong,1.0
+s907,Yılmaz Erdoğan,1.0
+s908,Shantrelle P. Lewis,1.0
+s910,Ivan Ayr,1.0
+s911,Anthony Mandler,1.0
+s912,Vijay Roche,1.0
+s914,Stanley Menino D'Costa,1.0
+s915,Jennifer Brea,1.0
+s916,Julia von Heinz,1.0
+s917,Niels Arden Oplev,1.0
+s918,Don Argott,0.5
+s918,Sheena M. Joyce,0.5
+s920,Joshua Zeman,1.0
+s923,Duncan Skiles,1.0
+s925,Sean McNamara,1.0
+s927,Vondie Curtis-Hall,1.0
+s929,Robert Radler,1.0
+s930,Roel Reiné,1.0
+s931,Todd Phillips,1.0
+s932,Dean Parisot,1.0
+s933,Paul Greengrass,1.0
+s934,Lasse Hallström,1.0
+s935,Justin Kelly,1.0
+s936,Eric Darnell,0.3333333333333333
+s936,Tom McGrath,0.3333333333333333
+s936,Conrad Vernon,0.3333333333333333
+s938,Suhas Kadav,1.0
+s939,Suhas Kadav,1.0
+s940,Suhas Kadav,1.0
+s941,Suhas Kadav,1.0
+s942,Suhas Kadav,1.0
+s943,Clint Eastwood,1.0
+s944,Jeff Wadlow,1.0
+s945,Charles Martin,1.0
+s946,Stella Corradi,1.0
+s947,Roland Emmerich,1.0
+s948,Kevin Macdonald,1.0
+s949,Ann Deborah Fishman,1.0
+s950,Chris Gorak,1.0
+s951,Peter Jackson,1.0
+s952,Roger Kumble,1.0
+s953,Jonathan Lynn,1.0
+s954,Courtney Hunt,1.0
+s955,Pierre Greco,0.5
+s955,Nancy Florence Savard,0.5
+s956,Andrew Davis,1.0
+s957,Kevin Smith,1.0
+s959,Tosin Igho,1.0
+s960,Chaitanya Tamhane,1.0
+s961,Oriol Paulo,1.0
+s962,Mike Rianda,0.5
+s962,Jeff Rowe,0.5
+s963,Johannes Roberts,1.0
+s965,Robert Pulcini,0.5
+s965,Shari Springer Berman,0.5
+s967,Pedro Antonio,1.0
+s970,John Wells,1.0
+s971,Jonathan Liebesman,1.0
+s972,Maria Pulera,1.0
+s974,Santhosh Viswanath,1.0
+s975,Seema Pahwa,1.0
+s977,Ozan Açıktan,1.0
+s978,Meltem Bozoflu,1.0
+s979,Hakan Algül,1.0
+s980,Selçuk Aydemir,0.5
+s980,Birkan Pusa,0.5
+s981,Selçuk Aydemir,1.0
+s982,Ömer Faruk Sorak,1.0
+s983,Şenol Sönmez,1.0
+s984,Alexis Morante,1.0
+s985,Burak Aksak,1.0
+s986,Kıvanç Baruönü,1.0
+s987,Kıvanç Baruönü,1.0
+s988,Rindala Kodeih,1.0
+s989,Kongkiat Khomsiri,1.0
+s990,Bedran Güzel,1.0
+s991,Hakan Algül,1.0
+s992,Marwan Nabil,1.0
+s993,MIKIKO,0.5
+s993,Daito Manabe,0.5
+s995,Kayode Kasum,1.0
+s996,Yılmaz Erdoğan,0.5
+s996,Ömer Faruk Sorak,0.5
+s997,Takashi Shimizu,1.0
+s1000,Joe Penna,1.0
+s1001,Ahishor Solomon,1.0
+s1002,Curtis Graham,1.0
+s1003,Gerardo Gatica,1.0
+s1007,Suhas Kadav,1.0
+s1008,Suhas Kadav,1.0
+s1009,Suhas Kadav,1.0
+s1010,Akshay Sanjeev Chavan,0.5
+s1010,Sumit Das,0.5
+s1014,John Madden,1.0
+s1016,Edward James Olmos,1.0
+s1017,Abhinay Deo,1.0
+s1018,Kiran Rao,1.0
+s1019,Abbas Tyrewala,1.0
+s1020,Ashutosh Gowariker,1.0
+s1021,Satyajit Bhatkal,1.0
+s1022,Anusha Rizvi,0.5
+s1022,Mahmood Farooqui,0.5
+s1023,Aamir Khan,1.0
+s1024,Shashank Khaitan,0.25
+s1024,Raj Mehta,0.25
+s1024,Neeraj Ghaywan,0.25
+s1024,Kayoze Irani,0.25
+s1025,Ryan Crego,1.0
+s1027,Cassi Simonds,1.0
+s1028,Guillermo del Toro,1.0
+s1030,Tony Abulu,1.0
+s1031,Mae Czarina Cruz,1.0
+s1032,Stefan Westerwelle,1.0
+s1034,Ron Howard,1.0
+s1035,Justin Benson,0.5
+s1035,Aaron Moorhead,0.5
+s1036,Niki Caro,1.0
+s1037,Mark Dennis,0.5
+s1037,Ben Foster,0.5
+s1038,Taranveer Singh,1.0
+s1040,TT The Artist,1.0
+s1042,Keiichi Sato,0.5
+s1042,Yasushi Kawamura,0.5
+s1043,Glenn Weiss,1.0
+s1047,Michael Civille,1.0
+s1051,Ryuichi Hiroki,1.0
+s1053,Paul Thomas Anderson,1.0
+s1054,One9,1.0
+s1055,Adriano Rudiman,1.0
+s1056,Luis Valdez,1.0
+s1067,Cheng Wei-hao,1.0
+s1068,Pass Patthanakumjon,1.0
+s1070,Buchi Babu Sana,1.0
+s1071,Fredrick Munk,1.0
+s1072,Suhas Kadav,1.0
+s1073,Suhas Kadav,1.0
+s1074,Suhas Kadav,1.0
+s1075,Suhas Kadav,1.0
+s1076,Moyoung Jin,0.14285714285714285
+s1076,Caroline Sá,0.14285714285714285
+s1076,Deepti Kakkar,0.14285714285714285
+s1076,Fahad Mustafa,0.14285714285714285
+s1076,Hikaru Toda,0.14285714285714285
+s1076,Chico Pereira,0.14285714285714285
+s1076,Elaine McMillion Sheldon,0.14285714285714285
+s1077,Suhas Kadav,1.0
+s1078,Suhas Kadav,1.0
+s1079,Suhas Kadav,1.0
+s1081,Zhao Ji,1.0
+s1084,Jamie Babbit,1.0
+s1086,Park Hoon-jung,1.0
+s1087,Dare Olaitan,1.0
+s1088,Hardik Mehta,1.0
+s1089,Ben Falcone,1.0
+s1090,Travon Free,0.5
+s1090,Martin Desmond Roe,0.5
+s1091,Angga Dwimas Sasongko,1.0
+s1097,Steve Rolston,1.0
+s1098,Shalini Kantayya,1.0
+s1099,Madonne Ashwin,1.0
+s1100,Enah Johnscott,1.0
+s1101,Braden R. Duemmler,1.0
+s1102,Cal Brunker,1.0
+s1103,Steve Pink,1.0
+s1104,Xiao Feng,1.0
+s1105,Vince Marcello,1.0
+s1106,Ricky Staub,1.0
+s1107,Patrick Durham,0.5
+s1107,Paul G. Volk,0.5
+s1108,BB Sasore,1.0
+s1109,Naseef Yusuf Izuddin,1.0
+s1110,Appie Boudellah,0.5
+s1110,Aram van de Rest,0.5
+s1111,Sylvie Verheyde,1.0
+s1112,Nick Moore,1.0
+s1113,Alex Zamm,1.0
+s1114,Roland Emmerich,1.0
+s1115,Rajkumar Hirani,1.0
+s1116,Rajesh Mapuskar,1.0
+s1118,Lina Al Abed,1.0
+s1119,James Wan,1.0
+s1120,David Hackl,1.0
+s1121,Takeshi Nozue,1.0
+s1122,Robert Luketic,1.0
+s1123,Subhash Kapoor,1.0
+s1125,Ringo Lam,1.0
+s1127,George Cukor,1.0
+s1129,Tony Giglio,1.0
+s1131,Hidenori Inoue,1.0
+s1132,Hidenori Inoue,1.0
+s1133,Hidenori Inoue,1.0
+s1134,Don Michael Paul,1.0
+s1135,Shinji Aramaki,0.5
+s1135,Masaru Matsumoto,0.5
+s1136,John Luessenhop,1.0
+s1137,Hanung Bramantyo,0.5
+s1137,Pandu Adjisurya,0.5
+s1138,Bashir El Deek,1.0
+s1139,Roman Polański,1.0
+s1140,Nelson McCormick,1.0
+s1141,Mic Rodgers,1.0
+s1142,Bejoy Nambiar,1.0
+s1143,Shawn Rech,1.0
+s1145,Peyton Reed,1.0
+s1146,Julian Schnabel,1.0
+s1147,Adrián García Bogliano,1.0
+s1148,Jose Gomez,1.0
+s1151,Jonathon Link,1.0
+s1152,Blair Simmons,1.0
+s1154,Justin Chadwick,1.0
+s1155,John Hillcoat,1.0
+s1156,Nadine Ibrahim,1.0
+s1157,Roman White,1.0
+s1160,Fermín Muguruza,1.0
+s1161,Mike Hodges,1.0
+s1163,Eylem Kaftan,1.0
+s1165,Fernando Ayllón,1.0
+s1166,Umesh Bist,1.0
+s1168,Massimiliano Camaiti,1.0
+s1171,Aleksey Tsitsilin,1.0
+s1172,Ali Tabrizi,1.0
+s1173,Kagiso Lediga,1.0
+s1174,Jung-ah Im,1.0
+s1176,Stephen Frears,1.0
+s1177,Takuma Sato,1.0
+s1178,Brody Chu,1.0
+s1179,Dimitri Logothetis,1.0
+s1184,Taketoshi Sado,1.0
+s1185,Li Weiran,1.0
+s1186,Chinaza Onuzo,1.0
+s1188,Anna Elizabeth James,1.0
+s1189,Vitor Brandt,1.0
+s1190,Troy Miller,1.0
+s1191,Liam O'Donnell,1.0
+s1192,Manny Rodriguez,0.5
+s1192,Jay Lavender,0.5
+s1193,Farah Nabulsi,1.0
+s1194,Adriano Rudiman,1.0
+s1195,Walter Taylaur,1.0
+s1196,Chris Smith,1.0
+s1197,Alain Brunard,1.0
+s1198,Tate Taylor,1.0
+s1199,Ladislaus Kiraly,1.0
+s1200,Oliver Stone,1.0
+s1203,Hemambar Jasti,1.0
+s1204,Steven Spielberg,1.0
+s1205,Taylor Morden,1.0
+s1208,Helena Coan,1.0
+s1209,Muharrem Gülmez,1.0
+s1210,Dolapo Adeleke,1.0
+s1212,Mahsun Kırmızıgül,1.0
+s1213,Can Ulkay,1.0
+s1215,Luis Alejandro Pérez,1.0
+s1216,Ketche,1.0
+s1217,Erol Özlevi,1.0
+s1219,Miguel Arteta,1.0
+s1220,Tolga Örnek,1.0
+s1221,Pablo Agüero,1.0
+s1222,Mohammad Irfan Ramly,1.0
+s1223,Kevin McManus,0.5
+s1223,Matthew McManus,0.5
+s1224,Ange Basterga,0.5
+s1224,Nicolas Lopez,0.5
+s1229,Gitanjali Rao,1.0
+s1231,Halitha Shameem,1.0
+s1233,Carlos Moreno,1.0
+s1234,Kayode Kasum,1.0
+s1235,Maribel Sánchez-Maroto,1.0
+s1237,Julien Leclercq,1.0
+s1238,Fajar Bustomi,1.0
+s1240,Taylor Hackford,1.0
+s1241,Lasse Hallström,1.0
+s1242,Amy Poehler,1.0
+s1243,Jared Hess,0.5
+s1243,Tyler Measom,0.5
+s1244,Mike Binder,1.0
+s1245,Abir Sengupta,1.0
+s1247,Sunny Lau,1.0
+s1248,Hidenori Inoue,1.0
+s1249,Emmett Malloy,1.0
+s1250,Xavier Maingon,0.5
+s1250,Marc-Antoine Hélard,0.5
+s1251,Milton Kremer,1.0
+s1252,Kevin Costner,1.0
+s1253,Marco Petry,1.0
+s1254,Andrew Duncan,0.5
+s1254,Ken Cunningham,0.5
+s1255,Barry Levinson,1.0
+s1256,Hidenori Inoue,1.0
+s1257,Liam Lynch,1.0
+s1259,Jérémie Degruson,0.5
+s1259,Ben Stassen,0.5
+s1260,Matt Ross,1.0
+s1261,Dani de la Orden,1.0
+s1262,Pablo Larraín,1.0
+s1264,John Erick Dowdle,1.0
+s1265,Jesse Peretz,1.0
+s1266,Ribhu Dasgupta,1.0
+s1267,Pablo Larraín,1.0
+s1268,Baran bo Odar,1.0
+s1270,Rizki Balki,1.0
+s1274,Shunsuke Kariyama,1.0
+s1277,Jeferson De,1.0
+s1279,Troy Miller,1.0
+s1280,Barry Avrich,1.0
+s1281,David Tryhorn,0.5
+s1281,Ben Nicholas,0.5
+s1282,Tirumala Kishore,1.0
+s1284,James Wan,1.0
+s1285,James Wan,1.0
+s1287,Huang Hsin-Yao,1.0
+s1289,Chris Weitz,1.0
+s1290,Saron Sakina,1.0
+s1291,J Blakeson,1.0
+s1292,Khalid Rahman,1.0
+s1293,Luis Ara,1.0
+s1294,Tharun Bhascker Dhaassyam,0.25
+s1294,B. V. Nandini Reddy,0.25
+s1294,Nag Ashwin,0.25
+s1294,Sankalp Reddy,0.25
+s1296,Prateek Vats,1.0
+s1298,Alex Merkin,1.0
+s1304,Ian Cheney,1.0
+s1305,Ben Simms,1.0
+s1306,Vikram Bhatt,1.0
+s1308,Dallas Jenkins,1.0
+s1310,Damián Romay,1.0
+s1312,Hamisha Daryani Ahuja,1.0
+s1313,Hong Khaou,1.0
+s1316,Mario Briongos,1.0
+s1317,Vinay Bharadwaj,1.0
+s1319,Michael Fimognari,1.0
+s1320,Eric D. Cabello Díaz,1.0
+s1323,Clara Martínez-Lázaro,1.0
+s1324,Monty Tiwa,1.0
+s1325,Ava DuVernay,1.0
+s1326,Alain Darborg,1.0
+s1327,Filip Zylber,1.0
+s1328,Ava DuVernay,1.0
+s1329,Joe Berlinger,1.0
+s1330,Julien Royal,1.0
+s1331,Brian Baugh,1.0
+s1334,Todd Phillips,1.0
+s1335,Henri Wong,1.0
+s1337,Maïa Sandoz,1.0
+s1338,Mostofa Sarwar Farooki,1.0
+s1341,Joseph Hsu,1.0
+s1342,Sam Levinson,1.0
+s1343,Jo Sung-hee,1.0
+s1344,Michèle Ohayon,1.0
+s1345,Rocco Ricciardulli,1.0
+s1346,Guo Jingming,1.0
+s1347,Jan Belcl,1.0
+s1348,Esteban Crespo,1.0
+s1352,Noé González,1.0
+s1354,Dennis Dugan,1.0
+s1358,Sarah Gavron,1.0
+s1359,Martin Scorsese,1.0
+s1360,Roger Donaldson,1.0
+s1361,Richard Arellano,1.0
+s1365,Jon Favreau,1.0
+s1367,Marco Pontecorvo,1.0
+s1368,Gregory Plotkin,1.0
+s1369,Lluís Quílez,1.0
+s1370,Jude Weng,1.0
+s1371,Simon Stone,1.0
+s1373,Noviandra Santosa,1.0
+s1375,Jeremy Grant,1.0
+s1377,Jeo Baby,1.0
+s1379,Glendyn Ivin,1.0
+s1380,Okey Oku,1.0
+s1382,Ifeanyi Ikpoenyi,1.0
+s1383,Chris Eneng Enaji,1.0
+s1387,Ángeles Reiné,1.0
+s1388,Paul Haggis,1.0
+s1389,Ramin Bahrani,1.0
+s1390,Nicol Paone,1.0
+s1391,Nick Rowland,1.0
+s1392,RZA,1.0
+s1394,Cooper Karl,1.0
+s1397,Gary Fleder,1.0
+s1398,J.A. Bayona,1.0
+s1399,Darren Lynn Bousman,1.0
+s1400,Lydia Dean Pilcher,0.5
+s1400,Ginny Mohler,0.5
+s1404,Cris D'Amato,1.0
+s1406,Mikael Håfström,1.0
+s1407,Eric Darnell,0.5
+s1407,Simon J. Smith,0.5
+s1408,Byeon Hee-sun,1.0
+s1410,Peter Facinelli,1.0
+s1411,Renuka Shahane,1.0
+s1412,Ross Kauffman,1.0
+s1413,Sung Do-jun,1.0
+s1414,Hanung Bramantyo,1.0
+s1415,Charles Gozali,0.5
+s1415,Bagus Bramanti,0.5
+s1416,James Toback,1.0
+s1417,Tiller Russell,1.0
+s1418,Francisco D'Eufemia,1.0
+s1419,Chris Rock,1.0
+s1420,Juliet May,1.0
+s1421,Stanley Nelson,1.0
+s1422,Olivier Nakache,0.5
+s1422,Éric Toledano,0.5
+s1423,Prakash Jha,1.0
+s1424,Rohan Sippy,1.0
+s1425,Ross Venokur,1.0
+s1427,Prakash Jha,1.0
+s1429,Rohena Gera,1.0
+s1433,Maite Ruiz De Austri,1.0
+s1434,Jastis Arimba,1.0
+s1435,Eric Summer,0.5
+s1435,Éric Warin,0.5
+s1436,Kornél Mundruczó,1.0
+s1437,Alejandro Ruax,0.5
+s1437,Ramiro Martínez,0.5
+s1439,Florent Bodin,1.0
+s1442,Sohail Khan,1.0
+s1445,Gabriele Muccino,1.0
+s1446,Hallvard Bræin,1.0
+s1447,Jeff Tremaine,1.0
+s1448,Christian Alvart,1.0
+s1451,Robert Townsend,1.0
+s1452,Jeff Deverett,1.0
+s1453,Ron Krauss,1.0
+s1454,Brian Robbins,1.0
+s1455,Jeff Stilson,1.0
+s1457,Sean Penn,1.0
+s1459,Mark McQueen,1.0
+s1460,Melanie Mayron,1.0
+s1462,Donald Petrie,1.0
+s1464,Tony Collingwood,1.0
+s1465,Jennifer Beamish,0.5
+s1465,Toby Trackman,0.5
+s1468,Jaume Collet-Serra,1.0
+s1469,Kim Dong-kyu,1.0
+s1470,Lasse Hallström,1.0
+s1471,Shaz Bennett,1.0
+s1473,Samar Shaikh,1.0
+s1475,Archie Hekagery,1.0
+s1476,Sabrina Rochelle Kalangie,1.0
+s1480,Cosima Spender,1.0
+s1482,Liao Shih-han,1.0
+s1485,Arnon Manor,0.5
+s1485,Timothy Ware-Hill,0.5
+s1486,Gore Verbinski,1.0
+s1487,Al Campbell,0.5
+s1487,Alice Mathias,0.5
+s1489,Maïwenn,1.0
+s1491,Richard Weston,1.0
+s1492,Vikramaditya Motwane,1.0
+s1494,Prime Cruz,1.0
+s1495,Robert Rodriguez,1.0
+s1496,Andibachtiar Yusuf,1.0
+s1497,Yandy Laurens,1.0
+s1498,Cathy Garcia-Molina,1.0
+s1499,John Mitchell,0.5
+s1499,Jeremy Kipp Walker,0.5
+s1500,George Clooney,1.0
+s1501,Liu Kuang-hui,1.0
+s1502,Roger Kumble,1.0
+s1503,Kristian Mercado,1.0
+s1505,Daan Jansen,0.5
+s1505,Stijn Verlinde,0.5
+s1508,Jay Grace,1.0
+s1510,Paul Dugdale,1.0
+s1511,James Haslam,1.0
+s1512,Muhammad Ali,1.0
+s1513,Thomas Toby Parkinson,1.0
+s1514,John Putch,1.0
+s1516,Sam Macaroni,1.0
+s1518,George C. Wolfe,1.0
+s1520,Yasmin Ahmad,1.0
+s1521,Sudha Kongara,0.25
+s1521,Vignesh Shivan,0.25
+s1521,Gautham Vasudev Menon,0.25
+s1521,Vetri Maaran,0.25
+s1522,Yasmin Ahmad,1.0
+s1523,Yasmin Ahmad,1.0
+s1524,Juan Camilo Pinzon,1.0
+s1525,Lin Oeding,1.0
+s1526,Naya Anindita,1.0
+s1527,Antoinette Jadaone,1.0
+s1530,JP Habac,1.0
+s1531,Alexx Media,1.0
+s1532,Farishad I. Latjuba,1.0
+s1533,Andrucha Waddington,0.5
+s1533,Pedro Waddington,0.5
+s1534,Picky Talarico,1.0
+s1535,Jun Lana,1.0
+s1537,Brad Peyton,1.0
+s1538,Lee Daniels,1.0
+s1541,Tom Ford,1.0
+s1542,Ellena Wood,0.5
+s1542,Jesse Vile,0.5
+s1543,Vir Das,1.0
+s1545,Miranda de Pencier,1.0
+s1550,Farhad Safinia,1.0
+s1551,Shaun Paul Piccinino,1.0
+s1557,Eddie Rosas,1.0
+s1558,Frank E. Abney III,1.0
+s1559,James D. Stern,0.5
+s1559,Fernando Villena,0.5
+s1561,Ryan Murphy,1.0
+s1562,Girish Malik,1.0
+s1564,Deepa Mehta,1.0
+s1565,Lai Chun-yu,1.0
+s1566,Theodore Boborol,1.0
+s1567,Mae Czarina Cruz,1.0
+s1568,Jun Lana,1.0
+s1569,Jun Lana,1.0
+s1572,Sydney Sibilia,1.0
+s1576,Josiah Ng,1.0
+s1577,Kirk Wise,1.0
+s1581,Beth Sleven,0.3333333333333333
+s1581,Allan Jacobsen,0.3333333333333333
+s1581,Kevin Wotton,0.3333333333333333
+s1582,Steve Ball,1.0
+s1583,John Hillcoat,1.0
+s1585,Tate Taylor,1.0
+s1587,Jalil Lespert,1.0
+s1588,Su I-Hsuan,0.3333333333333333
+s1588,Chuang Shiang-an,0.3333333333333333
+s1588,Liu Yi,0.3333333333333333
+s1589,Clint Butler,1.0
+s1592,Erik Kling,0.5
+s1592,Kevin Peaty,0.5
+s1593,Detlev Buck,1.0
+s1596,David Fincher,1.0
+s1598,Amanda Raymond,1.0
+s1599,Jason Paul Laxamana,1.0
+s1600,Marc Fouchard,1.0
+s1601,Darragh O'Connell,1.0
+s1602,Roberto Santucci,1.0
+s1603,Dado C. Lumibao,1.0
+s1605,August Jakobsson,1.0
+s1607,Anna Wieczur-Bluszcz,1.0
+s1609,McG,1.0
+s1610,Damien O’Connor,1.0
+s1611,Ron Howard,1.0
+s1613,Jon Favreau,1.0
+s1614,Richard Laxton,1.0
+s1617,Gil Kenan,1.0
+s1618,Phil Burgers,1.0
+s1621,Pierre Morel,1.0
+s1622,Simon Wincer,1.0
+s1625,Ron Howard,1.0
+s1627,Brian Henson,1.0
+s1630,Derick Cabrido,1.0
+s1631,Marla M. Ancheta,1.0
+s1632,Jen McGowan,1.0
+s1633,Bernie Denk,1.0
+s1634,Brian Skiba,1.0
+s1636,Stanley Moore,0.5
+s1636,Alex Woo,0.5
+s1637,Oliver Bokelberg,1.0
+s1638,Ángel Gómez Hernández,1.0
+s1643,Ludovico Di Martino,1.0
+s1644,Lee Chung-hyun,1.0
+s1645,Barry Gonzalez,1.0
+s1646,Brian Volk-Weiss,1.0
+s1647,Matthew Michael Carnahan,1.0
+s1648,Cathy Garcia-Molina,1.0
+s1649,Eric Bress,1.0
+s1651,Paul Dugdale,1.0
+s1652,Chris Columbus,1.0
+s1653,V Vignarajan,1.0
+s1654,V Vignarajan,1.0
+s1655,BB Sasore,1.0
+s1656,Greg Rankin,0.5
+s1656,TJ Sullivan,0.5
+s1657,Ron Howard,1.0
+s1658,Carlos Sorín,1.0
+s1660,Matt Eskandari,1.0
+s1661,Grant Singer,1.0
+s1663,Mohammad Adel,1.0
+s1664,Debbie Allen,1.0
+s1665,Robert Rodriguez,1.0
+s1666,Victor Gatonye,1.0
+s1667,Stephen Chiodo,1.0
+s1670,Will McCormack,0.5
+s1670,Michael Govier,0.5
+s1672,Monica Floyd,1.0
+s1674,Anurag Kashyap,1.0
+s1675,Siddique,1.0
+s1676,Danish Aslam,1.0
+s1677,Vibhu Virender Puri,1.0
+s1678,Cathy Garcia-Molina,1.0
+s1679,Anurag Kashyap,1.0
+s1680,Rohit Shetty,1.0
+s1681,Ribhu Dasgupta,1.0
+s1682,Mike Rohl,1.0
+s1683,Cathy Garcia-Molina,1.0
+s1684,Shyam Benegal,1.0
+s1686,Takeshi Fukunaga,1.0
+s1687,Leslie Small,1.0
+s1690,Jeff Nichols,1.0
+s1691,Sabaah Folayan,0.5
+s1691,Damon Davis,0.5
+s1692,Justin G. Dyck,1.0
+s1695,Cody Cameron,0.5
+s1695,Kris Pearn,0.5
+s1696,Justin G. Dyck,1.0
+s1700,Michael Curtiz,1.0
+s1701,Damián Romay,1.0
+s1703,Avinash Walzade,1.0
+s1704,David E. Talbert,1.0
+s1705,Renata Terra,1.0
+s1706,Edoardo Ponti,1.0
+s1707,Mateo Gil,1.0
+s1708,Cathy Garcia-Molina,1.0
+s1710,Paul Soriano,1.0
+s1711,Ryan Coogler,1.0
+s1713,Anurag Basu,1.0
+s1714,Lucas Santa Ana,1.0
+s1715,Nelson McCormick,1.0
+s1716,Carla Barros,1.0
+s1721,Ulrike Kofler,1.0
+s1722,Steven Bognar,0.5
+s1722,Julia Reichert,0.5
+s1726,Kunle Afolayan,1.0
+s1728,Weica Wang,1.0
+s1729,Aitor Arregi,0.3333333333333333
+s1729,Jon Garaño,0.3333333333333333
+s1729,Jose Mari Goenaga,0.3333333333333333
+s1730,Kevin Pollak,1.0
+s1732,Otoja Abit,1.0
+s1733,Antoinette Jadaone,1.0
+s1734,Alejandro Hartmann,1.0
+s1735,Maxwell McGuire,1.0
+s1736,Ruel S. Bayani,1.0
+s1737,Martin Wood,1.0
+s1740,Justin G. Dyck,1.0
+s1742,Narendra Nath,1.0
+s1743,Jan-Peter Horns,1.0
+s1744,Tatsushi Omori,1.0
+s1745,Estela Renner,1.0
+s1748,Zeek Earl,0.5
+s1748,Christopher Caldwell,0.5
+s1750,Michael Kampa,1.0
+s1752,Chanda Bell,1.0
+s1753,Chanda Bell,1.0
+s1754,Jennifer Westcott,1.0
+s1762,Richard Greenberg,1.0
+s1763,Peter Berg,1.0
+s1764,Nicolas Pesce,1.0
+s1765,Oliver Stone,1.0
+s1768,J.A. Bayona,1.0
+s1769,Christopher Cain,1.0
+s1771,Shaun Paul Piccinino,1.0
+s1772,Juliana Vicente,1.0
+s1773,Harald Zwart,1.0
+s1775,Stacia Crawford,1.0
+s1776,Remi Weekes,1.0
+s1777,Tope Oshin,1.0
+s1778,Terrie Samundra,1.0
+s1781,Olivier Marchal,1.0
+s1784,Santiago Alvarado Ilarri,1.0
+s1785,Frasco Mortiz,1.0
+s1786,John Whitesell,1.0
+s1787,Antonio Díaz,1.0
+s1788,Nimród Antal,1.0
+s1789,Bartosz M. Kowalski,1.0
+s1790,James Tovell,1.0
+s1793,Matías Gueilburt,1.0
+s1794,Natasha Lyonne,1.0
+s1795,Chang Chin-jung,0.5
+s1795,Chen Rong-hui,0.5
+s1796,Rajkumar Santoshi,1.0
+s1797,Lance Daly,1.0
+s1798,Unjoo Moon,1.0
+s1799,Gil Baroni,1.0
+s1801,Thierry Demaizière,0.5
+s1801,Alban Teurlai,0.5
+s1802,Glen Keane,1.0
+s1803,Chris Sivertson,1.0
+s1806,Kief Davidson,0.5
+s1806,Pedro Kos,0.5
+s1807,Jarand Herdal,1.0
+s1808,Dan Villegas,1.0
+s1809,Chris Foggin,1.0
+s1810,Cathy Garcia-Molina,1.0
+s1811,Kim Nguyen,1.0
+s1812,Karen Maine,1.0
+s1813,Tim Neeves,1.0
+s1815,Ben Wheatley,1.0
+s1816,Richard Weston,1.0
+s1817,Don Michael Paul,1.0
+s1818,Maroun Baghdadi,1.0
+s1819,Philippe Aractingi,1.0
+s1820,Amin Dora,1.0
+s1821,Philippe Aractingi,1.0
+s1822,Philippe Aractingi,1.0
+s1823,Maroun Baghdadi,1.0
+s1824,Rana Eid,1.0
+s1825,Daniel Joseph,1.0
+s1826,Randa Chahal Sabbag,1.0
+s1827,Maroun Baghdadi,1.0
+s1828,Philippe Aractingi,1.0
+s1830,Ziad Doueiri,1.0
+s1831,Shady Hanna,1.0
+s1832,Maroun Baghdadi,1.0
+s1833,Josef Fares,1.0
+s1834,Sam Fell,0.5
+s1834,Chris Butler,0.5
+s1836,Ross Boyask,1.0
+s1837,David 'Tosh' Gitonga,0.5
+s1837,Michael Jones,0.5
+s1839,Ti West,1.0
+s1841,Manolo Caro,1.0
+s1843,Aaron Sorkin,1.0
+s1844,Levan Gabriadze,1.0
+s1845,Rachel Talalay,1.0
+s1846,Sam Liu,1.0
+s1847,Peter Mimi,1.0
+s1850,Hanung Bramantyo,1.0
+s1851,Lasja Fauzia Susatyo,1.0
+s1854,Pavitra Chalam,0.5
+s1854,Akshay Shankar,0.5
+s1856,Kevin Ko,0.5
+s1856,Peter Tsi,0.5
+s1857,Caroline Suh,1.0
+s1858,Carlos Pérez Osorio,1.0
+s1859,Ken Ghosh,1.0
+s1860,Blair Simmons,1.0
+s1862,Indra Kumar,1.0
+s1863,B. Subhash,1.0
+s1864,Harshavardhan Kulkarni,1.0
+s1866,Neeraj Vora,1.0
+s1867,Rajkumar Santoshi,1.0
+s1868,Alex Merkin,1.0
+s1870,Puneet Khanna,1.0
+s1871,Meltem Bozoflu,1.0
+s1873,Radha Blank,1.0
+s1875,Bigflo & Oli,0.5
+s1875,Jérémie Levypon,0.5
+s1877,Eduardo Pinto,1.0
+s1880,Steve Brill,1.0
+s1881,Pavel Kostomarov,1.0
+s1882,Mike Elliott,1.0
+s1883,Francis Whately,1.0
+s1884,Jon Izen,1.0
+s1885,Christopher Nolen,1.0
+s1887,Alastair Fothergill,0.3333333333333333
+s1887,Jonnie Hughes,0.3333333333333333
+s1887,Keith Scholey,0.3333333333333333
+s1888,Amy Segal,1.0
+s1889,Umut Aral,1.0
+s1892,Umut Kirca,1.0
+s1893,Alex Woo,0.5
+s1893,Stanley Moore,0.5
+s1897,Kenneth Gyang,1.0
+s1898,Sudhir Mishra,1.0
+s1899,Domenico de Feudis,1.0
+s1900,Burak Aksak,1.0
+s1901,Oz Rodriguez,1.0
+s1902,Salvador Espinosa,1.0
+s1903,Adrian Teh,1.0
+s1904,Brad Silberling,1.0
+s1905,Elsa Flores Almaraz,0.5
+s1905,Richard J Montoya,0.5
+s1906,Carey McKenzie,1.0
+s1910,Gary Ross,1.0
+s1912,Adam Bolt,1.0
+s1913,Taika Waititi,1.0
+s1914,Lindsey Cordero,0.5
+s1914,Armando Croda,0.5
+s1917,David LaChapelle,1.0
+s1920,Mostafa Abu Seif,1.0
+s1921,Faris Godus,1.0
+s1922,Rod Lurie,1.0
+s1925,Stacie Passon,1.0
+s1927,Jenny Popplewell,1.0
+s1928,Florian Schott,1.0
+s1931,Tom Whitworth,1.0
+s1932,Joe Mantello,1.0
+s1935,Lee Hirsch,1.0
+s1936,Page Hurwitz,1.0
+s1937,Dallas Jackson,1.0
+s1938,Lee Hirsch,1.0
+s1939,Rajat Kapoor,1.0
+s1940,Abhishek Chaubey,1.0
+s1941,Rohit Shetty,1.0
+s1942,Ken Ghosh,1.0
+s1943,Abhishek Chaubey,1.0
+s1944,Imtiaz Ali,1.0
+s1945,Indra Kumar,1.0
+s1946,Navdeep Singh,1.0
+s1947,Anees Bazmee,1.0
+s1951,Rikhil Bahadur,1.0
+s1954,Ozan Açıktan,1.0
+s1958,Shawn Levy,1.0
+s1960,Harry Bradbeer,1.0
+s1961,Joshua Tickell,0.5
+s1961,Rebecca Harrell Tickell,0.5
+s1963,Sophia Nahli Allison,1.0
+s1964,Norihisa Hiranuma,1.0
+s1965,Shigeaki Kubo,1.0
+s1966,Shigeaki Kubo,0.5
+s1966,Tsuyoshi Nakakuki,0.5
+s1967,Shigeaki Kubo,0.5
+s1967,Tsuyoshi Nakakuki,0.5
+s1968,Yudai Yamaguchi,1.0
+s1969,Shigeaki Kubo,1.0
+s1970,Shigeaki Kubo,1.0
+s1971,Marwan Hamed,1.0
+s1972,Smeep Kang,1.0
+s1973,Raja Chanda,1.0
+s1975,Tigmanshu Dhulia,1.0
+s1976,Akashdeep,1.0
+s1977,Rajesh Ganguly,1.0
+s1978,Alankrita Shrivastava,1.0
+s1982,Chandra Liow,1.0
+s1983,Sekhar Kammula,1.0
+s1985,Florent Bodin,1.0
+s1986,Gary Andrews,1.0
+s1987,Sekhar Kammula,1.0
+s1988,Merawi Gerima,1.0
+s1993,Kubhaer T. Jethwani,1.0
+s1996,Antonio Campos,1.0
+s1997,Carles Torras,1.0
+s1998,James Watkins,1.0
+s1999,Philippa Lowthorpe,1.0
+s2000,Pailin Wedel,1.0
+s2001,Chris Howe,1.0
+s2002,Peter Sollett,1.0
+s2004,Raja Gosnell,1.0
+s2005,Steve Bencich,1.0
+s2006,Tosin Coker,1.0
+s2008,Javier Colinas,1.0
+s2011,Dean DeBlois,1.0
+s2012,Reinhard Klooss,1.0
+s2015,Shaun Mir,1.0
+s2016,Satish Rajwade,1.0
+s2017,Abhijeet Deshpande,1.0
+s2018,Mahesh Manjrekar,1.0
+s2019,Mahesh Manjrekar,1.0
+s2020,Prakash Kunte,1.0
+s2021,Manish Saini,1.0
+s2023,Kenny Ortega,1.0
+s2024,Makarand Mane,1.0
+s2025,Hakan Algül,1.0
+s2026,Vijay Maurya,1.0
+s2027,Sameer Patil,1.0
+s2028,Kenzo Maihara,0.5
+s2028,Amandha Wyanto,0.5
+s2029,Ahmed Nader Galal,1.0
+s2030,McG,1.0
+s2031,Arati Kadav,1.0
+s2032,Maïmouna Doucouré,1.0
+s2034,Pepe Mora,1.0
+s2035,Marcos Carnevale,1.0
+s2036,Jeff Orlowski,1.0
+s2037,Cho Il,1.0
+s2039,Pippa Ehrlich,0.5
+s2039,James Reed,0.5
+s2040,Tolga Karaçelik,1.0
+s2042,Davis Guggenheim,1.0
+s2044,Philip Barantini,1.0
+s2046,Charlie Kaufman,1.0
+s2047,Jayan Moodley,1.0
+s2049,Abba T. Makama,1.0
+s2050,Antoinette Jadaone,1.0
+s2051,Junior Carelli,0.5
+s2051,Rudge Campos,0.5
+s2052,Ertanto Robby Soediskam,1.0
+s2053,Mark Steven Johnson,1.0
+s2056,Felix Binder,1.0
+s2057,Thor Freudenthal,1.0
+s2058,Nguyen Thanh Tung,1.0
+s2060,Baltasar Kormákur,1.0
+s2061,Dan Villegas,1.0
+s2062,Conrad Helten,1.0
+s2066,Ayumu Watanabe,1.0
+s2068,Hitoshi Namba,1.0
+s2072,Chris Miller,1.0
+s2073,Sean Anders,1.0
+s2075,Abbas Mustan,1.0
+s2076,Duncan McMath,1.0
+s2077,Dan Forgione,0.3333333333333333
+s2077,Pete Jacobs,0.3333333333333333
+s2077,Matt Whitlock,0.3333333333333333
+s2078,Francesco Carnesecchi,1.0
+s2080,Raja Gosnell,1.0
+s2081,Greg Tiernan,1.0
+s2082,Mark Thornton,0.5
+s2082,Todd Kauffman,0.5
+s2083,Shamzu Zayba,1.0
+s2084,Jesse V. Johnson,1.0
+s2085,Brett Haley,1.0
+s2088,Chris Roland,0.5
+s2088,Maradona Dias Dos Santos,0.5
+s2089,David Galán Galindo,1.0
+s2091,David Moreton,1.0
+s2092,Lester Hsi,1.0
+s2093,Cyrus Nowrasteh,1.0
+s2095,Isabel Sandoval,1.0
+s2096,Nathan Wiley,1.0
+s2101,Wayne Blair,1.0
+s2104,Atul Sabharwal,1.0
+s2105,Bernardo Arellano,1.0
+s2108,Trish Sie,1.0
+s2109,Hong Won-ki,1.0
+s2111,Khaled Marei,1.0
+s2112,Sebastián Schindel,1.0
+s2115,Prakash Satam,1.0
+s2116,Fred Wolf,1.0
+s2117,Niyi Akinmolayan,1.0
+s2118,Sammaria Sari Simanjuntak,1.0
+s2120,Chairun Nissa,1.0
+s2121,Tom Hooper,1.0
+s2122,Sergei Bodrov,1.0
+s2127,Ashutosh Gowariker,1.0
+s2129,Anna Stone,1.0
+s2130,Cory Edwards,1.0
+s2131,Faraday Okoro,1.0
+s2132,Blair Simmons,1.0
+s2133,Henry Joost,0.5
+s2133,Ariel Schulman,0.5
+s2138,Rebecca Zlotowski,1.0
+s2139,Antonio Campos,1.0
+s2140,Antonio Campos,1.0
+s2142,Sharan Sharma,1.0
+s2143,Rob Minkoff,1.0
+s2144,Tyler Spindel,1.0
+s2147,Vicky Wight,1.0
+s2148,Kunle Afolayan,1.0
+s2150,Marc Meyers,1.0
+s2151,Franziska Meyer Price,1.0
+s2155,Steven Rinella,1.0
+s2156,Richard Weston,1.0
+s2160,Laura Terruso,1.0
+s2162,Martín Sastre,1.0
+s2164,Franck Nataf,1.0
+s2165,Pascal Amanfo,1.0
+s2167,Stanley Moore,0.5
+s2167,Alex Woo,0.5
+s2168,Savage Steve Holland,1.0
+s2170,Kristian Mercado,1.0
+s2172,Mike Doyle,1.0
+s2173,Darren Grant,1.0
+s2177,Mike Gunther,1.0
+s2178,Steve Ball,1.0
+s2180,Joseph Ruben,1.0
+s2183,Mfanelo Ngoma,1.0
+s2184,Colin Minihan,1.0
+s2186,Regina Welker,0.5
+s2186,Nina Wels,0.5
+s2187,Honey Trehan,1.0
+s2188,Katleho Ramaphakela,0.5
+s2188,Rethabile Ramaphakela,0.5
+s2189,Ariel Boles,1.0
+s2192,Álvaro Delgado-Aparicio L.,1.0
+s2194,Venkatesh Maha,1.0
+s2195,Nopparoj Chotmunkongsit,1.0
+s2196,Aniedi Anwah,1.0
+s2197,Mickey Fonseca,1.0
+s2198,Matias Mariani,1.0
+s2199,Jan Komasa,1.0
+s2200,Sue Kim,1.0
+s2201,Paul Solet,1.0
+s2203,Ben Kasulke,1.0
+s2205,Gagan Puri,1.0
+s2206,Teddy Chan,1.0
+s2207,Bhavin Wadia,1.0
+s2208,Tony Bancroft,0.5
+s2208,Scott Christian Sava,0.5
+s2209,Greg Rankin,0.5
+s2209,TJ Sullivan,0.5
+s2210,Tope Alake,1.0
+s2211,Fernando González Molina,1.0
+s2212,Yuki Tanada,1.0
+s2214,Vince Marcello,1.0
+s2215,Alex Gibney,1.0
+s2216,Ahn Byoung-wook,1.0
+s2217,Sibusiso Khuzwayo,1.0
+s2220,Lisa Cortés,0.5
+s2220,Farah X,0.5
+s2221,Wilson Yip,1.0
+s2222,Dave Skinner,0.5
+s2222,Freddie Waters,0.5
+s2225,Denis Do,1.0
+s2229,Leslye Davis,0.5
+s2229,Catrin Einhorn,0.5
+s2232,Toka McBaror,0.5
+s2232,Tunde Apalowo,0.5
+s2233,Peter Sullivan,1.0
+s2234,Axelle Laffont,1.0
+s2235,Moses Inwang,1.0
+s2240,Daniel Oriahi,1.0
+s2241,Stefano Mordini,1.0
+s2243,Hayden Guppy,1.0
+s2244,Stéphane de Freitas,1.0
+s2245,André Odendaal,0.5
+s2245,Johan Vorster,0.5
+s2246,Cassia Dian,1.0
+s2248,Amro Salah,1.0
+s2249,Sue Ding,1.0
+s2251,Gina Prince-Bythewood,1.0
+s2252,Wouter Bouvijn,1.0
+s2253,Funke Akindele,1.0
+s2257,Bryn Evans,1.0
+s2258,Cristina Costantini,0.5
+s2258,Kareem Tabsch,0.5
+s2260,Hannah Fidell,1.0
+s2261,Chris Renaud,0.5
+s2261,Kyle Balda,0.5
+s2262,Scott Zabielski,1.0
+s2263,Coodie,0.5
+s2263,Chike,0.5
+s2264,QLF,1.0
+s2265,Sachin Kundalkar,1.0
+s2266,Puri Jagannadh,1.0
+s2267,Vishal Mahadkar,1.0
+s2268,Anurag Kashyap,0.25
+s2268,Dibakar Banerjee,0.25
+s2268,Karan Johar,0.25
+s2268,Zoya Akhtar,0.25
+s2269,Anthony D'Souza,1.0
+s2270,Soumendra Padhi,1.0
+s2271,David Dhawan,1.0
+s2272,Fuwad Khan,1.0
+s2273,Nishikant Kamat,1.0
+s2274,Krish,1.0
+s2275,Kabir Sadanand,1.0
+s2276,Rachit Kusonkoonsiri,1.0
+s2277,Sudhir Mishra,1.0
+s2278,Shoojit Sircar,1.0
+s2279,Omung Kumar,1.0
+s2280,Ribhu Dasgupta,1.0
+s2281,Satish Rajwade,1.0
+s2282,Umesh Shukla,1.0
+s2283,Devika Bhagat,1.0
+s2284,Takashi Doscher,1.0
+s2285,Shubham Singh,1.0
+s2286,Abbas Alibhai Burmawalla,0.5
+s2286,Mastan Alibhai Burmawalla,0.5
+s2287,Luv Ranjan,1.0
+s2288,Vikas Bahl,1.0
+s2289,Bejoy Nambiar,1.0
+s2290,Neeraj Pandey,1.0
+s2291,Aanand Rai,1.0
+s2292,Gurmmeet Singh,1.0
+s2295,LP,1.0
+s2296,Rako Prijanto,1.0
+s2297,Raoul Peck,1.0
+s2301,Shirley Frimpong-Manso,1.0
+s2303,Fabio Ock,0.5
+s2303,Joana Mazzucchelli,0.5
+s2305,Sabina Fedeli,0.5
+s2305,Anna Migotto,0.5
+s2308,Kyran Kelly,1.0
+s2309,Salvador Calvo,1.0
+s2310,Cem Yılmaz,1.0
+s2311,Barry Avrich,1.0
+s2312,Bruce Beresford,1.0
+s2313,Cem Yılmaz,1.0
+s2315,Matthew Vaughn,1.0
+s2316,Michael Duggan,1.0
+s2317,Almudena Carracedo,0.5
+s2317,Robert Bahar,0.5
+s2318,Paul Verhoeven,1.0
+s2320,Younuts!,1.0
+s2322,Troy Miller,1.0
+s2324,Obi Emelonye,1.0
+s2325,Rako Prijanto,1.0
+s2326,Daniel Effiong,1.0
+s2327,Abhijit Panse,1.0
+s2329,Rachel Griffiths,1.0
+s2331,David Dobkin,1.0
+s2333,Oluseyi Asurf,1.0
+s2334,Eduardo Roy Jr.,1.0
+s2337,Abhijit Panse,1.0
+s2339,Ravikanth Perepu,1.0
+s2340,Sooraj R. Barjatya,1.0
+s2341,Sooraj R. Barjatya,1.0
+s2342,Bonni Cohen,0.5
+s2342,Jon Shenk,0.5
+s2343,Anvita Dutt,1.0
+s2345,Gaspar Antillo,1.0
+s2346,Eric Notarnicola,1.0
+s2348,Musthafa,1.0
+s2349,Ishaya Bako,1.0
+s2351,Kate Mulleavy,0.5
+s2351,Laura Mulleavy,0.5
+s2352,Akhigbe Ilozobhie,1.0
+s2354,Apurva Dhar Badgaiyann,1.0
+s2355,Youssef Chahine,1.0
+s2357,Elissa Down,1.0
+s2359,Guillaume Pierret,1.0
+s2361,Ozan Açıktan,1.0
+s2362,Youssef Chahine,1.0
+s2364,Olivier Assayas,1.0
+s2365,Junichi Sato,0.5
+s2365,Tomotaka Shibayama,0.5
+s2366,Youssef Chahine,1.0
+s2367,Youssef Chahine,1.0
+s2368,Youssef Chahine,1.0
+s2369,Youssef Chahine,1.0
+s2370,Youssef Chahine,1.0
+s2371,Pablo Aulita,1.0
+s2372,Eduardo Roy Jr.,1.0
+s2373,Manatsanun Phanlerdwongsakul,1.0
+s2374,Youssef Chahine,1.0
+s2375,Georges Hachem,1.0
+s2376,Youssef Chahine,1.0
+s2377,Youssef Chahine,1.0
+s2378,Peter Lepeniotis,1.0
+s2380,Jim Hosking,1.0
+s2381,Paco Aguilar,1.0
+s2382,Obi Emelonye,1.0
+s2383,Greg McLean,1.0
+s2386,Juan José Campanella,1.0
+s2387,Adrian Teh,1.0
+s2388,Ishaya Bako,1.0
+s2390,A. Raajdheep,1.0
+s2392,Fajar Bustomi,0.5
+s2392,Pidi Baiq,0.5
+s2393,Nicholas Kharkongor,1.0
+s2394,Spike Lee,1.0
+s2398,Michael McKay,1.0
+s2399,Kitaro Kosaka,1.0
+s2403,Ali F. Mostafa,1.0
+s2404,Ayman Makram,1.0
+s2406,Rob Seidenglanz,1.0
+s2408,George Gallo,1.0
+s2411,Park Hoon-jung,1.0
+s2412,Ry Russo-Young,1.0
+s2413,Barbara Białowąs,0.5
+s2413,Tomasz Mandes,0.5
+s2414,Akhil Paul,0.5
+s2414,Anas Khan,0.5
+s2415,Kanika Batra,1.0
+s2417,Michael Cristofer,1.0
+s2419,Mohamed Khan,1.0
+s2420,Adriana Trigiani,1.0
+s2421,Anurag Kashyap,1.0
+s2422,Moses Inwang,1.0
+s2424,Phil Sgriccia,1.0
+s2425,Olivier Megaton,1.0
+s2428,Andaç Haznedaroğlu,1.0
+s2429,Murat Kepez,1.0
+s2430,Ahmed Nader Galal,1.0
+s2431,Greta Gerwig,1.0
+s2432,Sam Rega,1.0
+s2434,Wael Ehsan,1.0
+s2435,Inas El-Degheidy,1.0
+s2436,Wael Ehsan,1.0
+s2437,Ahmed Al-Badry,1.0
+s2438,Sameh Abdulaziz,1.0
+s2439,Khaled Marei,1.0
+s2440,Wael Ihsan,1.0
+s2442,Izidore K. Musallam,1.0
+s2443,Sherif Arafa,1.0
+s2444,Yasir Al Yasiri,1.0
+s2446,Safdar Rahman,1.0
+s2447,Tomas Brickhill,1.0
+s2449,Hani Al-Shaibani,1.0
+s2452,Mamoru Hosoda,1.0
+s2455,James Franco,1.0
+s2456,Niall Johnson,1.0
+s2457,Michael Damian,1.0
+s2458,Ahmed Zain,1.0
+s2459,Angshuman Ghosh,1.0
+s2461,Youssef Chahine,1.0
+s2464,Ahmed Zein,1.0
+s2465,Ahmed Zein,1.0
+s2466,Alejandro Montiel,1.0
+s2468,Fernando Frías de la Parra,1.0
+s2469,Madeleine Parry,1.0
+s2470,Yu Yang,1.0
+s2471,Jesse Warn,1.0
+s2472,Josh Safdie,0.5
+s2472,Benny Safdie,0.5
+s2475,Angga Dwimas Sasongko,1.0
+s2476,Rano Karno,1.0
+s2478,Ramsey Nouah,1.0
+s2479,Hiromasa Yonebayashi,0.3333333333333333
+s2479,Yoshiyuki Momose,0.3333333333333333
+s2479,Akihiko Yamashita,0.3333333333333333
+s2480,Michael Showalter,1.0
+s2481,Norm Hiscock,0.2
+s2481,Gary Howsam,0.2
+s2481,Mike Smith,0.2
+s2481,John Paul Tremblay,0.2
+s2481,Robb Wells,0.2
+s2482,Rako Prijanto,1.0
+s2483,Almunsif Alsuwaisi,1.0
+s2484,Fouad Al Shatti,1.0
+s2485,Fouad El-Mohandes,1.0
+s2486,Andrés Feddersen,1.0
+s2488,Samir Al Asfory,1.0
+s2489,Hussein Kamal,1.0
+s2490,Hussein Kamal,1.0
+s2491,Hassan AbdulSalam,1.0
+s2492,Houssam El-Din Mustafa,1.0
+s2493,Muhammad Fadl,0.5
+s2493,Hany Motawie,0.5
+s2494,Lonzo Nzekwe,1.0
+s2495,Alex Timbers,0.5
+s2495,Sam Wrench,0.5
+s2497,Rebecca Johnson,1.0
+s2498,Ava DuVernay,1.0
+s2499,Carlos Morett,1.0
+s2501,Megha Ramaswamy,1.0
+s2502,Saeed Hamed,1.0
+s2503,Sherif Arafa,1.0
+s2504,Ahmed Al-Badry,1.0
+s2505,Ali Ragab,1.0
+s2506,Ahmad El-Badri,1.0
+s2507,Ahmad El-Badri,1.0
+s2508,Marcus Raboy,1.0
+s2510,Wael Ehsan,1.0
+s2511,Ali Ragab,1.0
+s2512,Haifaa Al-Mansour,1.0
+s2513,Wael Ihsan,1.0
+s2514,Ekene Som Mekwunye,1.0
+s2517,Mohammed Alhmly,1.0
+s2521,Lucien Bourjeily,1.0
+s2522,Laura Mañá,1.0
+s2523,Ziad Doueiri,1.0
+s2528,Sivaroj Kongsakul,1.0
+s2532,Fajar Bustomi,0.5
+s2532,Pidi Baiq,0.5
+s2533,Fajar Bustomi,0.5
+s2533,Pidi Baiq,0.5
+s2534,Salmeen AlMurry Amer,1.0
+s2535,Mohit Suri,1.0
+s2536,Obaid Alhmoudi,1.0
+s2537,Julián Hernández,1.0
+s2538,Adekunle Nodash Adejuyigbe,1.0
+s2539,Sadeq Behbehani,1.0
+s2540,Dylan Mohan Gray,1.0
+s2541,Tyler Spindel,1.0
+s2542,Hussein El Ansary,1.0
+s2544,Claire Scanlon,1.0
+s2545,Vipul Amrutlal Shah,1.0
+s2546,Rajkumar Santoshi,1.0
+s2548,Donick Cary,1.0
+s2550,Will Forbes,1.0
+s2551,Francesco Amato,1.0
+s2554,Damien Chazelle,0.25
+s2554,Houda Benyamina,0.25
+s2554,Laïla Marrakchi,0.25
+s2554,Alan Poul,0.25
+s2556,S.A. Zaidi,1.0
+s2557,Hamad AlSarraf,1.0
+s2558,He Xiaofeng,1.0
+s2559,Rano Karno,1.0
+s2560,Nadia Hallgren,1.0
+s2561,Pedro Flores Maldonado,1.0
+s2562,Joe DeMaio,1.0
+s2563,Aaron Woodley,1.0
+s2564,Lucas Margutti,1.0
+s2565,Ashok Nanda,1.0
+s2566,Hernán Guerschuny,1.0
+s2567,Alex Ranarivelo,1.0
+s2568,Fernando Ayllón,1.0
+s2571,Shaun Paul Piccinino,1.0
+s2572,Seth Barrish,1.0
+s2573,Shaun Paul Piccinino,1.0
+s2574,Brett Hedlund,1.0
+s2577,Joe Robert Cole,1.0
+s2578,Michelle Esrick,1.0
+s2579,Olivier Abbou,1.0
+s2580,Alex Woo,0.5
+s2580,Stanley Moore,0.5
+s2582,Jeffrey Schwarz,1.0
+s2583,Eric Darnell,0.5
+s2583,Tom McGrath,0.5
+s2585,Craig Freimond,1.0
+s2588,Shirish Kunder,1.0
+s2590,Mysskin,1.0
+s2592,Alice Wu,1.0
+s2593,Bobby Farrelly,0.5
+s2593,Peter Farrelly,0.5
+s2594,Joey So,1.0
+s2595,Joey So,1.0
+s2596,Joey So,1.0
+s2597,Dennie Gordon,1.0
+s2598,Michael M. Scott,1.0
+s2602,Bruno Garotti,1.0
+s2603,Sion Sono,1.0
+s2604,David Chuang,0.5
+s2604,Chen Kuan-chung,0.5
+s2605,Chris Bolan,1.0
+s2606,Yılmaz Erdoğan,1.0
+s2608,Omoni Oboli,1.0
+s2611,Saravana Rajan,1.0
+s2613,Muharrem Gülmez,0.5
+s2613,Sırrı Süreyya Önder,0.5
+s2614,Sermiyan Midyat,1.0
+s2615,Ahmed Yousry,0.5
+s2615,Hazem Fouda,0.5
+s2616,Handan İpekçi,1.0
+s2617,Kıvanç Baruönü,1.0
+s2618,Ferzan Özpetek,1.0
+s2619,Bedran Güzel,1.0
+s2620,Ashraf Fayeq,1.0
+s2621,Yılmaz Erdoğan,1.0
+s2622,Yılmaz Erdoğan,1.0
+s2623,Paul Munger,1.0
+s2624,Ahmed Nader Galal,1.0
+s2625,Matei Dima,1.0
+s2626,Imtiaz Ali,1.0
+s2627,Jonathan Augustin,1.0
+s2630,Venky Kudumula,1.0
+s2631,Khaled Marei,1.0
+s2633,Martin Scorsese,1.0
+s2634,Amr Arafa,1.0
+s2635,Michel Hazanavicius,1.0
+s2636,Ahmed Saleh,1.0
+s2637,Ahmed Medhat,1.0
+s2638,Mohamed Yassin,1.0
+s2639,Ahmed Nader Galal,1.0
+s2643,Chakri Toleti,1.0
+s2645,Neville Shah,1.0
+s2647,Upi Avianto,1.0
+s2648,Upi Avianto,1.0
+s2650,Hanung Bramantyo,1.0
+s2651,Yoon Sung-hyun,1.0
+s2653,Rachel Mason,1.0
+s2654,Patryk Vega,1.0
+s2655,Niyi Akinmolayan,1.0
+s2656,Marc Vigil,1.0
+s2657,Kris Pearn,1.0
+s2660,Ryan Polito,1.0
+s2664,Anoop Sathyan,1.0
+s2668,Müfit Can Saçıntı,1.0
+s2669,Julien Leclercq,1.0
+s2672,Cüneyt Kaya,1.0
+s2673,Greg Barker,1.0
+s2674,Fernando González Molina,1.0
+s2675,Leticia Jorge Romero,1.0
+s2676,Adrien Lagier,0.5
+s2676,Ousmane Ly,0.5
+s2678,Ethan Coen,0.5
+s2678,Joel Coen,0.5
+s2679,Jon M. Chu,1.0
+s2680,Diego Pignataro,1.0
+s2681,Ian Edelman,1.0
+s2682,Ali Yorgancıoğlu,1.0
+s2683,Digo Ricio,1.0
+s2684,Emcy Joseph,1.0
+s2686,Kranthi Madhav,1.0
+s2687,Matt D'Elia,1.0
+s2688,Tope Oshin,1.0
+s2689,Omoni Oboli,1.0
+s2691,Jeff Chan,1.0
+s2694,Dean Craig,1.0
+s2695,Grand Corps Malade,0.5
+s2695,Mehdi Idir,0.5
+s2696,Jay Karas,1.0
+s2697,Stefano Lodovichi,1.0
+s2698,Alan Yang,1.0
+s2701,Perci Intalan,1.0
+s2702,M. Night Shyamalan,1.0
+s2703,Chris Robinson,1.0
+s2704,Eddie Mensore,1.0
+s2705,Sean Baker,1.0
+s2706,Padraig Reynolds,1.0
+s2707,Yorgos Lanthimos,1.0
+s2708,Ric Roman Waugh,1.0
+s2710,Michael Dowse,1.0
+s2712,Pablo Lejarreta,0.5
+s2712,Luis Alfaro,0.5
+s2713,Armando Iannucci,1.0
+s2714,Akira Saitoh,1.0
+s2715,Haruka Fujita,1.0
+s2716,Mukul Anand,1.0
+s2717,Karan Malhotra,1.0
+s2718,Rajiv Chilaka,1.0
+s2720,David Batra,0.5
+s2720,Jon Rudberg,0.5
+s2721,Tarun Mansukhani,1.0
+s2722,Ramesh Talwar,1.0
+s2723,Mahesh Bhatt,1.0
+s2724,Raj Khosla,1.0
+s2725,Punit Malhotra,1.0
+s2726,Mahesh Bhatt,1.0
+s2727,Vinil Mathew,1.0
+s2729,Shashank Khaitan,1.0
+s2730,Soham Shah,1.0
+s2731,Karan Johar,1.0
+s2732,Karan Johar,1.0
+s2733,Nikkhil Advani,1.0
+s2734,Shakun Batra,1.0
+s2735,Karan Johar,1.0
+s2736,Vikas Bahl,1.0
+s2738,Rajiv Chilaka,0.3333333333333333
+s2738,Anirban Majumder,0.3333333333333333
+s2738,Alka Amarkant Dubey,0.3333333333333333
+s2739,Prakash Mehra,1.0
+s2742,Anand Ravichandran,1.0
+s2745,Richard Claus,0.5
+s2745,Karsten Kiilerich,0.5
+s2746,Floria Sigismondi,1.0
+s2748,Renzil D'Silva,1.0
+s2750,Fritz Böhm,1.0
+s2751,Ravishankar Venkateswaran,1.0
+s2753,Vijay S. Bhanushali,1.0
+s2755,David Hunt,1.0
+s2756,Stephen S. Campanelli,1.0
+s2757,Rakesh Ranjan Kumar,1.0
+s2758,Sam Irvin,1.0
+s2759,Gary Stretch,1.0
+s2761,Desingh Periyasamy,1.0
+s2763,Mike Gunther,1.0
+s2764,TJ Sullivan,0.5
+s2764,Greg Rankin,0.5
+s2767,Neeraj Udhwani,1.0
+s2769,Patrice Laliberté,1.0
+s2770,Ellen Page,0.5
+s2770,Ian Daniel,0.5
+s2771,Todd Kauffman,0.5
+s2771,Mark Thornton,0.5
+s2772,Prentice Penny,1.0
+s2774,Zsolt Pálfi,1.0
+s2776,Nawapol Thamrongrattanarit,1.0
+s2777,Marlene Melchior,1.0
+s2779,Aaron Lieber,1.0
+s2781,Tamas Yvan Topolanszky,1.0
+s2782,Àlex Pastor,0.5
+s2782,David Pastor,0.5
+s2783,Rami Hachache,1.0
+s2787,Francisco Macri,1.0
+s2790,Gabriela García Rivas,1.0
+s2796,Eric Goode,0.5
+s2796,Rebecca Chaiklin,0.5
+s2797,Francesco Lettieri,1.0
+s2799,John Suits,1.0
+s2800,Takeru Nakajima,0.5
+s2800,Yoshiyuki Okada,0.5
+s2801,Malik Nejer,1.0
+s2802,Susan Walter,1.0
+s2804,Masaaki Yuasa,1.0
+s2806,Pierre Deschamps,1.0
+s2807,Jeff Tomsic,1.0
+s2810,Scot Armstrong,1.0
+s2811,Naman Nitin Mukesh,1.0
+s2812,Joey So,1.0
+s2813,Joey So,1.0
+s2814,Lynn Novick,1.0
+s2815,Joey So,1.0
+s2816,Navjot Gulati,1.0
+s2818,Stephanie Zwane,1.0
+s2820,Owen Trevor,1.0
+s2821,Stephanie Turner,1.0
+s2822,Kim Seong-hun,1.0
+s2823,Liz Garbus,1.0
+s2824,Mehmet Ada Öztekin,1.0
+s2829,Jos Humphrey,1.0
+s2830,Lynn Shelton,1.0
+s2831,Sharmeen Obaid-Chinoy,1.0
+s2832,Toyin Abraham,1.0
+s2833,Adze Ugah,1.0
+s2834,Ruchi Narain,1.0
+s2835,Christophe Charrier,1.0
+s2836,Stanley Nelson,1.0
+s2837,Peter Berg,1.0
+s2838,Daniel Calparsoro,1.0
+s2840,Steve Gukas,1.0
+s2841,Trivikram Srinivas,1.0
+s2843,Kittiphak Thonguam,1.0
+s2844,Cristi Puiu,1.0
+s2845,Sebastian Jones,0.5
+s2845,Ramez Silyan,0.5
+s2846,Cristi Puiu,1.0
+s2847,Carlos Sedes,1.0
+s2848,Adam B. Stein,0.5
+s2848,Zach Lipovsky,0.5
+s2849,Lucas Margutti,1.0
+s2850,Marcus Raboy,1.0
+s2851,Athiyan Athirai,1.0
+s2852,Zuko Nodada,1.0
+s2853,Madonna,1.0
+s2854,Milton Horowitz,1.0
+s2857,Sneha Taurani,1.0
+s2859,Momoko Kamiya,1.0
+s2860,Matthew Ross,1.0
+s2861,Martin Scorsese,1.0
+s2862,Lee Kirk,1.0
+s2863,Ziggy Hofmeyr,1.0
+s2864,Paul Thomas Anderson,1.0
+s2865,Gustavo Ron,1.0
+s2866,Yacine Belhousse,1.0
+s2867,Sam Dunn,1.0
+s2868,Brett Haley,1.0
+s2874,Trivikram Srinivas,1.0
+s2877,Kunihiko Yuyama,0.5
+s2877,Motonori Sakakibara,0.5
+s2878,Ali Kalthami,0.2
+s2878,Meshal Aljaser,0.2
+s2878,Faris Godus,0.2
+s2878,Mohamed al Salman,0.2
+s2878,Faisal al Amer,0.2
+s2879,Tolu Awobiyi,1.0
+s2880,Walter Taylaur,1.0
+s2882,Daniel Oriahi,1.0
+s2883,Niyi Akinmolayan,1.0
+s2885,Oyefunke Fayoyin,1.0
+s2886,Seyi Babatope,1.0
+s2887,Jason Orley,1.0
+s2888,Robert Eagar,1.0
+s2890,Travis Stevens,1.0
+s2891,Mick Grogan,1.0
+s2896,Nora Fingscheidt,1.0
+s2897,Jeethu Joseph,1.0
+s2898,Dee Rees,1.0
+s2899,Sooni Taraporevala,1.0
+s2900,Linda Korsten,1.0
+s2902,Tom Barton-Humphreys,1.0
+s2904,Angelina Jolie,1.0
+s2905,R.J. Daniel Hanna,1.0
+s2906,Paco Cabezas,1.0
+s2907,Tosin Coker,1.0
+s2908,Peter Billingsley,1.0
+s2909,Jason Zada,1.0
+s2910,Avgousta Zourelidi,1.0
+s2912,Richard Phelan,0.5
+s2912,Will Becher,0.5
+s2913,Rod Cabatana Marmol,1.0
+s2914,Michał Tylka,1.0
+s2915,Oliver Kienle,1.0
+s2916,Brian Webber,1.0
+s2917,Ashutosh Gowariker,1.0
+s2919,Charles Uwagbai,1.0
+s2920,Takashi Yamazaki,0.3333333333333333
+s2920,Ryuichi Yagi,0.3333333333333333
+s2920,Makoto Hanafusa,0.3333333333333333
+s2924,Pantham Thongsang,0.5
+s2924,Cheewatan Pusitsuksa,0.5
+s2925,Paul Krüger,0.5
+s2925,Anél Stolp,0.5
+s2926,Michael Fimognari,1.0
+s2929,Benny Safdie,0.5
+s2929,Josh Safdie,0.5
+s2930,Andres Clariond,1.0
+s2931,Andibachtiar Yusuf,1.0
+s2933,Andrew Dean,1.0
+s2934,Lars Klevberg,1.0
+s2935,Lukasz Kosmicki,1.0
+s2936,Shanavas K. Bavakutty,1.0
+s2937,Kwabena Gyansah,1.0
+s2940,Jeff Baena,1.0
+s2941,Kumaran,1.0
+s2944,Jared Moshé,1.0
+s2947,Austin Peck,0.5
+s2947,Anneliese Vandenberg,0.5
+s2948,James Bamford,1.0
+s2949,Julia Willoughby Nason,0.5
+s2949,Jenner Furst,0.5
+s2950,Nate Adams,0.5
+s2950,Adam Carolla,0.5
+s2951,Ivan Silvestrini,1.0
+s2952,Robert Krantz,1.0
+s2953,Gregory Jacobs,1.0
+s2955,Jeethu Joseph,1.0
+s2956,Alfonso Cortés-Cavanillas,1.0
+s2957,Xavier Manrique,1.0
+s2958,Sooraj R. Barjatya,1.0
+s2961,Richard Gabai,1.0
+s2962,Alfons Adetuyi,1.0
+s2963,Thomas Astruc,1.0
+s2964,Erwin van den Eshof,1.0
+s2969,G.J. Echternkamp,1.0
+s2970,Sooraj R. Barjatya,1.0
+s2971,Hikari,1.0
+s2973,Jean-Claude Flamand-Barny,1.0
+s2974,Oluseyi Asurf,1.0
+s2976,Lana Wilson,1.0
+s2979,Shannon Hartman,1.0
+s2982,David Oelhoffen,1.0
+s2986,Ramesh Sippy,1.0
+s2987,Halitha Shameem,1.0
+s2988,Vir Das,0.5
+s2988,Ajay Bhuyan,0.5
+s2989,Josh Z. Weinstein,0.5
+s2989,Joshua Z. Weinstein,0.5
+s2990,Chung Mong-hong,1.0
+s2991,Johnny Breedt,1.0
+s2996,César Rodrigues,1.0
+s2997,Alex Díaz,1.0
+s3000,Quek Shio-chuan,1.0
+s3003,Pablo Stoll,0.5
+s3003,Juan Pablo Rebella,0.5
+s3004,Krysia Plonka,1.0
+s3005,Madhumita,1.0
+s3007,Debamitra Biswal,1.0
+s3008,David Lynch,1.0
+s3009,Sofia Coppola,1.0
+s3010,Tyler Perry,1.0
+s3015,Caryn Waechter,1.0
+s3017,Tim Hill,1.0
+s3018,Numa Perrier,1.0
+s3019,Brian Helgeland,1.0
+s3020,Yoshiyuki Momose,1.0
+s3022,Danny Boyle,1.0
+s3023,Rima Das,1.0
+s3024,Paco Plaza,1.0
+s3026,Andrew Goth,1.0
+s3027,William Kaufman,1.0
+s3028,David Benioff,0.5
+s3028,D.B. Weiss,0.5
+s3030,Patryk Vega,1.0
+s3032,Steve Boettcher,1.0
+s3033,Mikhil Musale,1.0
+s3037,Soumendra Padhi,1.0
+s3039,Tom Green,1.0
+s3042,Don Michael Paul,1.0
+s3044,David Lowery,1.0
+s3045,Maria Ripoll,1.0
+s3047,Yibrán Asuad,1.0
+s3049,Mohit Suri,1.0
+s3052,Edwin,1.0
+s3055,Vadim Jean,1.0
+s3058,Mark A.Z. Dippé,0.5
+s3058,Kyung Ho Lee,0.5
+s3059,Mark A.Z. Dippé,0.5
+s3059,Eondeok Han,0.5
+s3060,Mark A.Z. Dippé,1.0
+s3061,Anurag Kashyap,0.25
+s3061,Dibakar Banerjee,0.25
+s3061,Karan Johar,0.25
+s3061,Zoya Akhtar,0.25
+s3062,Michael Simon,1.0
+s3063,John A. Davis,1.0
+s3065,Lucas Margutti,1.0
+s3068,Justin Webster,1.0
+s3069,Guillermo del Toro,1.0
+s3070,Tetsuo Yajima,1.0
+s3071,Edwin,1.0
+s3073,John Lyde,1.0
+s3074,Steve Rash,1.0
+s3078,Ravi Babu,1.0
+s3079,Soumitra Ranade,1.0
+s3081,Jon Rosenbaum,1.0
+s3082,Bruce Leddy,1.0
+s3090,Yuki Yamato,1.0
+s3091,Andrew Wessels,1.0
+s3092,Emir Kusturica,1.0
+s3094,Odunlade Adekola,1.0
+s3095,Elisa Fuksas,1.0
+s3097,Lee Toland Krieger,1.0
+s3098,Tony Giglio,1.0
+s3099,Akiyuki Shinbo,0.5
+s3099,Nobuyuki Takeuchi,0.5
+s3100,Ron Oliver,1.0
+s3101,Don Michael Paul,1.0
+s3102,Shojiro Nishimi,0.5
+s3102,Guillaume Renard,0.5
+s3103,J.D. Dillard,1.0
+s3105,Pepe Bojórquez,1.0
+s3106,Rhys Thomas,1.0
+s3108,David M. Rosenthal,1.0
+s3110,Louise Alston,1.0
+s3111,Sunkanmi Adebayo,1.0
+s3113,Omoni Oboli,1.0
+s3114,Falz,1.0
+s3115,Frank Rajah Arase,1.0
+s3116,Omoni Oboli,1.0
+s3117,Fernando Meirelles,1.0
+s3119,Rodrigo Reyes,1.0
+s3122,Mark Lewis,1.0
+s3124,Sebastian DiNatale,1.0
+s3125,Nuhash Humayun,0.09090909090909091
+s3125,Syed Ahmed Shawki,0.09090909090909091
+s3125,Rahat Rahman,0.09090909090909091
+s3125,Robiul Alam Robi,0.09090909090909091
+s3125,Golam Kibria Farooki,0.09090909090909091
+s3125,Mir Mukarram Hossain,0.09090909090909091
+s3125,Tanvir Ahsan,0.09090909090909091
+s3125,Mahmudul Islam,0.09090909090909091
+s3125,Abdullah Al Noor,0.09090909090909091
+s3125,Krishnendu Chattopadhyay,0.09090909090909091
+s3125,Syed Saleh Ahmed Sobhan,0.09090909090909091
+s3126,Tom Hooper,1.0
+s3127,Karan Anshuman,1.0
+s3131,Obi Emelonye,1.0
+s3132,Farhan Akhtar,1.0
+s3133,Zoya Akhtar,1.0
+s3134,Farhan Akhtar,1.0
+s3135,Farhan Akhtar,1.0
+s3136,Mrighdeep Singh Lamba,1.0
+s3137,Abhinay Deo,1.0
+s3138,Tsutomu Mizushima,1.0
+s3139,Fernando Ayllón,1.0
+s3140,Reema Kagti,1.0
+s3141,Jadesola Osiberu,1.0
+s3142,Vijay Lalwani,1.0
+s3143,Farhan Akhtar,1.0
+s3144,Zoya Akhtar,1.0
+s3145,Shirley Frimpong-Manso,1.0
+s3146,Abhishek Kapoor,1.0
+s3148,Reema Kagti,1.0
+s3150,Zoya Akhtar,1.0
+s3151,Michael Bay,1.0
+s3152,Robert O. Peters,1.0
+s3153,Bunmi Ajakaiye,1.0
+s3154,Omoni Oboli,1.0
+s3155,Biodun Stephen,1.0
+s3156,Ding-Lin Wang,1.0
+s3157,Robert O. Peters,1.0
+s3158,Richard van't Riet,1.0
+s3159,Shonali Bose,1.0
+s3160,Sameh Abdulaziz,1.0
+s3161,Lance Bangs,1.0
+s3162,Robbie Countryman,1.0
+s3163,Trey Edward Shults,1.0
+s3164,Sujeeth,1.0
+s3165,Alexandre Avancini,1.0
+s3167,BB Sasore,1.0
+s3168,Pascal Amanfo,1.0
+s3170,Noah Baumbach,1.0
+s3171,Atsuko Ishizuka,1.0
+s3172,Eric Aghimien,1.0
+s3175,Michel Tikhomiroff,1.0
+s3176,Robert Kenner,0.5
+s3176,Taki Oldham,0.5
+s3179,Omoni Oboli,1.0
+s3180,Omoni Oboli,1.0
+s3181,John Schultz,1.0
+s3187,Linda Mendoza,1.0
+s3189,Michelle Johnston,1.0
+s3190,Vijay Kumar Arora,1.0
+s3191,Matt Shakman,1.0
+s3192,Mikhail Red,1.0
+s3194,Pankaj Batra,1.0
+s3195,Serge Ou,1.0
+s3196,Navaniat Singh,1.0
+s3198,Gaurav Bavdankar,1.0
+s3199,Jagdeep Sidhu,1.0
+s3201,Tanawat Aiemjinda,1.0
+s3202,Mukesh Vohra,1.0
+s3203,Syrine Boulanouar,0.5
+s3203,Nekfeu,0.5
+s3204,Tudor Giurgiu,1.0
+s3206,Luis Ara,0.5
+s3206,Ignacio Jaunsolo,0.5
+s3207,Abhishek Sharma,1.0
+s3208,Mati Diop,1.0
+s3210,Moses Inwang,1.0
+s3211,Jérémy Clapin,1.0
+s3212,Mandla Dube,1.0
+s3214,Mike Ezuruonye,1.0
+s3215,Cheta Chukwu,1.0
+s3216,Roger Russell,1.0
+s3218,Toka McBaror,1.0
+s3219,Leslie Small,1.0
+s3224,Edward Zwick,1.0
+s3225,Basava Shankar Eeday,1.0
+s3226,Prakash Satam,1.0
+s3227,Elle-Máijá Tailfeathers,0.5
+s3227,Kathleen Hepburn,0.5
+s3228,Martin Scorsese,1.0
+s3229,Seth Barrish,1.0
+s3230,Steve Ball,1.0
+s3234,Sanjiv Jaiswal,1.0
+s3235,Marta Jaenes,0.5
+s3235,Rosa Márquez,0.5
+s3236,Ric Roman Waugh,1.0
+s3238,Julien Abraham,1.0
+s3240,Tsutomu Mizushima,1.0
+s3245,Nate Adams,0.5
+s3245,Adam Carolla,0.5
+s3249,Monika Mitchell,1.0
+s3251,Eva Orner,1.0
+s3252,KVR Mahendra,1.0
+s3254,Juan Carlos Rulfo,1.0
+s3255,Raj R,1.0
+s3257,Steve Paley,1.0
+s3260,Timo Vuorensola,1.0
+s3261,Robb Dipple,1.0
+s3262,Sarah Gavron,1.0
+s3263,Eli Roth,1.0
+s3265,Wash Westmoreland,1.0
+s3266,Alessandro Angulo,1.0
+s3267,Mauro Scandolari,1.0
+s3268,Arjun Jandyala,1.0
+s3269,Shashanka Ghosh,0.5
+s3269,Samit Basu,0.5
+s3273,Naoko Yamada,1.0
+s3274,Sergio Pablos,1.0
+s3279,Valli Bindana,1.0
+s3281,Makoto Shinkai,1.0
+s3286,Gautier & Leduc,1.0
+s3290,Christopher Storer,1.0
+s3291,Tom Ford,1.0
+s3293,Josh Aronson,1.0
+s3297,Luke Snellin,1.0
+s3298,Xavier Durringer,1.0
+s3300,Pawan Kumar,1.0
+s3301,Phillip Youmans,1.0
+s3303,Zhang Yimou,1.0
+s3304,Lucas Margutti,1.0
+s3306,Neal Brennan,1.0
+s3308,Azazel Jacobs,1.0
+s3309,Jung Ji-woo,1.0
+s3310,Leslie Small,1.0
+s3312,Matt D'Avella,1.0
+s3313,Parthiban,1.0
+s3316,Savage Steve Holland,1.0
+s3318,Savage Steve Holland,1.0
+s3319,Scott McAboy,1.0
+s3320,Raymie Muzquiz,0.5
+s3320,Stu Livingston,0.5
+s3321,Stephen Herek,1.0
+s3322,Joe Menendez,1.0
+s3323,Vince Marcello,1.0
+s3324,Eric Bross,1.0
+s3325,Will Eisenberg,1.0
+s3327,Marina Seresesky,1.0
+s3330,Kenny Leon,1.0
+s3332,Harvey Lowry,1.0
+s3333,James Dearden,1.0
+s3335,Tarun Mansukhani,1.0
+s3336,Drea Cooper,0.5
+s3336,Zackary Canepari,0.5
+s3338,Ernie Barbarash,1.0
+s3339,Michael A. Nickles,1.0
+s3344,Blayne Weaver,1.0
+s3347,Manolo Caro,1.0
+s3348,David Michôd,1.0
+s3349,Marco Bonfanti,1.0
+s3350,Everardo González,1.0
+s3354,Rodrigo Guardiola,0.5
+s3354,Gabriel Cruz Rivas,0.5
+s3355,Juani Libonatti,1.0
+s3357,DJ Chen,1.0
+s3359,Park Joon-hwa,1.0
+s3360,Saravana Rajendran,1.0
+s3363,Brian Volk-Weiss,1.0
+s3366,Everardo González,1.0
+s3367,Matt Kay,1.0
+s3372,Ozan Açıktan,1.0
+s3373,Craig Brewer,1.0
+s3375,Billy Lyons,1.0
+s3377,Michael Steed,1.0
+s3380,Zak Hilditch,1.0
+s3381,Michael Steiner,1.0
+s3384,Andrew Slater,1.0
+s3385,Glen Goei,0.5
+s3385,Gavin Yap,0.5
+s3387,Huw Cordey,1.0
+s3388,Yuen Woo-ping,1.0
+s3389,Gillian Robespierre,1.0
+s3390,Ben Wheatley,1.0
+s3391,Prakash Satam,1.0
+s3392,Thomas Vinterberg,1.0
+s3393,Adze Ugah,1.0
+s3399,Ciarán Foy,1.0
+s3400,Frank Rajah Arase,1.0
+s3403,Yılmaz Erdoğan,1.0
+s3406,Daniel Sánchez Arévalo,1.0
+s3408,Don Omope,1.0
+s3409,Ed Perkins,1.0
+s3410,Steven Soderbergh,1.0
+s3412,Tope Oshin,1.0
+s3413,Udai Singh Pawar,1.0
+s3414,Guntur Soeharjanto,1.0
+s3418,Bassam Tariq,1.0
+s3419,Leslie Iwerks,1.0
+s3420,Kim Joo-hyung,1.0
+s3422,Ciarán Foy,1.0
+s3423,Louie Psihoyos,1.0
+s3424,Ahmet Katıksız,1.0
+s3425,Jean-François Blais,1.0
+s3426,Leïla Sy,0.5
+s3426,Kery James,0.5
+s3428,Hakan Algül,1.0
+s3429,Vince Gilligan,1.0
+s3430,Brad Anderson,1.0
+s3432,Bolanle Austen-Peters,1.0
+s3433,Sion Sono,1.0
+s3435,Dennis Rovira van Boekholt,1.0
+s3437,Naoto Amazutsumi,1.0
+s3439,Jenny Gage,1.0
+s3440,Kaila York,1.0
+s3442,Ryan Polito,1.0
+s3444,Andibachtiar Yusuf,1.0
+s3447,Vandana Kataria,1.0
+s3449,Onur Bilgetay,1.0
+s3451,Vincenzo Natali,1.0
+s3452,Tugçe Soysop,1.0
+s3457,Jacob Joice,0.5
+s3457,Steve Ball,0.5
+s3460,Luis Javier Henaine,1.0
+s3461,Anand Kamalakar,1.0
+s3462,Lee Yoon-jung,1.0
+s3466,Roy Poortmans,1.0
+s3469,Vrinda Samartha,1.0
+s3472,Nicholaus Goossen,1.0
+s3473,Stig Bergqvist,0.5
+s3473,Paul Demeyer,0.5
+s3476,Igor Kovalyov,0.5
+s3476,Norton Virgien,0.5
+s3477,Noah Baumbach,1.0
+s3478,Danny Cannon,1.0
+s3479,Chris Howe,1.0
+s3480,Mana Yasuda,1.0
+s3481,Mana Yasuda,1.0
+s3483,Gupse Özay,1.0
+s3485,Jim Mickle,1.0
+s3486,Jumpei Mizusaki,0.1
+s3486,Koji Morimoto,0.1
+s3486,Michael Arias,0.1
+s3486,Masaru Matsumoto,0.1
+s3486,Arthell Isom,0.1
+s3486,Henry Thurlow,0.1
+s3486,Takanobu Mizuno,0.1
+s3486,Elsa Nakamichi,0.1
+s3486,Hajime Sasaki,0.1
+s3486,Shinji Takagi,0.1
+s3487,Mangesh Hadawale,1.0
+s3488,Wong Kar Wai,1.0
+s3491,Otilia Portillo Padua,1.0
+s3493,B. V. Nandini Reddy,1.0
+s3494,B. V. Nandini Reddy,1.0
+s3495,Michael J. Bassett,1.0
+s3496,Troy Miller,1.0
+s3497,Rahul Ravindran,1.0
+s3498,Archie Borders,1.0
+s3499,Deepti Naval,1.0
+s3501,Scott Aukerman,1.0
+s3504,Mariano Barroso,1.0
+s3507,Kiko Cruz Claverol,0.5
+s3507,Patricia Font,0.5
+s3508,Bedran Güzel,1.0
+s3510,Sandeep Reddy Vanga,1.0
+s3512,Jesse V. Johnson,1.0
+s3513,Manny Rodriguez,1.0
+s3514,Tom Donahue,1.0
+s3515,Michèle Ohayon,1.0
+s3517,B. V. Nandini Reddy,1.0
+s3518,Randall Lobb,1.0
+s3519,Alex Stapleton,1.0
+s3521,Kıvanç Baruönü,1.0
+s3523,Teng Huatao,1.0
+s3524,Nzingha Stewart,1.0
+s3529,Mike Binder,1.0
+s3530,Orlando von Einsiedel,1.0
+s3531,Anubhav Sinha,1.0
+s3532,Maha Venkatesh,1.0
+s3533,Tharun Bhascker,1.0
+s3534,Şenol Sönmez,1.0
+s3537,Farhan Alam,1.0
+s3538,A. L. Vijay,1.0
+s3539,Petra Costa,1.0
+s3542,Hayato Date,1.0
+s3543,Petra Costa,0.5
+s3543,Lea Glob,0.5
+s3545,Bernie Denk,1.0
+s3546,Ahmed Zain,1.0
+s3548,Rémy Four,0.5
+s3548,Julien War,0.5
+s3549,Fernando Ayllón,1.0
+s3550,Alejandro Fernández Almendras,1.0
+s3555,Jota Linares,1.0
+s3556,Roger Kumble,1.0
+s3557,Wagner de Assis,1.0
+s3558,White Trash Tyler,1.0
+s3560,Stan Lathan,1.0
+s3561,Yeung Yat-Tak,1.0
+s3564,Rai Yuvraj Bains,1.0
+s3565,Sunil Thakur,1.0
+s3566,Muh Chen,1.0
+s3567,Saurabh Sinha,1.0
+s3568,Steven Bognar,0.5
+s3568,Julia Reichert,0.5
+s3569,Ashwin Saravanan,1.0
+s3570,Ashwin Saravanan,1.0
+s3571,Ashwin Saravanan,1.0
+s3573,Jun Lana,1.0
+s3575,Julia Knowles,1.0
+s3583,Tarsem Singh,1.0
+s3584,Michael Tiddes,1.0
+s3587,Kepa Sojo,1.0
+s3590,Vikramaditya Motwane,0.5
+s3590,Anurag Kashyap,0.5
+s3591,Cho Li,0.14285714285714285
+s3591,Chen Hung-yi,0.14285714285714285
+s3591,Weica Wang,0.14285714285714285
+s3591,Liu Bang-yao,0.14285714285714285
+s3591,Lin Guan-fu,0.14285714285714285
+s3591,Shen Chi,0.14285714285714285
+s3591,YC Tom Lee,0.14285714285714285
+s3592,Diego Pignataro,1.0
+s3594,Manu Ashokan,1.0
+s3595,Anita Udeep,1.0
+s3596,Vlad Yudin,1.0
+s3597,Alberto Arnaut Estrada,1.0
+s3600,Robert Moresco,1.0
+s3603,Aadish Keluskar,1.0
+s3604,Joe Murray,0.5
+s3604,Cosmo Segurson,0.5
+s3606,Jesse Moss,1.0
+s3614,Shin Won-ho,1.0
+s3615,Shin Won-ho,1.0
+s3617,Sujoy Ghosh,1.0
+s3618,John Asher,1.0
+s3619,Mae Czarina Cruz,1.0
+s3620,Lance Bangs,1.0
+s3621,Shannon Hartman,1.0
+s3622,Billy Corben,1.0
+s3623,Joe DeMaio,1.0
+s3624,Alex Burunova,1.0
+s3626,Jesús Torres Torres,1.0
+s3627,Erwin van den Eshof,1.0
+s3629,Camille Shooshani,1.0
+s3631,Vijay Kumar,1.0
+s3632,Phanindra Narsetti,1.0
+s3635,Gideon Raff,1.0
+s3636,Marcus Raboy,1.0
+s3638,Jorge M. Fontana,1.0
+s3639,Mikhail Red,1.0
+s3640,Olivier Afonso,1.0
+s3642,Sebastián Schindel,1.0
+s3644,Karim Amer,0.5
+s3644,Jehane Noujaim,0.5
+s3646,Jay Chapman,1.0
+s3647,Jay Karas,0.5
+s3647,Demetri Martin,0.5
+s3648,Dante Lam,1.0
+s3649,Chi Keung Fung,1.0
+s3650,Corey Yuen,0.5
+s3650,Patrick Leung,0.5
+s3651,To-hoi Kong,1.0
+s3653,Frank Ariza,1.0
+s3654,Jerry Seinfeld,1.0
+s3658,Peter Sullivan,1.0
+s3659,Aditya Sarpotdar,1.0
+s3662,Nisheeta Keni,1.0
+s3663,Daniel Gray Longino,1.0
+s3669,Gerardo Olivares,1.0
+s3671,Wi Ding Ho,1.0
+s3673,Thomas Sieben,1.0
+s3676,Joe Lynch,1.0
+s3677,Andreas Pichler,1.0
+s3679,Daniel Arasanz,1.0
+s3680,Spike Jonze,1.0
+s3682,Marcelo Altmark,0.3333333333333333
+s3682,Mariano Mucci,0.3333333333333333
+s3682,Luis A. Scalella,0.3333333333333333
+s3684,Michèle Ohayon,1.0
+s3694,Linda Mendoza,1.0
+s3698,Hernán Zin,1.0
+s3699,Sittisiri Mongkolsiri,1.0
+s3700,Robbie Grewal,1.0
+s3702,Thiagarajan Kumararaja,1.0
+s3704,Kate Horne,1.0
+s3707,Roberto Girault Facha,1.0
+s3710,Paul Thomas Anderson,1.0
+s3712,Alex Díaz,0.5
+s3712,Marcos Bucay,0.5
+s3714,Sujoy Ghosh,1.0
+s3715,Svati Chakravarty Bhatkal,1.0
+s3716,Kevin Bray,1.0
+s3718,Jesse V. Johnson,0.5
+s3718,Jesse Johnson,0.5
+s3719,Miguel Cohan,1.0
+s3720,Luis Alberto Restrepo,0.3333333333333333
+s3720,Andrés Beltrán,0.3333333333333333
+s3720,Jaime Rayo,0.3333333333333333
+s3721,Hideaki Anno,1.0
+s3729,Hideaki Anno,0.5
+s3729,Kazuya Tsurumaki,0.5
+s3730,Abhijit Kokate,0.5
+s3730,Srivinay Salian,0.5
+s3731,Antonin Baudry,1.0
+s3732,Chris Robinson,1.0
+s3733,Petra Costa,1.0
+s3734,Jay Karas,1.0
+s3735,Jon Watts,1.0
+s3736,Jakob Lass,1.0
+s3739,John Haptas,0.5
+s3739,Kristine Samuelson,0.5
+s3740,Sanjay Jadhav,1.0
+s3741,Vinod Kapri,1.0
+s3744,Elías León,1.0
+s3748,Bruno Garotti,1.0
+s3754,Kyle Newacheck,1.0
+s3757,Mark Ritchie,1.0
+s3758,Rocky Soraya,1.0
+s3759,Shannon Hartman,1.0
+s3760,Martin Scorsese,1.0
+s3762,Federico Veiroj,1.0
+s3764,Isabel Coixet,1.0
+s3765,Grant Sputore,1.0
+s3766,Laxman Utekar,1.0
+s3767,Juan Antin,1.0
+s3768,Hanno Olderdissen,1.0
+s3769,Amar Kaushik,1.0
+s3772,Reginald Hudlin,1.0
+s3773,Eva Trobisch,1.0
+s3774,Naoko Yamada,1.0
+s3776,Mathieu Auvray,1.0
+s3777,Marcus Raboy,1.0
+s3778,Limbert Fabian,0.5
+s3778,Brandon Oldenburg,0.5
+s3782,Datta Mohan Bhandare,1.0
+s3784,Sanjib Dey,1.0
+s3786,Cristina Jacob,1.0
+s3787,Daniel Yee Heng Chan,1.0
+s3789,Sachin Yardi,1.0
+s3791,Rakeysh Omprakash Mehra,1.0
+s3792,Han Han,1.0
+s3794,Jang Jae-hyun,1.0
+s3796,Nadia Hallgren,1.0
+s3798,Sudabeh Mortezai,1.0
+s3799,McG,1.0
+s3801,Richard Shepard,1.0
+s3803,Mike Diva,0.5
+s3803,Akiva Schaffer,0.5
+s3804,Trisha Ziff,1.0
+s3805,Vasan Bala,1.0
+s3806,Linda Mendoza,1.0
+s3809,Diego Enrique Osorno,1.0
+s3810,Hernán Zin,1.0
+s3811,Hernán Zin,1.0
+s3812,Hernán Zin,1.0
+s3814,Pedring A. Lopez,1.0
+s3815,Sam Cullman,1.0
+s3816,Francesco Imperato,1.0
+s3817,Stefon Bristol,1.0
+s3819,Kate Melville,1.0
+s3820,Aditya Vikram Sengupta,1.0
+s3821,Mandie Fletcher,1.0
+s3823,Aijaz Khan,1.0
+s3826,Gonzalo López-Gallego,1.0
+s3829,Abby Epstein,1.0
+s3830,Savage Steve Holland,1.0
+s3831,Hepi Mita,1.0
+s3833,Che Sandoval,1.0
+s3834,Jean-Bernard Marlin,1.0
+s3835,Yee Tung-Shing,1.0
+s3837,Patricia Font,1.0
+s3842,Amy Poehler,1.0
+s3843,Yen Cheng-kuo,1.0
+s3858,Alex Parkinson,0.5
+s3858,Richard da Costa,0.5
+s3859,Frant Gwo,1.0
+s3860,Hao Wu,1.0
+s3861,Felipe Cano,1.0
+s3863,Gabriela Tagliavini,1.0
+s3864,Joe Berlinger,1.0
+s3866,Lee Jeong-beom,1.0
+s3867,William Bindley,1.0
+s3869,Manav Shah,1.0
+s3870,Antoine Fuqua,1.0
+s3872,Michael Epstein,1.0
+s3873,Rachel Lears,1.0
+s3874,Syamsul Yusof,1.0
+s3875,Mangesh Kanthale,1.0
+s3876,Herman Yau,1.0
+s3878,Marcus Raboy,1.0
+s3886,Dar Gai,1.0
+s3889,Fernando Ayllón,1.0
+s3890,Yılmaz Erdoğan,1.0
+s3891,Sathyan Anthikad,1.0
+s3892,Brian Oakes,1.0
+s3894,Quentin Tarantino,1.0
+s3895,Bille August,1.0
+s3896,Fab Five Freddie,1.0
+s3897,Sandra Restrepo,1.0
+s3900,Sarthak Dasgupta,1.0
+s3904,Jennifer Kaytin Robinson,1.0
+s3905,Renato De Maria,1.0
+s3906,Alan Rickman,1.0
+s3907,Ulises Valencia,1.0
+s3908,Beyoncé Knowles-Carter,1.0
+s3909,Richard Curtis,1.0
+s3911,Nagesh Kukunoor,1.0
+s3912,Suparn Verma,1.0
+s3913,Vlad Yudin,1.0
+s3914,Sudhir Mishra,1.0
+s3915,Sujoy Ghosh,1.0
+s3916,Anant Balani,1.0
+s3917,Soukarya Ghosal,1.0
+s3918,Leena Yadav,1.0
+s3919,Amitabha Singh,1.0
+s3920,Dallas Jackson,1.0
+s3922,Jota Linares,1.0
+s3923,Hasan Karacadağ,1.0
+s3924,Hasan Karacadağ,1.0
+s3927,Chris Nelson,1.0
+s3929,Lee Kyoungmi,0.25
+s3929,Yim Pilsung,0.25
+s3929,Jeon Go-woon,0.25
+s3929,Kim Jong-kwan,0.25
+s3930,Fernando Ayllón,1.0
+s3931,John R. Leonetti,1.0
+s3933,Rajiv Menon,1.0
+s3934,Karthik Subbaraj,1.0
+s3936,Jeremiah Jones,1.0
+s3940,Karthik Subbaraj,1.0
+s3946,Brie Larson,1.0
+s3948,Fernando Ayllón,1.0
+s3949,Rocky Soraya,0.5
+s3949,Anggy Umbara,0.5
+s3951,Shelly Chopra Dhar,1.0
+s3952,Shanjey Kumar Perumal,1.0
+s3953,Leslie Small,1.0
+s3955,Tianyu Zhao,1.0
+s3956,Shazia Ali Khan,1.0
+s3958,Erik White,1.0
+s3960,Owen Egerton,1.0
+s3961,"Sam ""Blitz"" Bazawule",1.0
+s3963,Swapnaneel Jayakar,1.0
+s3964,Kyzza Terrazas,1.0
+s3967,John Lee Hancock,1.0
+s3968,Theo Love,1.0
+s3973,Awi Suryadi,1.0
+s3974,Hanung Bramantyo,1.0
+s3975,Ryan Polito,1.0
+s3976,Raj Babu,1.0
+s3978,Javier Ruiz Caldera,1.0
+s3979,Chanon Yingyong,0.5
+s3979,Phuwanit Pholdee,0.5
+s3983,Oriol Paulo,1.0
+s3984,Stuart Sender,1.0
+s3986,Jeff Tremaine,1.0
+s3991,Wenn V. Deramas,1.0
+s3992,Joyce Bernal,1.0
+s3993,Jason Paul Laxamana,1.0
+s3994,Maryo J. De los Reyes,1.0
+s3995,Theodore Boborol,1.0
+s3996,Luis Ara,1.0
+s3998,Karan Shivajirao Chavan,0.5
+s3998,Vikram Tanajirao Patil,0.5
+s4000,Amy Schumer,1.0
+s4001,Richard Loncraine,1.0
+s4003,Pia Sukanya,1.0
+s4004,Yann Gozlan,1.0
+s4005,Francesco Imperato,1.0
+s4006,Lukas Dhont,1.0
+s4008,Manny Rodriguez,1.0
+s4009,Michael Simon,0.5
+s4009,Matthew McNeil,0.5
+s4010,Manny Rodriguez,1.0
+s4011,Michael Simon,1.0
+s4012,Frank W Chen,1.0
+s4014,Adrian Teh,1.0
+s4018,Maryo J. De los Reyes,1.0
+s4019,Olivia M. Lamasan,1.0
+s4020,Joyce Bernal,1.0
+s4021,Theodore Boborol,1.0
+s4022,Cathy Garcia-Molina,1.0
+s4025,J.C. Chandor,1.0
+s4026,Brian Klein,1.0
+s4032,Ibrahim Bin Mohamed,0.5
+s4032,Hasan Aljaberi,0.5
+s4034,Clark Johnson,1.0
+s4035,Emmanuel Mouret,1.0
+s4037,Conor Allyn,1.0
+s4038,Haifaa Al-Mansour,1.0
+s4039,Wenn V. Deramas,1.0
+s4040,Olivia M. Lamasan,1.0
+s4041,Antoinette Jadaone,1.0
+s4042,Nuel Naval,1.0
+s4046,Keoni Waxman,1.0
+s4047,Mae Czarina Cruz,1.0
+s4048,Ruel S. Bayani,1.0
+s4049,Isao Yukisada,1.0
+s4050,A.R. Murugadoss,1.0
+s4051,Fritz Ofner,1.0
+s4052,Nottapon Boonprakob,1.0
+s4053,Nawapol Thamrongrattanarit,1.0
+s4054,Xavier Gens,1.0
+s4059,Jonathan A. Rosenbaum,1.0
+s4060,Franck Phelizon,1.0
+s4061,Peter Howitt,1.0
+s4062,Rajiv Menon,1.0
+s4063,Chiwetel Ejiofor,1.0
+s4065,Rodrigo Salomón,0.5
+s4065,Pietro Scappini,0.5
+s4066,Mark Waters,1.0
+s4067,Miguel Ángel Vivas,1.0
+s4068,Carlos Vermut,1.0
+s4069,Cathy Garcia-Molina,1.0
+s4070,Wenn V. Deramas,1.0
+s4071,Mae Czarina Cruz,1.0
+s4072,Mae Czarina Cruz,1.0
+s4073,Sridhar Rangayan,1.0
+s4074,Cathy Garcia-Molina,1.0
+s4075,Cathy Garcia-Molina,1.0
+s4076,Cathy Garcia-Molina,1.0
+s4077,Cathy Garcia-Molina,1.0
+s4078,Dan Villegas,1.0
+s4079,Olivia M. Lamasan,1.0
+s4081,Michael Blieden,1.0
+s4082,Pawan K Shrivastava,1.0
+s4083,Mar Targarona,1.0
+s4084,Ryan Polito,1.0
+s4086,Aruna Raje,1.0
+s4087,Alex Lehmann,1.0
+s4088,Elisabeth Vogler,1.0
+s4089,Parambrata Chatterjee,1.0
+s4092,Woo Min-ho,1.0
+s4093,Paul Miller,1.0
+s4094,Michael Del Monte,1.0
+s4095,Suseenthiran,1.0
+s4096,Kevin MacDonald,1.0
+s4097,Matt Tyrnauer,1.0
+s4098,Prasanth Varma,1.0
+s4099,Gangadhar Salimath,1.0
+s4100,Daniel J. Clark,1.0
+s4101,Marcelo Galvão,1.0
+s4102,Shanawaz Nellikunnil,1.0
+s4103,Sudhir Mishra,1.0
+s4104,Rajat Kapoor,1.0
+s4105,Lars Kaalund,1.0
+s4107,Hari Nath,1.0
+s4108,Saket Chaudhary,1.0
+s4109,Tanuja Chandra,1.0
+s4111,Jackie van Beek,0.5
+s4111,Madeleine Sami,0.5
+s4113,Sachin Kamlakar Khot,1.0
+s4114,Daniel Monzón,1.0
+s4116,Jon M. Chu,1.0
+s4118,Rayka Zehtabchi,1.0
+s4121,Steven Soderbergh,1.0
+s4122,Tom Stern,1.0
+s4124,Kelly Duane de la Vega,1.0
+s4125,Julio Medem,1.0
+s4129,Michael Showalter,1.0
+s4134,Johnny Kevorkian,1.0
+s4135,Amshan Kumar,1.0
+s4136,Adam Davis,0.25
+s4136,Jerry Kolber,0.25
+s4136,Trey Nelson,0.25
+s4136,Erich Sturm,0.25
+s4137,Hsu Chih-yen,0.5
+s4137,Mag Hsu,0.5
+s4139,Rick Morales,1.0
+s4140,Michael D. Black,1.0
+s4147,Dan Gilroy,1.0
+s4148,Mamat Khalid,1.0
+s4149,Pang Ho-cheung,1.0
+s4151,Amarjit Virdi,1.0
+s4152,Pankaj Batra,1.0
+s4153,Nishil Sheth,1.0
+s4154,Manny Rodriguez,1.0
+s4155,Byun Hyuk,1.0
+s4156,Zoe Berriatúa,1.0
+s4157,Adam Bhala Lough,1.0
+s4158,Faozan Rizal,1.0
+s4159,Mansore,1.0
+s4160,Hanung Bramantyo,1.0
+s4161,Kuntz Agus,1.0
+s4162,Hanung Bramantyo,0.5
+s4162,Meisa Felaroze,0.5
+s4165,Jerrold Tarog,1.0
+s4166,Laura Alvea,0.5
+s4166,José Ortuño,0.5
+s4170,Gastón Duprat,1.0
+s4174,Andy Caballero,0.5
+s4174,Diego Corsini,0.5
+s4175,Seren Yüce,1.0
+s4177,Chris Smith,1.0
+s4178,Jonathan Helpert,1.0
+s4181,André D'Elia,1.0
+s4182,Matías Gueilburt,1.0
+s4183,Ivan Ayr,1.0
+s4186,Skye Borgman,1.0
+s4187,Hashim Nadeem Khan,1.0
+s4189,Sarjun,1.0
+s4191,Feroz,1.0
+s4192,Syed Atif Ali,1.0
+s4193,Lee Seung-won,1.0
+s4194,Rik Reinholdtsen,1.0
+s4195,Rocky Soraya,1.0
+s4196,Rocky Soraya,1.0
+s4198,Gauravv K Chawla,1.0
+s4199,Dan Villegas,1.0
+s4204,Bent-Jorgen Perlmutt,1.0
+s4205,Hugo Stuven,1.0
+s4206,Greg Pritikin,1.0
+s4209,Kobun Shizuno,0.5
+s4209,Hiroyuki Seshita,0.5
+s4210,Kunal Kohli,1.0
+s4211,Noor Imran Mithu,1.0
+s4212,Nonzee Nimibutr,1.0
+s4213,Ísold Uggadóttir,1.0
+s4214,Lorena Munoz,1.0
+s4215,Genevieve Nnaji,1.0
+s4218,Terry Gilliam,0.5
+s4218,Terry Jones,0.5
+s4220,Yanyong Kuruaungkoul,1.0
+s4222,Lenin Bharathi,1.0
+s4223,Jay Chapman,1.0
+s4224,Kunihiko Yuyama,1.0
+s4225,Ranjit Jeyakodi,1.0
+s4226,Ram,1.0
+s4229,John Fortenberry,1.0
+s4230,John Fortenberry,1.0
+s4232,Chris Bould,1.0
+s4233,Chris Bould,1.0
+s4234,Kevin Booth,0.5
+s4234,David Johndrow,0.5
+s4235,Paul M. Green,1.0
+s4237,Julio Fernández Talamantes,1.0
+s4238,Walter C. Miller,1.0
+s4239,Walter C. Miller,1.0
+s4240,Walter C. Miller,1.0
+s4243,Paul Dugdale,1.0
+s4244,Noriyuki Abe,1.0
+s4245,Ellen Brown,1.0
+s4247,Matt Askem,1.0
+s4248,Matt Askem,1.0
+s4249,Jay Chapman,1.0
+s4250,Rob Zombie,1.0
+s4253,Álvaro Brechner,1.0
+s4256,Rakesh Mehta,1.0
+s4259,Eduardo Chauvet,1.0
+s4260,Gonzalo Bendala,1.0
+s4263,Noam Murro,1.0
+s4268,Kheiron,1.0
+s4269,Susanne Bier,1.0
+s4276,Irek Dobrowolski,1.0
+s4278,Gilbert Chan,1.0
+s4279,Rarecho,1.0
+s4281,Steve Cheng,1.0
+s4282,Sam Loh,1.0
+s4283,Jason Lai,1.0
+s4284,Samit Kakkad,1.0
+s4285,Joel Gallen,0.5
+s4285,Tig Notaro,0.5
+s4286,Prasobh Vijayan,1.0
+s4287,Jon Rosenbaum,1.0
+s4288,Sriram Raghavan,1.0
+s4290,Elaine Bogan,0.5
+s4290,John Sanford,0.5
+s4292,Michael Cuesta,1.0
+s4293,David Cronenberg,1.0
+s4294,Thom Zimny,1.0
+s4295,James Marsh,1.0
+s4296,Sean Olson,1.0
+s4298,Sigrid Andrea Bernardo,1.0
+s4300,Matt Askem,1.0
+s4302,Matt Askem,1.0
+s4303,Guillermo de Oliveira,1.0
+s4304,Manoj Beedha,1.0
+s4307,Alfonso Cuarón,1.0
+s4314,John Hoffman,0.5
+s4314,Nanfu Wang,0.5
+s4315,Marcus Raboy,1.0
+s4316,Marco Risi,1.0
+s4318,Anne Fletcher,1.0
+s4319,Marek Losey,1.0
+s4320,Andy Serkis,1.0
+s4322,Mat King,1.0
+s4323,Brian Oakes,1.0
+s4324,Jacob Joice,1.0
+s4325,Bert Marcus,1.0
+s4326,Chris Howe,1.0
+s4329,Ahsan Rahim,1.0
+s4330,Andrew Lau Wai-Keung,1.0
+s4331,Cheang Pou Soi,1.0
+s4332,Enrique García Meza,1.0
+s4333,Katarina Launing,1.0
+s4334,Johnnie To,1.0
+s4335,Lawrence Cheng,1.0
+s4336,Prakash Balwant Saini,1.0
+s4337,Nam Ron,1.0
+s4338,Johnnie To,1.0
+s4339,Johnnie To,1.0
+s4340,Baljit Singh Deo,1.0
+s4342,Leung Lok Man,0.5
+s4342,Luk Kim-ching,0.5
+s4343,Jazz Boon,1.0
+s4344,Andrew Lau Wai-Keung,1.0
+s4346,Felix Chong,1.0
+s4347,Dhanush,1.0
+s4349,Gary Mak,1.0
+s4350,Liu Jiang,1.0
+s4352,John Schultz,1.0
+s4353,Damien O’Connor,1.0
+s4355,Joseduardo Giordano,0.5
+s4355,Sergio Goyri Jr.,0.5
+s4356,Alice Rohrwacher,1.0
+s4358,Nandita Das,1.0
+s4359,Leena Yadav,1.0
+s4361,Romain Gavras,1.0
+s4362,Sebastián Hofmann,1.0
+s4365,Denny Lu,0.5
+s4365,Mike Myhre,0.5
+s4370,Clay Kaytis,1.0
+s4371,Fernando Colomo,1.0
+s4374,Robert Vince,1.0
+s4375,Rocky Soraya,1.0
+s4376,Raditya Dika,1.0
+s4378,David Paul Meyer,1.0
+s4379,Leslie Iwerks,1.0
+s4383,Daniel Goldhaber,1.0
+s4384,Fred Cavayé,1.0
+s4386,Joel Coen,0.5
+s4386,Ethan Coen,0.5
+s4389,V C Abhilash,1.0
+s4391,Justin G. Dyck,1.0
+s4392,Nila Madhab Panda,1.0
+s4393,Timo Tjahjanto,1.0
+s4394,Nakul Singh Sawhney,1.0
+s4395,Nishanth Ravindaran,0.5
+s4395,Jathin Sanker Raj,0.5
+s4396,Swapna Waghmare Joshi,1.0
+s4397,Aitor Arregi,0.5
+s4397,Jon Garaño,0.5
+s4398,Erik Matti,1.0
+s4399,Christopher Guest,1.0
+s4402,Vincent Kok,1.0
+s4403,Christian Zübert,1.0
+s4405,David Mackenzie,1.0
+s4412,Tejas Prabha Vijay Deoskar,1.0
+s4415,Matheus Souza,1.0
+s4417,Sara Dosa,1.0
+s4418,Bradley Walsh,1.0
+s4419,Orson Welles,1.0
+s4420,Morgan Neville,1.0
+s4421,Indrajit Nattoji,1.0
+s4422,Raj Kumar Gupta,1.0
+s4423,Remo D'Souza,1.0
+s4424,Remo D'Souza,1.0
+s4425,Arnab Chaudhuri,1.0
+s4426,Rana Ranbir,1.0
+s4427,Anurag Basu,1.0
+s4428,Ken Ghosh,1.0
+s4429,Justin G. Dyck,1.0
+s4430,Priyadarshan,0.5
+s4430,Kookie V. Gulati,0.5
+s4432,Vivek Agnihotri,1.0
+s4433,Umesh Shukla,1.0
+s4434,Habib Faisal,1.0
+s4435,Bobby Roth,1.0
+s4436,Halder Gomes,1.0
+s4438,Amitoj Mann,1.0
+s4439,Raj Kumar Gupta,1.0
+s4440,B. Unnikrishnan,1.0
+s4441,Milan Luthria,1.0
+s4442,Madhur Bhandarkar,1.0
+s4443,Sajid Khan,1.0
+s4444,Saji Surendran,1.0
+s4445,Ksshitij Chaudhary,1.0
+s4446,Abhishek Kapoor,1.0
+s4447,Sundar C.,1.0
+s4448,Gary Binkow,1.0
+s4449,Nikhil Advani,1.0
+s4450,Anurag Basu,1.0
+s4451,Lance Bangs,1.0
+s4452,Nishikant Kamat,1.0
+s4453,Navinder Pal Singh,1.0
+s4454,Raj Kumar Gupta,1.0
+s4455,Dibakar Banerjee,1.0
+s4456,Tigmanshu Dhulia,1.0
+s4457,Kunal Deshmukh,1.0
+s4458,Prakash Jha,1.0
+s4459,R. Kannan,1.0
+s4460,Gaurav Narayanan,1.0
+s4461,Kevin Layne,1.0
+s4463,Jennifer M. Kroot,1.0
+s4464,Akin Omotoso,1.0
+s4465,Shyam Benegal,1.0
+s4467,Satyajit Bhatkal,1.0
+s4468,Dani de la Torre,1.0
+s4469,Jerrold Tarog,1.0
+s4471,Wilson Yip,1.0
+s4472,Tinge Krishnan,1.0
+s4473,Aleksey German,1.0
+s4474,Sergio Barrejón,1.0
+s4476,Sandi Tan,1.0
+s4478,Vijay Yelakanti,1.0
+s4481,Vlad Yudin,1.0
+s4482,S.S. Rajamouli,1.0
+s4483,Steve Brill,1.0
+s4485,Don Michael Paul,1.0
+s4487,Joanna Lombardi,0.5
+s4487,Bruno Ascenzo,0.5
+s4491,Marcos Bucay,1.0
+s4493,Peter Lepeniotis,1.0
+s4494,Kim Jee-woon,1.0
+s4497,Rajesh Touchriver,1.0
+s4500,David Lam,1.0
+s4501,Timo Tjahjanto,1.0
+s4503,Thiru,1.0
+s4506,Tom Forrest,1.0
+s4507,Anik Datta,1.0
+s4508,Rajkumar Hirani,1.0
+s4510,Shaad Ali,1.0
+s4511,Gareth Evans,1.0
+s4513,Paul Urkijo Alijo,1.0
+s4514,Johanna Demetrakas,1.0
+s4515,Padraic McKinley,1.0
+s4516,Rizal Mantovani,1.0
+s4517,Kief Davidson,1.0
+s4520,Sara Colangelo,1.0
+s4523,Paul Greengrass,1.0
+s4525,Rusty Cundieff,0.5
+s4525,Darin Scott,0.5
+s4526,Stan Lathan,1.0
+s4527,Kabir Bhatia,1.0
+s4529,Chris Eigeman,1.0
+s4533,Olaf de Fleur,1.0
+s4534,Tamara Jenkins,1.0
+s4538,Kavi Raz,1.0
+s4539,Nick Simon,1.0
+s4540,Don Michael Paul,1.0
+s4541,Eric Idle,0.5
+s4541,Aubrey Powell,0.5
+s4542,Anthony Giordano,1.0
+s4544,Will Yapp,1.0
+s4545,Eric Idle,1.0
+s4546,Will Yapp,1.0
+s4548,Terry Hughes,0.5
+s4548,Ian MacNaughton,0.5
+s4549,Roger Graef,0.5
+s4549,James Rogan,0.5
+s4553,Terry Jones,1.0
+s4555,Ian MacNaughton,1.0
+s4556,Albert Sharpe,1.0
+s4557,Simranjit Singh Hundal,1.0
+s4558,Justin G. Dyck,1.0
+s4559,Ram Gopal Varma,1.0
+s4560,N. Linguswamy,1.0
+s4561,Deep Joshi,1.0
+s4562,Rakeysh Omprakash Mehra,1.0
+s4563,Anurag Kashyap,1.0
+s4564,Manjeet Maan,1.0
+s4565,Shagufta Rafique,1.0
+s4566,Shakun Batra,1.0
+s4567,Tinu Pappachan,1.0
+s4568,Amitoj Mann,1.0
+s4569,Amarpreet G S Chabbra,1.0
+s4570,Paresh Mokashi,1.0
+s4572,Anurag Basu,1.0
+s4573,Rohit Jugraj,1.0
+s4574,Ashutosh Gowariker,1.0
+s4575,Atharv Baluja,1.0
+s4576,Vishal Bhardwaj,1.0
+s4577,Rohit Jugraj,1.0
+s4578,Shashanka Ghosh,1.0
+s4579,Puneet Sira,1.0
+s4580,Aziz Mirza,1.0
+s4581,Renzil D'Silva,1.0
+s4582,Smeep Kang,1.0
+s4583,Sameer Sharma,1.0
+s4584,Chandan Arora,1.0
+s4585,Baljit Singh Deo,1.0
+s4586,Amitoj Mann,1.0
+s4587,Mysskin,1.0
+s4588,Rajan Madhav,1.0
+s4589,Raaghav Dar,1.0
+s4590,Ishi Rudell,1.0
+s4591,Ishi Rudell,1.0
+s4592,David Lee Miller,1.0
+s4593,Thiru,1.0
+s4594,Amit Saxena,1.0
+s4595,Pankaj Batra,1.0
+s4596,Jaivi Dhanda,1.0
+s4597,Suman Ghosh,1.0
+s4598,Kabir Khan,1.0
+s4599,Akshay Akkineni,1.0
+s4600,Nidhi Sharma,1.0
+s4601,Mastan Alibhai Burmawalla,0.5
+s4601,Abbas Alibhai Burmawalla,0.5
+s4602,Abbas Alibhai Burmawalla,0.5
+s4602,Mastan Alibhai Burmawalla,0.5
+s4603,Vipin Parashar,1.0
+s4604,Vikram Pradhan,1.0
+s4606,Vijay,1.0
+s4607,Eduardo Chauvet,1.0
+s4608,Sundar C.,1.0
+s4610,Sartaj Singh Pannu,1.0
+s4611,Vikramaditya Motwane,1.0
+s4612,N. Linguswamy,1.0
+s4613,Ayaan Mukherji,1.0
+s4614,Sidharth Malhotra,1.0
+s4615,Saket Behl,1.0
+s4616,Anjum Shahzad,1.0
+s4617,Ken Kwapis,1.0
+s4618,Monique Gardenberg,1.0
+s4619,Han Yan,1.0
+s4620,Jeremy Saulnier,1.0
+s4621,Kim A. Snyder,1.0
+s4625,Rocky Soraya,1.0
+s4626,Álvaro Longoria,0.5
+s4626,Gerardo Olivares,0.5
+s4627,Anthony Byrne,1.0
+s4631,Rashida Jones,0.5
+s4631,Alan Hicks,0.5
+s4642,Ariel Vromen,1.0
+s4643,Nicole Holofcener,1.0
+s4647,Alessio Cremonini,1.0
+s4650,Joram Lürsen,1.0
+s4654,Madeleine Gavin,1.0
+s4657,Kevin R. Adams,0.5
+s4657,Joe Ksander,0.5
+s4658,Ian Samuels,1.0
+s4660,Franck Ribière,1.0
+s4661,Rajkumar Hirani,1.0
+s4662,Jesse V. Johnson,1.0
+s4665,Peter Ho,1.0
+s4666,Olivier Marchal,1.0
+s4667,Qaushiq Mukherjee,1.0
+s4668,Onir,1.0
+s4669,Jatla Siddartha,1.0
+s4670,Kanwal Sethi,1.0
+s4672,Samuel Jouy,1.0
+s4676,Mateo Gil,1.0
+s4680,Shivam Nair,1.0
+s4681,Tanuja Chandra,1.0
+s4682,A.R. Murugadoss,1.0
+s4684,Jordan Brady,1.0
+s4685,Todd Biermann,1.0
+s4686,Patrick Graham,1.0
+s4687,Mike Clattenburg,1.0
+s4688,Han Qing,1.0
+s4689,Ian Edelman,1.0
+s4691,Ashwiny Iyer Tiwari,1.0
+s4692,Atlee Kumar,1.0
+s4693,Ravi Udyawar,1.0
+s4694,R. Balki,1.0
+s4695,Shree Narayan Singh,1.0
+s4698,Manuel Martín Cuenca,1.0
+s4699,Susan Johnson,1.0
+s4700,Y. Joon Chung,1.0
+s4701,Vikramaditya Motwane,1.0
+s4702,Rucha Humnabadkar,1.0
+s4706,Mike Newell,1.0
+s4707,Jake Szymanski,1.0
+s4708,Floyd Russ,1.0
+s4709,Alejandro Montiel,1.0
+s4713,Abhishek Varman,1.0
+s4714,Sabir Khan,1.0
+s4715,Nikhil Nagesh Bhat,1.0
+s4716,Xiaoxing Yi,0.3333333333333333
+s4716,Yoshitaka Takeuchi,0.3333333333333333
+s4716,Haoling Li,0.3333333333333333
+s4719,Lauren Miller Rogen,1.0
+s4720,Vishal Bhardwaj,1.0
+s4721,Vikas Bahl,0.5
+s4721,Nitesh Tiwari,0.5
+s4722,Madhur Bhandarkar,1.0
+s4723,Abhishek Kapoor,1.0
+s4724,Khalid Mohamed,1.0
+s4725,Sanjay Leela Bhansali,1.0
+s4726,Vishal Bhardwaj,1.0
+s4727,Imtiaz Ali,1.0
+s4728,Punit Malhotra,1.0
+s4729,Shirish Kunder,1.0
+s4730,Prem Soni,1.0
+s4731,Ashutosh Gowariker,1.0
+s4732,Prakash Jha,1.0
+s4733,Rakeysh Omprakash Mehra,1.0
+s4734,Prabhu Deva,1.0
+s4735,Imtiaz Ali,1.0
+s4736,Mandeep Kumar,1.0
+s4737,Anees Bazmee,1.0
+s4738,Vishal Bhardwaj,1.0
+s4740,Jesse Handsher,0.5
+s4740,Olivier Roland,0.5
+s4741,Pablo Giorgelli,1.0
+s4746,Ted Emery,1.0
+s4747,Ted Emery,1.0
+s4749,Tony Datis,1.0
+s4750,Raúl Campos,0.5
+s4750,Jan Suter,0.5
+s4752,Ben Young,1.0
+s4754,Kirby Dick,1.0
+s4756,Abhishek Sharma,1.0
+s4757,Steve Paley,1.0
+s4758,Daniel Calparsoro,1.0
+s4761,Chris Jenkins,1.0
+s4766,Alexandre Avancini,1.0
+s4769,Alexis Morante,1.0
+s4770,Kobun Shizuno,0.5
+s4770,Hiroyuki Seshita,0.5
+s4771,Clay Glen,1.0
+s4774,David M. Rosenthal,1.0
+s4775,Scott Zabielski,1.0
+s4776,Diego Cohen,1.0
+s4780,Lee Eung-bok,1.0
+s4782,Raúl Campos,0.5
+s4782,Jan Suter,0.5
+s4783,Jody Hill,1.0
+s4784,Samu Fuentes,1.0
+s4785,Alexandre Espigares,1.0
+s4786,Kevin Layne,1.0
+s4787,Scott L. Montoya,1.0
+s4788,Scott L. Montoya,1.0
+s4789,Marcus Raboy,1.0
+s4790,Sam Voutas,1.0
+s4791,Raj Kaushal,1.0
+s4792,Bo Burnham,0.5
+s4792,Christopher Storer,0.5
+s4793,Aziz Mirza,1.0
+s4794,K.C. Bokadia,1.0
+s4795,Miguel Arteta,1.0
+s4796,Nila Madhab Panda,1.0
+s4797,Samir Soni,1.0
+s4798,Vipul Amrutlal Shah,1.0
+s4800,Juan Antonio de la Riva,1.0
+s4801,Kabir Sadanand,1.0
+s4802,Bert Marcus,0.5
+s4802,Cyrus Saidi,0.5
+s4803,Shlok Sharma,1.0
+s4804,Jay Karas,1.0
+s4806,Yayo Herrero,1.0
+s4807,Matt Palmer,1.0
+s4809,Raúl Campos,0.5
+s4809,Jan Suter,0.5
+s4811,Rodrigo Triana,1.0
+s4812,Elaine McMillion Sheldon,1.0
+s4813,Federico D'Alessandro,1.0
+s4815,Shannon Hartman,1.0
+s4817,Seiji Mizushima,1.0
+s4818,Myriam Aziza,1.0
+s4820,Gerard Barrett,1.0
+s4823,Rene Liu,1.0
+s4824,Madeleine Parry,0.5
+s4824,Jon Olb,0.5
+s4826,Zoya Akhtar,0.25
+s4826,Karan Johar,0.25
+s4826,Anurag Kashyap,0.25
+s4826,Dibakar Banerjee,0.25
+s4827,Oded Raz,1.0
+s4828,Mariana Tschudi,0.5
+s4828,Héctor Gálvez,0.5
+s4829,Claire Scanlon,1.0
+s4830,Ramón Salazar,1.0
+s4831,Eduardo Mendoza de Echave,1.0
+s4834,Craig Johnson,1.0
+s4835,Jeffrey Walker,1.0
+s4836,Ulises Valencia,1.0
+s4840,Shadab Khan,1.0
+s4841,Nattawut Poonpiriya,1.0
+s4843,Lynn Shelton,1.0
+s4844,Felix Starck,1.0
+s4848,Norberto López Amado,1.0
+s4850,Raúl Campos,0.5
+s4850,Jan Suter,0.5
+s4851,Alex Richanbach,1.0
+s4852,Marcus Raboy,1.0
+s4855,Tig Notaro,1.0
+s4856,Kagiso Lediga,1.0
+s4859,Brit McAdams,1.0
+s4860,Mercedes Cordova,1.0
+s4861,Neeraj Pandey,1.0
+s4862,Hayao Miyazaki,1.0
+s4864,Jay Karas,1.0
+s4865,Anthony Abrams,0.5
+s4865,Adam Larson Broder,0.5
+s4867,Raúl Campos,0.5
+s4867,Jan Suter,0.5
+s4868,Trey Borzillieri,0.5
+s4868,Barbara Schroeder,0.5
+s4869,Vince Marcello,1.0
+s4871,Bobcat Goldthwait,1.0
+s4872,Dani Levy,1.0
+s4873,Sonny Mallhi,1.0
+s4874,Robert Vince,1.0
+s4876,Andrew Niccol,1.0
+s4877,Isabelle Nanty,1.0
+s4878,Rob Epstein,0.5
+s4878,Jeffrey Friedman,0.5
+s4879,Antonio Morabito,1.0
+s4881,Rene Bueno,1.0
+s4882,John Woo,1.0
+s4883,Patricia Ferreira,1.0
+s4884,Fernando Ayllón,1.0
+s4885,Jimmy Henderson,1.0
+s4886,Devashish Makhija,1.0
+s4887,Amal Neerad,1.0
+s4888,Fluvio Iannuci,0.5
+s4888,Roly Santos,0.5
+s4889,Julius R. Nasso,1.0
+s4890,Lucas Figueroa,1.0
+s4891,Alex Timbers,1.0
+s4892,Justin G. Dyck,1.0
+s4894,Alfonso Rodríguez,1.0
+s4898,Guillermo Garcia,0.5
+s4898,David Cantolla,0.5
+s4900,Priyadarshan,1.0
+s4902,Dito Montiel,1.0
+s4903,Vicente Villanueva,1.0
+s4905,Amit Roy,1.0
+s4906,Teddy Lussi-Modeste,1.0
+s4907,Dawn Porter,1.0
+s4908,Ben Shelton,1.0
+s4910,Curro Velázquez,1.0
+s4912,Laura Brownson,1.0
+s4913,Robert Smigel,1.0
+s4916,Max Amini,1.0
+s4917,Jason Sussberg,0.5
+s4917,David Alvarado,0.5
+s4918,Célia Catunda,0.3333333333333333
+s4918,Kiko Mistrorigo,0.3333333333333333
+s4918,Rodrigo Eba,0.3333333333333333
+s4919,Sang-ho Yeon,1.0
+s4920,Andy Fickman,1.0
+s4921,Olivia Milch,1.0
+s4922,Mark Raso,1.0
+s4923,David Sington,0.5
+s4923,Heather Walsh,0.5
+s4924,Pedro Coutinho,1.0
+s4928,Liam O'Donnell,1.0
+s4929,Joshua Marston,1.0
+s4930,Eleonore Pourriat,1.0
+s4932,Peter Webber,1.0
+s4933,Peter Orton,1.0
+s4935,Marja Lewis Ryan,1.0
+s4936,Ryan Koo,1.0
+s4937,Hatem Khraiche,1.0
+s4938,Derek Peck,1.0
+s4939,Ryan Polito,1.0
+s4940,Jennifer Morrison,1.0
+s4941,Raúl Campos,0.5
+s4941,Jan Suter,0.5
+s4944,Hèctor Hernández Vicens,1.0
+s4945,Kader Aoun,1.0
+s4946,Abhay Chopra,1.0
+s4948,Diego Lerman,1.0
+s4949,Priyadarshan,1.0
+s4951,Ryan Polito,1.0
+s4953,Farah Khan,1.0
+s4954,Ananda Krishnan,1.0
+s4955,Farah Khan,1.0
+s4956,Amol Palekar,1.0
+s4957,Aziz Mirza,1.0
+s4959,Joe Miale,1.0
+s4960,Olivia Newman,1.0
+s4961,Jared Stern,1.0
+s4963,Raúl Campos,0.5
+s4963,Jan Suter,0.5
+s4964,Lennart Ruff,1.0
+s4966,Mike Clattenburg,1.0
+s4967,Mike Clattenburg,1.0
+s4969,Dan Lucchesi,1.0
+s4970,Mikhail Red,1.0
+s4971,Kyle Newacheck,1.0
+s4972,Mijke de Jong,1.0
+s4973,Daryl Hannah,1.0
+s4975,Michael Larnell,1.0
+s4976,Advait Chandan,1.0
+s4978,Brandon Camp,1.0
+s4980,Alison Klayman,1.0
+s4982,Yoo Byung-jae,1.0
+s4983,Sunao Katabuchi,1.0
+s4984,Johan Brisinger,1.0
+s4987,Maria Sadowska,1.0
+s4988,Yang Woo-seok,1.0
+s4990,John L. Spencer,1.0
+s4991,Victor Cook,1.0
+s4992,Kazuya Murata,1.0
+s4994,Martin Zandvliet,1.0
+s4996,Uraaz Bahl,1.0
+s4997,Paul Solet,0.5
+s4997,Rick Benattar,0.5
+s4999,Michael Simon,1.0
+s5000,Ben Wallis,1.0
+s5002,Raúl Campos,0.5
+s5002,Jan Suter,0.5
+s5003,Raúl Campos,0.5
+s5003,Jan Suter,0.5
+s5004,Robin Aubert,1.0
+s5007,Mitch Gould,1.0
+s5008,Mani Ratnam,1.0
+s5009,Mani Ratnam,1.0
+s5010,David Dhawan,1.0
+s5011,RZA,1.0
+s5012,Lars Büchel,1.0
+s5013,Amit Barot,1.0
+s5014,Carlo Padial,1.0
+s5015,Ashutosh Gowariker,1.0
+s5016,Mike Smith,0.3333333333333333
+s5016,John Paul Tremblay,0.3333333333333333
+s5016,Robb Wells,0.3333333333333333
+s5017,Mike Smith,0.3333333333333333
+s5017,John Paul Tremblay,0.3333333333333333
+s5017,Robb Wells,0.3333333333333333
+s5018,Mike Smith,0.3333333333333333
+s5018,John Paul Tremblay,0.3333333333333333
+s5018,Robb Wells,0.3333333333333333
+s5019,Mike Clattenburg,1.0
+s5020,Mike Clattenburg,1.0
+s5021,Milind Dhaimade,1.0
+s5022,Mani Ratnam,1.0
+s5023,Hong-seon Kim,1.0
+s5025,Marcus Raboy,1.0
+s5026,Paco Plaza,1.0
+s5029,Duncan Jones,1.0
+s5032,Hang-Jun Jang,1.0
+s5034,Fumihiko Sori,1.0
+s5035,Mariano Baez,1.0
+s5038,Stephanie Laing,1.0
+s5040,Bo Burnham,1.0
+s5041,Anand Tiwari,1.0
+s5042,Roberta Grossman,0.5
+s5042,Sophie Sartain,0.5
+s5043,David Bruckner,1.0
+s5044,Tamta Gabrichidze,1.0
+s5045,Ari Sandel,1.0
+s5046,Lance Bangs,1.0
+s5048,Julius Onah,1.0
+s5050,Michael McKay,1.0
+s5051,Ildiko Enyedi,1.0
+s5052,You-Jeong Chang,1.0
+s5054,Drake Doremus,1.0
+s5055,Dan Forrer,1.0
+s5056,Selima Taibi,1.0
+s5057,Marty Callner,1.0
+s5059,Javier Ambrossi,0.5
+s5059,Javier Calvo,0.5
+s5060,David Wain,1.0
+s5061,Michael McKay,1.0
+s5063,Raúl Campos,0.5
+s5063,Jan Suter,0.5
+s5065,Isaac Florentine,1.0
+s5067,Raúl Campos,0.5
+s5067,Jan Suter,0.5
+s5068,Scott Moran,1.0
+s5069,Santiago Diaz,0.5
+s5069,Pablo Martin Farina,0.5
+s5072,Michael McKay,1.0
+s5073,Charles Stone III,1.0
+s5074,Matt Angel,0.5
+s5074,Suzanne Coote,0.5
+s5075,Chris Baugh,1.0
+s5077,Raúl Campos,0.5
+s5077,Jan Suter,0.5
+s5078,Kobun Shizuno,0.5
+s5078,Hiroyuki Seshita,0.5
+s5080,Latif Faiziyev,0.5
+s5080,Umesh Mehra,0.5
+s5081,Rajiv Mehra,1.0
+s5082,Rhiannon Bannenberg,1.0
+s5084,David Mrnka,1.0
+s5085,Maya Forbes,1.0
+s5086,Choi Jin-seong,1.0
+s5087,Jay Karas,1.0
+s5089,Milind Rau,1.0
+s5092,Mike Flanagan,1.0
+s5093,Masaaki Yuasa,1.0
+s5094,Craig Elrod,1.0
+s5095,Jose Manuel Colón,1.0
+s5097,Yasuhiro Irie,1.0
+s5101,Stan Lathan,1.0
+s5102,Alethea Jones,1.0
+s5103,Jay Baruchel,1.0
+s5105,Ludovic Bernard,1.0
+s5107,Detlev Buck,1.0
+s5108,Noël Wells,1.0
+s5109,Jay Chapman,1.0
+s5111,Patrick Brice,1.0
+s5112,Daniel Kontur,1.0
+s5114,David Ayer,1.0
+s5115,Diego Kaplan,1.0
+s5116,Marco Deufemia,0.5
+s5116,Justin G. Dyck,0.5
+s5117,Lydia Tenaglia,1.0
+s5118,Peter Orton,1.0
+s5122,Ernie Barbarash,1.0
+s5123,Varun Narvekar,1.0
+s5124,Seth Henrikson,1.0
+s5125,Benson Lee,1.0
+s5128,Marcus Raboy,1.0
+s5130,David E. Talbert,1.0
+s5131,Umesh Mehra,1.0
+s5132,Latif Faiziyev,0.5
+s5132,Umesh Mehra,0.5
+s5133,Drew Heriot,1.0
+s5134,Joel Crawford,1.0
+s5135,Jay Chapman,1.0
+s5136,Imtiaz Ali,1.0
+s5137,Michael Barrett,1.0
+s5138,Evan Spiridellis,0.5
+s5138,Jeff Gill,0.5
+s5143,Leopoldo Aguilar,1.0
+s5144,Nana Ekvtimishvili,0.5
+s5144,Simon Gross,0.5
+s5145,Olivier Jean-Marie,1.0
+s5147,Ali F. Mostafa,1.0
+s5149,Myles Kane,0.5
+s5149,Josh Koury,0.5
+s5152,Shreyas Talpade,1.0
+s5153,Jon Alpert,1.0
+s5154,Ibai Abad,1.0
+s5157,David Ayer,1.0
+s5159,Barbra Streisand,0.5
+s5159,Jim Gable,0.5
+s5161,Josh Wakely,1.0
+s5162,Troy Miller,1.0
+s5163,Jacob Kornbluth,1.0
+s5164,Alex Zamm,1.0
+s5165,Chris Smith,1.0
+s5168,Dee Rees,1.0
+s5172,Marcus Raboy,1.0
+s5173,Alain Desrochers,1.0
+s5175,Go Koga,1.0
+s5177,Raúl Campos,0.5
+s5177,Jan Suter,0.5
+s5178,Marcelo Galvão,1.0
+s5180,Christian Charles,1.0
+s5182,Bronwen Hughes,1.0
+s5183,John Ridley,1.0
+s5184,Anees Bazmee,1.0
+s5185,Pali Yahya,1.0
+s5187,Alo Sarkar,1.0
+s5188,Iñaki Dorronsoro,1.0
+s5189,Ali Bin Matar,0.5
+s5189,Ibrahim Bin Mohamed,0.5
+s5190,Ali Samadi Ahadi,1.0
+s5191,D Ho,1.0
+s5197,Judah Friedlander,1.0
+s5198,Errol Morris,1.0
+s5199,Alex Israel,1.0
+s5200,Robert Vince,1.0
+s5202,Griffin Dunne,1.0
+s5203,Katherine Dieckmann,1.0
+s5204,Quentin Tarantino,1.0
+s5205,Brian Klein,1.0
+s5208,Zak Hilditch,1.0
+s5210,Heidi Ewing,0.5
+s5210,Rachel Grady,0.5
+s5212,Jeremy Rush,1.0
+s5213,Reem Kherici,1.0
+s5214,Bobcat Goldthwait,1.0
+s5215,Milan Luthria,1.0
+s5218,Ranjit Tiwari,1.0
+s5219,David Stubbs,1.0
+s5221,Shakti Samanta,1.0
+s5223,Mahmoud al Massad,1.0
+s5224,Yesim Ustaoglu,1.0
+s5225,Jan Suter,1.0
+s5226,Lucy Cohen,1.0
+s5227,McG,1.0
+s5228,Noah Baumbach,1.0
+s5229,Mahmoud Sabbagh,1.0
+s5230,Borja Cobeaga,1.0
+s5231,Jay Karas,1.0
+s5234,David France,1.0
+s5235,Brandon Jones,1.0
+s5236,Geun-hyun Cho,1.0
+s5239,Carlos Therón,1.0
+s5240,Francesco Carrozzini,1.0
+s5241,Vlad Yudin,1.0
+s5242,Karen J. Lloyd,1.0
+s5249,Vibeke Idsøe,1.0
+s5250,Carlos Algara,0.5
+s5250,Alejandro Martinez-Beltran,0.5
+s5253,Mike Flanagan,1.0
+s5254,Jacob LaMendola,1.0
+s5256,Ritesh Batra,1.0
+s5257,Dylan Howitt,1.0
+s5261,Nabil Ayouch,1.0
+s5262,Louis J. Horvitz,1.0
+s5265,Warren P. Sonoda,1.0
+s5266,Álex de la Iglesia,1.0
+s5267,Chris Moukarbel,1.0
+s5268,Ana Lily Amirpour,1.0
+s5269,Michael Bonfiglio,1.0
+s5270,Conrad Helten,1.0
+s5271,Angelina Jolie,1.0
+s5272,Yance Ford,1.0
+s5274,Ben Wallis,1.0
+s5276,Elaine McMillion Sheldon,1.0
+s5277,Michael Simon,1.0
+s5278,Fernando Lebrija,1.0
+s5280,Rodrigo Toro,0.5
+s5280,Francisco Schultz,0.5
+s5282,José Miguel Contreras,1.0
+s5283,Susan Johnson,1.0
+s5284,Lynn Shelton,1.0
+s5291,Rajiv Mehra,1.0
+s5293,Toshiyuki Kubooka,1.0
+s5294,Toshiyuki Kubooka,1.0
+s5295,Todd S. Yellin,1.0
+s5297,Rajiv Mehra,1.0
+s5301,Mohammed Hussain,1.0
+s5303,Eli Craig,1.0
+s5304,Shammi Kapoor,1.0
+s5305,Umesh Mehra,1.0
+s5307,Florian Schnell,1.0
+s5308,Josh Izenberg,0.5
+s5308,Wynn Padula,0.5
+s5309,Thierry Demaizière,0.5
+s5309,Alban Teurlai,0.5
+s5310,Latif Faiziyev,0.5
+s5310,Umesh Mehra,0.5
+s5311,Gastón Duprat,0.5
+s5311,Mariano Cohn,0.5
+s5312,Gary Wang,1.0
+s5313,Raz Degan,1.0
+s5314,Israel Adrián Caetano,1.0
+s5315,Mariano Cohn,0.5
+s5315,Gastón Duprat,0.5
+s5316,Marcus Raboy,1.0
+s5317,Sarah Adina Smith,1.0
+s5318,Cate Shortland,1.0
+s5319,Adam Wingard,1.0
+s5320,Marcus Raboy,1.0
+s5323,Daniel Lindsay,0.5
+s5323,T.J. Martin,0.5
+s5324,Tommy Wirkola,1.0
+s5326,Jay Chapman,1.0
+s5327,Jay Chapman,1.0
+s5329,Peter Hutchings,1.0
+s5330,Jean-Claude La Marre,1.0
+s5331,Jorge Hernandez Aldana,1.0
+s5332,Michael Tiddes,1.0
+s5333,Will Canon,1.0
+s5334,Ernie Barbarash,1.0
+s5335,S.S. Rajamouli,1.0
+s5336,S.S. Rajamouli,1.0
+s5337,S.S. Rajamouli,1.0
+s5338,S.S. Rajamouli,1.0
+s5339,S.S. Rajamouli,1.0
+s5340,S.S. Rajamouli,1.0
+s5341,Rob Silvestri,1.0
+s5342,Matthias Hoene,1.0
+s5343,Raúl Campos,0.5
+s5343,Jan Suter,0.5
+s5344,Bryan Fogel,1.0
+s5345,Fabrice Du Welz,1.0
+s5347,Fernando González Molina,1.0
+s5352,John Butler,1.0
+s5354,Ali Scher,1.0
+s5358,Maz Jobrani,1.0
+s5359,Isaac Rentz,1.0
+s5360,Clay Glen,1.0
+s5362,Christopher Murray,1.0
+s5365,Claude Lelouch,1.0
+s5368,Vanessa Roth,1.0
+s5369,Jim Strouse,1.0
+s5370,Daniel Gray Longino,1.0
+s5371,Kasper Collin,1.0
+s5372,Fazila Allana,1.0
+s5373,Eric Abrams,1.0
+s5374,Agustí Villaronga,1.0
+s5375,Esteban Crespo,1.0
+s5376,Harry Chaskin,1.0
+s5377,Jeff Orlowski,1.0
+s5378,Marti Noxon,1.0
+s5379,Jay Chapman,1.0
+s5380,Jay Chapman,1.0
+s5382,Stefan Brogren,1.0
+s5386,Pat Healy,1.0
+s5388,Nicolas Brossette,1.0
+s5389,Serdar Akar,1.0
+s5390,Clay Glen,1.0
+s5392,Lekh Tandon,1.0
+s5395,Doesjka van Hoogdalem,1.0
+s5397,Sushil Majumdar,1.0
+s5399,Geetu Mohandas,1.0
+s5401,Lekh Tandon,1.0
+s5403,Paulo Oriol,1.0
+s5409,Umesh Mehra,1.0
+s5412,Oskar Santos,1.0
+s5416,Bong Joon Ho,1.0
+s5417,Bill D'Elia,1.0
+s5418,Justin Kelly,1.0
+s5419,Brian Knappenberger,1.0
+s5420,Brent Bonacorso,1.0
+s5421,Nitesh Tiwari,1.0
+s5424,Roy Burdine,0.5
+s5424,Johnny Castuciano,0.5
+s5425,Scott Moran,1.0
+s5427,Jay Bulger,1.0
+s5428,Kip Andersen,0.5
+s5428,Keegan Kuhn,0.5
+s5429,Iginio Straffi,1.0
+s5430,Arun Chidambaram,1.0
+s5431,Caio Cobra,1.0
+s5432,Cal Seville,1.0
+s5433,Michael John Warren,1.0
+s5436,Chang-Min Lee,1.0
+s5441,Oren Uziel,1.0
+s5442,Manika Sharma,1.0
+s5443,Timo Tjahjanto,0.5
+s5443,Kimo Stamboel,0.5
+s5444,Salvador Calvo,1.0
+s5447,Jun-seong Kim,1.0
+s5448,Umesh Mehra,1.0
+s5449,Edward Cotterill,1.0
+s5450,Onur Tukel,1.0
+s5451,Cal Seville,1.0
+s5452,Edward Cotterill,1.0
+s5453,Jayaprakash Radhakrishnan,1.0
+s5454,Rob Meyer,1.0
+s5455,Anita Barbosa,1.0
+s5456,Ketan Mehta,1.0
+s5457,Daniel Wilner,1.0
+s5461,Ketan Mehta,1.0
+s5462,Lekh Tandon,1.0
+s5463,Umesh Mehra,1.0
+s5464,Alberto Rodríguez,1.0
+s5467,Edward Cotterill,1.0
+s5468,Cosima Spender,1.0
+s5469,Liam Lynch,1.0
+s5470,Vishal Bhardwaj,1.0
+s5472,Joe Piscatella,1.0
+s5473,Rahul Dholakia,1.0
+s5474,David Michôd,1.0
+s5475,Jean-Patrick Benes,1.0
+s5476,Christopher Storer,1.0
+s5477,Hiroyuki Seshita,1.0
+s5479,Lygia Barbosa da Silva,0.5
+s5479,Eliane Brum,0.5
+s5481,Ryan Polito,1.0
+s5482,Rajiv Mehra,1.0
+s5483,Kundan Shah,1.0
+s5484,So Yong Kim,1.0
+s5485,Alina Teodorescu,1.0
+s5486,Rajiv Mehra,1.0
+s5487,Filip Renc,1.0
+s5488,Andy Tennant,1.0
+s5490,Dylan Bank,0.3333333333333333
+s5490,Daniel DiMauro,0.3333333333333333
+s5490,Morgan Pehme,0.3333333333333333
+s5491,Sean Foley,1.0
+s5492,Pierre Coré,1.0
+s5493,Liz Plonka,1.0
+s5494,Jeff Garlin,1.0
+s5496,Jan Suter,0.5
+s5496,Raúl Campos,0.5
+s5497,Michael Barnett,1.0
+s5498,Jessica Yu,1.0
+s5499,K. Rajagopal,1.0
+s5500,Mahesh Bhatt,1.0
+s5501,Praveen Nischol,1.0
+s5502,Lucien Jean-Baptiste,1.0
+s5503,Jalil Lespert,1.0
+s5504,Edward Cotterill,1.0
+s5505,Sean Cisterna,1.0
+s5506,Sudhanshu Saria,1.0
+s5507,Dilip Mehta,1.0
+s5508,Isaki Lacuesta,0.5
+s5508,Isa Campo,0.5
+s5509,Kitty Green,1.0
+s5512,Spike Lee,1.0
+s5513,Evan Katz,1.0
+s5516,Gauri Shinde,1.0
+s5517,Oliver Schmitz,1.0
+s5518,Felix Herngren,0.5
+s5518,Måns Herngren,0.5
+s5519,Marcus Raboy,1.0
+s5522,Jill Bauer,0.3333333333333333
+s5522,Ronna Gradus,0.3333333333333333
+s5522,Rashida Jones,0.3333333333333333
+s5523,Fernando Coimbra,1.0
+s5525,Adam Leon,1.0
+s5526,Jay Chapman,1.0
+s5527,Detlev Buck,1.0
+s5528,Detlev Buck,1.0
+s5529,Detlev Buck,1.0
+s5530,Andrea Molaioli,1.0
+s5531,Kemi Adetiba,1.0
+s5532,Marie Madinier,1.0
+s5533,Miguel Ángel Lamata,1.0
+s5534,Steven Brill,1.0
+s5535,Antonio Serrano,1.0
+s5536,Leslie Small,1.0
+s5537,Grant S. Johnson,0.5
+s5537,Ippsie Jones,0.5
+s5540,Gerardo Olivares,1.0
+s5541,Joe Swanberg,1.0
+s5542,Louis C.K.,1.0
+s5544,Alexandre Reinecke,1.0
+s5545,Jamal Hill,1.0
+s5546,K. Ramanlal,1.0
+s5547,Maris Curran,1.0
+s5548,Avinash Arun,1.0
+s5549,Jason Spingarn-Koff,1.0
+s5550,A. Salaam,1.0
+s5551,Eduardo Casanova,1.0
+s5552,Daniel Burman,1.0
+s5553,Kike Maíllo,1.0
+s5555,Laurent Bouzereau,1.0
+s5556,Gordon Anderson,1.0
+s5557,Charlie McDowell,1.0
+s5558,Shannon Hartman,1.0
+s5560,Diego Pignataro,1.0
+s5561,Meghan O'Hara,1.0
+s5562,Tommy O'Haver,1.0
+s5563,Stan Lathan,1.0
+s5565,Lonny Price,1.0
+s5566,Sydney Freeland,1.0
+s5569,Jung-woo Park,1.0
+s5571,James Ivory,1.0
+s5572,Santosh Sivan,1.0
+s5573,Erik Canuel,1.0
+s5574,Peter Middleton,0.5
+s5574,James Spinney,0.5
+s5575,Shashilal K. Nair,1.0
+s5577,Shannon Hartman,1.0
+s5578,Marcel Barrena,1.0
+s5580,Gerard McMurray,1.0
+s5582,Yılmaz Erdoğan,1.0
+s5583,Amy Schumer,1.0
+s5585,Selvamani Selvaraj,1.0
+s5587,Seth Barrish,0.5
+s5587,Mike Birbiglia,0.5
+s5588,Abhinay Deo,1.0
+s5589,Lô Politi,1.0
+s5590,Tomas Portella,1.0
+s5591,Macon Blair,1.0
+s5595,David Paul Meyer,1.0
+s5596,Mar Targarona,1.0
+s5597,Keith Scholey,1.0
+s5598,Juan Pablo Buscarini,1.0
+s5600,Nishikant Kamat,1.0
+s5601,Thomas Stuber,1.0
+s5603,Sam Dunn,0.5
+s5603,Scot McFadyen,0.5
+s5605,Raúl Arévalo,1.0
+s5606,Matías Bize,1.0
+s5607,Michael Paul Stephenson,1.0
+s5608,Colin Dench,1.0
+s5611,Ricky Gervais,1.0
+s5613,Joachim Fest,0.5
+s5613,Christian Herrendoerfer,0.5
+s5614,Scott Aukerman,0.5
+s5614,Akiva Schaffer,0.5
+s5615,Raúl Campos,0.5
+s5615,Jan Suter,0.5
+s5616,Malik Vitthal,1.0
+s5617,Rohit Shetty,1.0
+s5618,Farah Khan,1.0
+s5619,Shlok Sharma,1.0
+s5620,Joaquín Mazón,1.0
+s5621,Jonás Trueba,1.0
+s5622,Peter DeLuise,1.0
+s5623,Jay Karas,1.0
+s5624,Alejandra Márquez Abella,1.0
+s5625,Sébastien Betbeder,1.0
+s5626,Adam Randall,1.0
+s5627,Marco Dutra,1.0
+s5628,Marcus Raboy,1.0
+s5629,Mario Rouleau,1.0
+s5630,Aniruddha Roy Chowdhury,1.0
+s5631,Chester Tam,1.0
+s5632,Neal Brennan,1.0
+s5633,Hannes Stöhr,1.0
+s5634,Andreas Prochaska,1.0
+s5635,Maximilian Erlenwein,1.0
+s5636,Burhan Qurbani,1.0
+s5637,Hubert Woroniecki,1.0
+s5638,Alistair Legrand,1.0
+s5639,Mir-Jean Bou Chaaya,1.0
+s5640,Jeannie Gaffigan,1.0
+s5642,Babak Anvari,1.0
+s5643,Emily Hagins,1.0
+s5644,Greg Richardson,1.0
+s5645,Uwe Boll,1.0
+s5646,Mitch Schauer,1.0
+s5647,Lance Bangs,1.0
+s5648,Rohit Mittal,1.0
+s5649,Steve Hickner,0.5
+s5649,Simon J. Smith,0.5
+s5650,Jalil Lespert,1.0
+s5652,Abhishek Chaubey,1.0
+s5653,Diego Luna,1.0
+s5657,Jorge Michel Grau,1.0
+s5658,Riki Lindhome,0.5
+s5658,Jeremy Konner,0.5
+s5660,Thomas Astruc,1.0
+s5661,Manny Rodriguez,1.0
+s5662,Vikram Gandhi,1.0
+s5664,Sean Hanish,1.0
+s5665,Sinan Akkuş,1.0
+s5667,Matt Bell,1.0
+s5675,James Hawes,1.0
+s5677,Elite Zexer,1.0
+s5679,Raúl Campos,0.5
+s5679,Jan Suter,0.5
+s5680,Alex Lehmann,1.0
+s5682,James Yukich,1.0
+s5683,Nic Mathieu,1.0
+s5686,Chris Kelly,1.0
+s5688,Alex Lehmann,1.0
+s5689,Roman Gackowski,1.0
+s5690,Benjamin Dickinson,1.0
+s5692,Sacha Wolff,1.0
+s5694,Adam Nimoy,1.0
+s5695,Elizabeth Wood,1.0
+s5696,Robert McCullough Jr.,1.0
+s5697,Shrihari Sathe,1.0
+s5698,Ralph Macchio,1.0
+s5699,Ricardo Maldonado,1.0
+s5702,Vetrimaaran,1.0
+s5703,Linas Phillips,1.0
+s5705,Jeff Margolis,1.0
+s5706,Bauddhayan Mukherji,1.0
+s5707,María Jose Cuevas,1.0
+s5709,Oz Rodriguez,1.0
+s5710,Chris Sparling,1.0
+s5711,Qaushiq Mukherjee,1.0
+s5712,Jan Suter,0.5
+s5712,Raúl Campos Delgado,0.5
+s5713,Shannon Hartman,0.5
+s5713,Michelle Caputo,0.5
+s5714,Jerry Seinfeld,1.0
+s5715,Houda Benyamina,1.0
+s5718,Volker Weicker,1.0
+s5719,Manjeet Singh,1.0
+s5720,Jeff Wadlow,1.0
+s5722,Lorene Machado,1.0
+s5725,Marcus Raboy,1.0
+s5726,Kief Davidson,0.5
+s5726,Richard Ladkani,0.5
+s5727,Richard Mears,1.0
+s5734,Heidi Ewing,0.5
+s5734,Rachel Grady,0.5
+s5735,Moto Sakakibara,1.0
+s5736,Emilio Martínez Lázaro,1.0
+s5737,Robert Vince,1.0
+s5738,Osgood Perkins,1.0
+s5739,Werner Herzog,1.0
+s5740,Julien Rambaldi,1.0
+s5741,Yvan Attal,1.0
+s5743,Benjamin Weill,1.0
+s5744,Roger Gual,1.0
+s5746,Anthony Giordano,1.0
+s5747,Thomas Sorriaux,1.0
+s5748,Toshiyuki Kubooka,1.0
+s5749,Noriyuki Abe,1.0
+s5750,Noriyuki Abe,1.0
+s5751,Clovis Cornillac,1.0
+s5755,Kevin MacDonald,1.0
+s5756,Christopher Guest,1.0
+s5757,Jonathan Demme,1.0
+s5758,Ava DuVernay,1.0
+s5759,Dave Higby,1.0
+s5761,Richie Smyth,1.0
+s5762,Michael D. Black,1.0
+s5765,Riccardo Pilizzeri,1.0
+s5766,Guilherme Fontes,1.0
+s5768,Aamir Bashir,1.0
+s5771,Alejandro Fernández Almendras,1.0
+s5773,Álex de la Iglesia,1.0
+s5774,Ishi Rudell,1.0
+s5775,David Schalko,1.0
+s5777,Pieter Kuijpers,1.0
+s5779,Prashant Nair,1.0
+s5780,Paul Taublieb,0.5
+s5780,Jon Freeman,0.5
+s5781,Riccardo Milani,1.0
+s5783,Rod Blackhurst,0.5
+s5783,Brian McGinn,0.5
+s5784,Bonni Cohen,0.5
+s5784,Jon Shenk,0.5
+s5785,Bobcat Goldthwait,1.0
+s5793,Tony Elliott,1.0
+s5794,Troy Miller,1.0
+s5795,Louis C.K.,1.0
+s5796,Orlando von Einsiedel,1.0
+s5797,Dan Forrer,1.0
+s5798,Dan Krauss,1.0
+s5809,Jay Karas,1.0
+s5810,Christopher Louie,1.0
+s5811,Justin Krook,1.0
+s5814,Louis C.K.,1.0
+s5816,Michael Drumm,1.0
+s5817,Troy Miller,1.0
+s5818,Jay Karas,1.0
+s5819,Jay Chapman,1.0
+s5820,Alex Coletti,1.0
+s5821,Michael Drumm,1.0
+s5822,John Smithson,1.0
+s5825,Christopher Martin,1.0
+s5827,Tom Whitter,1.0
+s5829,Sian Heder,1.0
+s5831,Karl Mueller,1.0
+s5832,Joe Berlinger,1.0
+s5833,Allan Ungar,1.0
+s5834,Qaushiq Mukherjee,1.0
+s5835,Tensai Okamura,1.0
+s5836,Ryan Polito,1.0
+s5838,Hemant Gaba,0.09090909090909091
+s5838,Pratim D. Gupta,0.09090909090909091
+s5838,Sudhish Kamath,0.09090909090909091
+s5838,Nalan Kumarasamy,0.09090909090909091
+s5838,Anu Menon,0.09090909090909091
+s5838,Sandeep Mohan,0.09090909090909091
+s5838,Qaushiq Mukherjee,0.09090909090909091
+s5838,Rajshree Ojha,0.09090909090909091
+s5838,Raja Sen,0.09090909090909091
+s5838,Abhinav Shiv Tiwari,0.09090909090909091
+s5838,Suparn Verma,0.09090909090909091
+s5840,Raúl Campos,0.5
+s5840,Jan Suter,0.5
+s5841,Rob Burnett,1.0
+s5842,Wilson Yip,1.0
+s5843,Bo Burnham,0.5
+s5843,Christopher Storer,0.5
+s5847,Steven Brill,1.0
+s5848,Jay Karas,1.0
+s5849,Ricky Gervais,1.0
+s5850,Jon Greenhalgh,1.0
+s5852,Felix Van Groeningen,0.5
+s5852,Felix van Groeningen,0.5
+s5853,Mike Flanagan,1.0
+s5855,G.J. Echternkamp,1.0
+s5858,Rodolphe Guenoden,1.0
+s5859,Jason Krawczyk,1.0
+s5860,Sam Wrench,1.0
+s5861,Sophie Robinson,0.5
+s5861,Lotje Sodderland,0.5
+s5862,John Lee,1.0
+s5865,Yuen Wo-Ping,1.0
+s5866,Mitch Schauer,1.0
+s5869,Lance Bangs,1.0
+s5873,Raúl Campos,0.5
+s5873,Jan Suter,0.5
+s5874,Wilson Yip,1.0
+s5875,Wilson Yip,1.0
+s5876,Jay Karas,1.0
+s5877,Alik Sakharov,1.0
+s5879,L. Frazier,1.0
+s5880,Frank Coraci,1.0
+s5881,Gary Howsam,0.25
+s5881,Mike Smith,0.25
+s5881,John Paul Tremblay,0.25
+s5881,Robb Wells,0.25
+s5882,Sofia Coppola,1.0
+s5884,Kristin Hanggi,1.0
+s5885,Rhys Thomas,1.0
+s5887,J. Davis,1.0
+s5888,Chris Buck,0.07692307692307693
+s5888,Jennifer Lee,0.07692307692307693
+s5888,Patrick Osborne,0.07692307692307693
+s5888,Lauren MacMullan,0.07692307692307693
+s5888,John Kahrs,0.07692307692307693
+s5888,Nathan Greno,0.07692307692307693
+s5888,Byron Howard,0.07692307692307693
+s5888,Stevie Wermers,0.07692307692307693
+s5888,Dean Wellins,0.07692307692307693
+s5888,Kevin Deters,0.07692307692307693
+s5888,Roger Allers,0.07692307692307693
+s5888,Mike Gabriel,0.07692307692307693
+s5888,Mark Henn,0.07692307692307693
+s5889,Eli Roth,1.0
+s5890,Andrew Bujalski,1.0
+s5891,Adam Dubin,1.0
+s5892,Cary Joji Fukunaga,1.0
+s5893,Aaron Hann,0.5
+s5893,Mario Miscione,0.5
+s5894,Evgeny Afineevsky,1.0
+s5895,Jay Karas,1.0
+s5897,Morgan Neville,1.0
+s5898,Kip Andersen,0.5
+s5898,Keegan Kuhn,0.5
+s5899,Hannah Fidell,1.0
+s5900,Jay Karas,1.0
+s5902,Kristina Goolsby,0.5
+s5902,Ashley York,0.5
+s5904,Patrick Brice,1.0
+s5905,Phil Joanou,1.0
+s5906,Anthony Pierce,1.0
+s5907,Liz Garbus,1.0
+s5908,Jennifer Phang,1.0
+s5910,Luis Estrada,1.0
+s5911,Jill Bauer,0.5
+s5911,Ronna Gradus,0.5
+s5912,Lance Bangs,1.0
+s5913,Mike Fleiss,1.0
+s5914,Bill D'Elia,1.0
+s5916,Aziz Ansari,1.0
+s5917,David Sampliner,1.0
+s5918,John Asher,1.0
+s5922,Jay Karas,1.0
+s5925,Lance Bangs,1.0
+s5926,Orlando von Einsiedel,1.0
+s5927,Katy Chevigny,0.5
+s5927,Ross Kauffman,0.5
+s5928,Wyatt Cenac,1.0
+s5929,James Yukich,1.0
+s5930,Luis Lopez,0.5
+s5930,Clay Tweel,0.5
+s5931,Robert Nixon,0.5
+s5931,Fisher Stevens,0.5
+s5932,Chapman Way,0.5
+s5932,Maclain Way,0.5
+s5933,Werner Herzog,1.0
+s5935,Greg Whiteley,1.0
+s5936,Jehane Noujaim,1.0
+s5937,Jason Moore,1.0
+s5938,Josh Greenbaum,1.0
+s5939,Will Lovelace,0.5
+s5939,Dylan Southern,0.5
+s5942,Constance Marks,1.0
+s5943,Larry Elikann,1.0
+s5944,Robert Markowitz,1.0
+s5945,Eric Laneuville,1.0
+s5946,Joel Oliansky,1.0
+s5947,Roy Campanella II,1.0
+s5948,Arthur Allan Seidelman,1.0
+s5949,John Herzfeld,1.0
+s5950,Buzz Kulik,1.0
+s5951,Richard Michaels,1.0
+s5952,Linda Otto,1.0
+s5953,Roger Young,1.0
+s5954,Rob LaDuca,0.5
+s5954,Robert C. Ramirez,0.5
+s5955,Icíar Bollaín,1.0
+s5956,Joe Dante,1.0
+s5957,Ole Bornedal,1.0
+s5958,Sorin Dan Mihalcescu,1.0
+s5959,Shane Acker,1.0
+s5960,Robert Luketic,1.0
+s5961,Kevin Reynolds,1.0
+s5962,Shravan Kumar,1.0
+s5963,Vikram Bhatt,1.0
+s5964,Kunle Afolayan,1.0
+s5966,Paul Greengrass,1.0
+s5967,Swapnaneel Jayakar,1.0
+s5969,Vijay Milton,1.0
+s5970,Santwana Bardoloi,1.0
+s5971,Atanu Ghosh,1.0
+s5972,Lyric R. Cabral,0.5
+s5972,David Felix Sutcliffe,0.5
+s5973,Michael Margolis,1.0
+s5974,Michael Kennedy,1.0
+s5976,Óskar Thór Axelsson,1.0
+s5977,Ozan Açıktan,1.0
+s5978,Karyn Kusama,1.0
+s5980,Adam Deyoe,1.0
+s5981,Leif Tilden,1.0
+s5982,Roland Emmerich,1.0
+s5984,Melinda Janko,1.0
+s5986,Sam Upton,1.0
+s5988,Victor Zarcoff,1.0
+s5989,Daniel Stamm,1.0
+s5991,Daniel Lee,1.0
+s5992,Scott Hussion,0.5
+s5992,Seth Fuller,0.5
+s5993,Richard Donner,1.0
+s5994,Burr Steers,1.0
+s5995,David Marmor,1.0
+s5996,Raymond Wood,1.0
+s5997,Morgan Neville,1.0
+s5999,Hasraf Dulull,1.0
+s6000,Mike Mills,1.0
+s6001,Jon Lucas,0.5
+s6001,Scott Moore,0.5
+s6003,Joey Curtis,1.0
+s6004,Brian Smrz,1.0
+s6005,Nicanor Loreti,1.0
+s6006,Simon Napier-Bell,1.0
+s6007,Betty Thomas,1.0
+s6008,Nagesh Kukunoor,1.0
+s6009,Gaby Dellal,1.0
+s6010,Iman Brotoseno,1.0
+s6011,Shazia Javed,1.0
+s6012,Hani Hamdi,1.0
+s6013,Ruben Fleischer,1.0
+s6014,Maciej Dejczer,1.0
+s6015,Jack C. Newell,1.0
+s6016,Andrew Nackman,1.0
+s6017,Anggy Umbara,1.0
+s6018,Victor Levin,1.0
+s6019,Peter Segal,1.0
+s6020,Jonathan Levine,1.0
+s6021,Rizal Mantovani,1.0
+s6022,Toa Fraser,1.0
+s6023,Bharat Jain,1.0
+s6024,Trent Haaga,1.0
+s6025,Nizar Shafi,1.0
+s6026,Meenu Gaur,0.5
+s6026,Farjad Nabi,0.5
+s6028,Jon Lucas,0.5
+s6028,Scott Moore,0.5
+s6029,Padmakumar Narasimhamurthy,1.0
+s6030,John Asher,1.0
+s6031,Richard Attenborough,1.0
+s6032,Stanley Kubrick,1.0
+s6033,Stephen Gyllenhaal,1.0
+s6034,Tom Fassaert,1.0
+s6035,Mark Williams,1.0
+s6036,Remo D'Souza,1.0
+s6037,Roman Coppola,1.0
+s6039,Erik Nelson,1.0
+s6040,Michael Tiddes,1.0
+s6041,Teo Konuralp,1.0
+s6042,Jim Fall,1.0
+s6043,Andy Goddard,1.0
+s6044,Chris Bell,1.0
+s6046,Ahmad El-Badri,1.0
+s6047,J.C. Chandor,1.0
+s6048,Christopher S. Rech,0.5
+s6048,Brandon Kimber,0.5
+s6050,John Fortenberry,1.0
+s6051,Joram Lürsen,1.0
+s6052,Michael Lennox,1.0
+s6053,Kees Van Oostrum,1.0
+s6054,Michael Damian,1.0
+s6055,Henry Sarwer-Foner,1.0
+s6056,Ishaan Trivedi,1.0
+s6057,Asghar Farhadi,1.0
+s6058,Ethan Coen,0.5
+s6058,Joel Coen,0.5
+s6059,Maria Burton,1.0
+s6060,Natalie Portman,1.0
+s6061,Martin Lawrence,1.0
+s6062,Brian Robbins,1.0
+s6063,Adam Shankman,1.0
+s6064,Neeraj Pandey,1.0
+s6065,Gregory Caruso,1.0
+s6066,Ava DuVernay,1.0
+s6069,Rusty Nixon,1.0
+s6070,Oliver Daly,1.0
+s6071,Ömer Faruk Sorak,1.0
+s6072,Midhun Manuel Thomas,1.0
+s6073,Chandrakant Kulkarni,1.0
+s6074,Prakash Jha,1.0
+s6075,Nagesh Kukunoor,1.0
+s6076,Uttung Shelar,1.0
+s6077,Atanu Ghosh,1.0
+s6079,A. L. Vijay,1.0
+s6080,Jung-ah Im,0.5
+s6080,Seung-uk Jo,0.5
+s6081,Chad Van De Keere,1.0
+s6082,Chris Weitz,0.5
+s6082,Paul Weitz,0.5
+s6083,Daniela Goggi,1.0
+s6084,Alfonso Serrano Maturino,1.0
+s6085,Julien Christian Lutz,1.0
+s6086,Julie Taymor,1.0
+s6087,Mike McCoy,0.5
+s6087,Scott Waugh,0.5
+s6088,Mahsun Kırmızıgül,1.0
+s6089,Brett Donowho,1.0
+s6091,Thierry Donard,1.0
+s6092,Anne Fontaine,1.0
+s6093,Sandeep Chatterjee,1.0
+s6094,Kyle Rideout,1.0
+s6096,Bryce Wagoner,1.0
+s6097,Brittany Andrews,1.0
+s6098,Antonio Campos,1.0
+s6099,Nicolás López,1.0
+s6100,Terry Loane,1.0
+s6104,Shivam Nair,1.0
+s6105,Alison Klayman,1.0
+s6107,Biswajeet Bora,1.0
+s6108,Abbas Alibhai Burmawalla,0.5
+s6108,Mastan Alibhai Burmawalla,0.5
+s6110,Castille Landon,1.0
+s6111,Gervasio Iglesias,0.5
+s6111,Alexis Morante,0.5
+s6112,Martin Scorsese,1.0
+s6113,J. Michael Long,1.0
+s6114,Sean McNamara,1.0
+s6115,Susan Glatzer,1.0
+s6116,Eva Vives,1.0
+s6117,Don Bluth,0.3333333333333333
+s6117,Gary Goldman,0.3333333333333333
+s6117,Dan Kuenster,0.3333333333333333
+s6118,Víctor García,1.0
+s6119,Charlie Vaughn,1.0
+s6120,Chris Blake,1.0
+s6121,Jonathan Levine,1.0
+s6122,Matthew Hope,1.0
+s6123,Vincent Perez,1.0
+s6124,Lee Tamahori,1.0
+s6125,Richard Rich,1.0
+s6126,Richard Rich,1.0
+s6128,Greg Kohs,1.0
+s6129,Trey Haley,1.0
+s6130,Atul Malhotra,1.0
+s6131,Manmohan Desai,1.0
+s6132,Khaled Youssef,1.0
+s6134,Charlie Siskel,1.0
+s6135,Michael Cuesta,1.0
+s6136,Sam Mendes,1.0
+s6137,Brendon Marotta,1.0
+s6139,Barak Goodman,1.0
+s6140,Sharon Grimberg,1.0
+s6141,Mark Zwonitzer,1.0
+s6142,Wilson Coneybeare,1.0
+s6143,Sarik Andreasyan,1.0
+s6144,Tony Kaye,1.0
+s6145,Andrea Arnold,1.0
+s6146,Nick Davis,1.0
+s6148,Mary Harron,1.0
+s6149,Jerry G. Angelo,1.0
+s6150,Asif Kapadia,1.0
+s6151,Karan Bali,1.0
+s6152,Don Bluth,1.0
+s6153,Phil Nibbelink,0.5
+s6153,Simon Wells,0.5
+s6154,Larry Latham,1.0
+s6155,Larry Latham,1.0
+s6156,Wael Ehsan,1.0
+s6158,Perry Lang,1.0
+s6159,Ismail Farouk,0.5
+s6159,Hazem Fouda,0.5
+s6160,Avinash Das,1.0
+s6161,Carlos Marques-Marcet,1.0
+s6163,Tim Blake Nelson,1.0
+s6164,Luis Mandoki,1.0
+s6165,Peter Segal,1.0
+s6166,Pan Nalin,1.0
+s6169,Sohail Tatari,1.0
+s6170,Paul Serafini,1.0
+s6171,Juan Zapata,1.0
+s6172,Peyton Reed,1.0
+s6173,Sherif Ismail,1.0
+s6174,Anirban Majumder,1.0
+s6176,Ken Barbet,1.0
+s6177,Manish Jha,1.0
+s6179,David Salzberg,0.5
+s6179,Christian Tureaud,0.5
+s6180,J.F. Musial,0.5
+s6180,Josh Vietze,0.5
+s6181,Gonzalo López-Gallego,1.0
+s6182,Christian Desmares,0.5
+s6182,Franck Ekinci,0.5
+s6183,Christopher Chambers,1.0
+s6184,Khaled El Halafawy,1.0
+s6185,Nia Dinata,1.0
+s6186,Jason Winer,1.0
+s6187,Sarah Smith,1.0
+s6188,John Erick Dowdle,1.0
+s6189,James L. Brooks,1.0
+s6190,John Murlowski,1.0
+s6191,Sung-soo Kim,1.0
+s6192,Mike Nicoll,1.0
+s6193,Jason Stone,1.0
+s6194,Mez Tharatorn,1.0
+s6196,David Morris,0.5
+s6196,Jacqui Morris,0.5
+s6197,Fabrizio Copano,0.5
+s6197,Augusto Matte,0.5
+s6198,Mike Rossiter,1.0
+s6200,Gabe Ibáñez,1.0
+s6201,Anthony Russo,0.5
+s6201,Joe Russo,0.5
+s6202,Levan Tsikurishvili,1.0
+s6203,Anthony D'Souza,1.0
+s6204,Ajay Bahl,1.0
+s6205,Çagan Irmak,1.0
+s6206,Alejandro G. Iñárritu,1.0
+s6207,Shikha Makan,1.0
+s6208,José Eduardo Belmonte,1.0
+s6209,Adam MacDonald,1.0
+s6210,Dave Patten,1.0
+s6211,Michael Petroni,1.0
+s6212,Michael Bay,1.0
+s6213,Michael Bay,1.0
+s6215,David Chirchirillo,1.0
+s6216,Salima Koroma,1.0
+s6218,Sumitra Bhave,0.5
+s6218,Sunil Sukthankar,0.5
+s6219,Justin Lee,1.0
+s6221,Simon Wells,1.0
+s6222,Phil Weinstein,1.0
+s6223,Phil Weinstein,1.0
+s6224,Haissam Hussain,1.0
+s6225,Burak Aksak,1.0
+s6226,Zoe Lister-Jones,1.0
+s6227,Aaron Nee,0.5
+s6227,Adam Nee,0.5
+s6228,Tanit Jitnukul,1.0
+s6230,Manop Janjarasskul,1.0
+s6231,Adisorn Tresirikasem,1.0
+s6232,Jordi Llompart,1.0
+s6233,Raja Menon,1.0
+s6234,Matthew Salleh,1.0
+s6235,Kyran Kelly,1.0
+s6236,Adam Wood,1.0
+s6237,Zeke Norton,1.0
+s6238,Karen J. Lloyd,1.0
+s6239,Andrew Tan,0.5
+s6239,Michael Goguen,0.5
+s6240,William Lau,1.0
+s6241,Ezekiel Norton,1.0
+s6242,Conrad Helten,1.0
+s6243,Ezekiel Norton,1.0
+s6244,Conrad Helten,0.3333333333333333
+s6244,Ezekiel Norton,0.3333333333333333
+s6244,Michael Goguen,0.3333333333333333
+s6245,Kyle Newman,1.0
+s6246,Esteban Vidal,1.0
+s6247,Rajkumar Santoshi,1.0
+s6248,David Zucker,1.0
+s6249,Paul Verhoeven,1.0
+s6252,Dava Whisenant,1.0
+s6255,Hrishikesh Mukherjee,1.0
+s6256,Sagar Sarhadi,1.0
+s6257,Lilibet Foster,1.0
+s6258,Joshua Caldwell,1.0
+s6260,Volker Arzt,0.5
+s6260,Angelika Sigl,0.5
+s6261,Mel Smith,1.0
+s6267,Mike Judge,1.0
+s6268,Bruce W. Smith,1.0
+s6269,Agasyah Karim,0.5
+s6269,Khalid Kashogi,0.5
+s6270,Khaled El Halafawy,1.0
+s6271,Julian Jarrold,1.0
+s6272,Adam Shankman,1.0
+s6273,Fisher Stevens,1.0
+s6274,Keiko Yagi,1.0
+s6275,Katherine Fairfax Wright,1.0
+s6278,Rajeev Chaudhari,1.0
+s6279,Anthony Wonke,1.0
+s6281,April Mullen,1.0
+s6283,Adam Marino,1.0
+s6284,Joe Camp,1.0
+s6285,Joe Camp,1.0
+s6286,Hakan Algül,1.0
+s6288,Tamer Bassiouni,1.0
+s6289,Ted Braun,1.0
+s6290,Dharmesh Darshan,1.0
+s6291,Khaled Marei,1.0
+s6293,Sushrut Jain,1.0
+s6294,Majid Majidi,1.0
+s6297,Priyadarshan,1.0
+s6298,Rajiv Chilaka,1.0
+s6299,Priyadarshan,1.0
+s6300,Ram Gopal Varma,1.0
+s6301,Jasbir Bijendra Bhati,1.0
+s6303,Joey Kern,1.0
+s6304,Dennis Dugan,1.0
+s6306,Shawn Levy,1.0
+s6307,Scott Martin,1.0
+s6308,Kaspar Astrup Schröder,1.0
+s6309,Ron Oliver,1.0
+s6310,Nick Broomfield,1.0
+s6311,Shannon Hartman,1.0
+s6312,Stephen Daldry,1.0
+s6313,Vonda Harrell,0.5
+s6313,Daniel Camenisch,0.5
+s6314,Indrasis Acharya,1.0
+s6315,Gajendra Ahire,0.25
+s6315,Viju Mane,0.25
+s6315,Girish Mohite,0.25
+s6315,Ravi Jadhav,0.25
+s6316,Emanuel Hoss-Desmarais,1.0
+s6317,Marianna Palka,1.0
+s6318,Ham Tran,1.0
+s6320,Miguel Conde,1.0
+s6321,Supavitra Babul,1.0
+s6322,Mark Harris,1.0
+s6323,Ridley Scott,1.0
+s6325,Jose Manuel Colón,1.0
+s6326,Ryan Coogler,1.0
+s6327,Jesse Gustafson,1.0
+s6328,Craig Brewer,1.0
+s6329,Martin Hodara,1.0
+s6330,Gabriela Cowperthwaite,1.0
+s6331,Daniel Alfredson,1.0
+s6332,Ethan Hawke,1.0
+s6333,Ben Younger,1.0
+s6334,Deane Taylor,1.0
+s6335,July Hygreck,1.0
+s6337,Jean-François Richet,1.0
+s6338,Ted Demme,1.0
+s6339,Abdellatif Kechiche,1.0
+s6340,Woody Allen,1.0
+s6341,Lev L. Spiro,1.0
+s6343,Jeremy Saulnier,1.0
+s6344,Les Mayfield,1.0
+s6345,Derek Cianfrance,1.0
+s6346,Barry Avrich,1.0
+s6347,Jeremy Kenyon Lockyer Corbell,1.0
+s6349,Jay Surridge,1.0
+s6350,Elvira Lind,1.0
+s6351,Raj Kapoor,1.0
+s6352,Gabriel Clarke,0.5
+s6352,Torquil Jones,0.5
+s6353,Brendan Byrne,1.0
+s6354,Geoffrey Orthwein,0.5
+s6354,Andrew Sullivan,0.5
+s6355,Byron Howard,0.5
+s6355,Chris Williams,0.5
+s6356,Alexandra Dean,1.0
+s6357,Jelle de Jonge,1.0
+s6359,Arthur Penn,1.0
+s6360,Kaizad Gustad,1.0
+s6363,Gary Cohen,0.5
+s6363,Ross Hockrow,0.5
+s6364,Gayane Petrosyan,1.0
+s6366,Richard Sears,1.0
+s6367,Alê Abreu,1.0
+s6368,Chris Stokes,1.0
+s6370,Michael Doneger,1.0
+s6371,Sean McNamara,1.0
+s6372,Cecilia Peck,1.0
+s6373,Jody Lambert,1.0
+s6375,Sridhar Rangayan,1.0
+s6376,Simon Baker,1.0
+s6377,Rian Johnson,1.0
+s6378,Robert Adetuyi,1.0
+s6380,Antoine Fuqua,1.0
+s6381,Lu Yang,1.0
+s6383,Vivieno Caldinelli,1.0
+s6384,Vivieno Caldinelli,1.0
+s6385,Vivieno Caldinelli,1.0
+s6387,Mike Wiluan,1.0
+s6388,Andreas Johnsen,1.0
+s6389,David McCracken,1.0
+s6391,Steve Antin,1.0
+s6392,Jon Manning,1.0
+s6393,Lee Chang-dong,1.0
+s6395,Cary Murnion,0.5
+s6395,Jonathan Milott,0.5
+s6396,Daniel Mann,1.0
+s6397,Daniele Thompson,1.0
+s6398,Travis Zariwny,1.0
+s6400,Angga Dwimas Sasongko,1.0
+s6401,Néstor Sánchez Sotelo,1.0
+s6403,Asim Abbasi,1.0
+s6404,Madhur Bhandarkar,1.0
+s6406,Momoko Kamiya,1.0
+s6407,Momoko Kamiya,1.0
+s6409,Carlos Bolado,1.0
+s6410,Scott Marshall Smith,1.0
+s6411,Lisa Arnold,1.0
+s6413,Peter Sattler,1.0
+s6415,Harry Elfont,0.5
+s6415,Deborah Kaplan,0.5
+s6416,Bernard Rose,1.0
+s6418,Justin Pemberton,1.0
+s6419,Noushad,1.0
+s6420,Mark O'Connor,1.0
+s6422,Chito S. Roño,1.0
+s6423,Todd Haynes,1.0
+s6424,Brian De Palma,1.0
+s6425,Àlex Pastor,0.5
+s6425,David Pastor,0.5
+s6426,Matt Piedmont,1.0
+s6428,Martin Campbell,1.0
+s6429,Wong Jing,1.0
+s6430,Wong Jing,1.0
+s6432,Richard Brooks,1.0
+s6433,Shalini Kantayya,1.0
+s6434,Brad Peyton,1.0
+s6435,Aaron Hancox,0.5
+s6435,Michael McNamara,0.5
+s6436,Henrik Martin Dahlsbakken,1.0
+s6437,Shivendra Singh Dungarpur,1.0
+s6438,Nicholas Hytner,1.0
+s6439,Harry Baweja,1.0
+s6440,Aatmaram Dharne,1.0
+s6441,David Dhawan,1.0
+s6442,Umer Adil,1.0
+s6443,Arne Birkenstock,1.0
+s6444,Dianne Dreyer,1.0
+s6445,Garin Nugroho,1.0
+s6446,John Curran,1.0
+s6447,Tim Burton,1.0
+s6448,McG,1.0
+s6449,Charles A. Nichols,0.5
+s6449,Iwao Takamoto,0.5
+s6450,David Dhawan,1.0
+s6451,Kevin Smith,1.0
+s6453,Wong Jing,0.5
+s6453,Jason Kwan,0.5
+s6454,John Scheinfeld,1.0
+s6455,Gurvinder Singh,1.0
+s6459,Bradley Parker,1.0
+s6462,Sidheswar Shukla,0.5
+s6462,Asit Mohapatra,0.5
+s6463,Asit Mohapatra,0.5
+s6463,Shyamal Chaulia,0.5
+s6464,Shyamal Chaulia,0.5
+s6464,Asit Mohapatra,0.5
+s6465,Rajiv Chilaka,0.5
+s6465,Binayak Das,0.5
+s6466,Anuranjan Premji,1.0
+s6467,Mark Dindal,1.0
+s6468,Niyi Akinmolayan,1.0
+s6469,Tom Holland,1.0
+s6471,Tan Bing,1.0
+s6472,Luis Lopez,1.0
+s6473,Bedabrata Pain,1.0
+s6474,Ken Hughes,1.0
+s6475,Atom Egoyan,1.0
+s6476,Andrew Sandler,1.0
+s6477,Corbin Bernsen,1.0
+s6479,Marita Grabiak,1.0
+s6480,Gary Wheeler,1.0
+s6481,Joe Roth,1.0
+s6482,Marc Forster,1.0
+s6483,Israel Adrián Caetano,1.0
+s6485,Mohsin Ali,1.0
+s6486,Hrishikesh Mukherjee,1.0
+s6487,Paul Weitz,1.0
+s6489,Fernando Meirelles,0.5
+s6489,Katia Lund,0.5
+s6490,Pete Travis,1.0
+s6492,Nick Mead,1.0
+s6493,Louis Leterrier,1.0
+s6494,Gregory Hoblit,1.0
+s6495,Eric Stoltz,1.0
+s6497,Jack Starrett,1.0
+s6498,Frank Coraci,1.0
+s6500,Chris Perkel,1.0
+s6501,John Crowley,1.0
+s6502,Lilly Wachowski,0.3333333333333333
+s6502,Lana Wachowski,0.3333333333333333
+s6502,Tom Tykwer,0.3333333333333333
+s6503,Olivier Assayas,1.0
+s6504,Matt Reeves,1.0
+s6511,Thomas Carter,1.0
+s6512,Les Mayfield,1.0
+s6513,Vishal Mishra,1.0
+s6516,Saurav Palodhi,1.0
+s6517,Florian Gallenberger,1.0
+s6518,Ketan Mehta,1.0
+s6519,Zack Whedon,1.0
+s6522,Robert Kenner,1.0
+s6523,Ram Gopal Varma,1.0
+s6524,Craig Goodwill,1.0
+s6526,Jesse Adang,0.5
+s6526,Syrine Boulanouar,0.5
+s6527,Stacie Passon,1.0
+s6528,Van M. Pham,1.0
+s6529,Gavin Fitzgerald,1.0
+s6530,Ozan Açıktan,1.0
+s6531,Ram Gopal Varma,1.0
+s6532,Abdul Aziz Hashad,1.0
+s6534,Stuart Rosenberg,1.0
+s6535,Jon Rosenbaum,1.0
+s6536,Ben Steele,1.0
+s6537,Henry Selick,1.0
+s6538,Jason Bourque,1.0
+s6540,Micah Bickham,0.5
+s6540,Galley Molina,0.5
+s6541,Paul Haggis,1.0
+s6542,Kranti Kanade,1.0
+s6544,Ang Lee,1.0
+s6545,Don Mancini,1.0
+s6546,Zachary Heinzerling,1.0
+s6547,Chandrakant Kanse,1.0
+s6548,Hasan Karacadağ,1.0
+s6549,Gary David Goldberg,1.0
+s6551,Steve Carr,1.0
+s6552,Amara Cash,1.0
+s6553,Pablo Parés,1.0
+s6554,Johnson Esthappan,1.0
+s6555,Raj Amit Kumar,1.0
+s6556,Jean-Marc Vallée,1.0
+s6558,Jeffrey Walker,1.0
+s6559,Philipp Eichholtz,1.0
+s6562,Brendan Toller,1.0
+s6563,Roger Donaldson,1.0
+s6565,Agnidev Chatterjee,1.0
+s6566,Alexandros Avranas,1.0
+s6567,Gilles Paquet-Brenner,1.0
+s6568,Prawal Raman,1.0
+s6570,Parveen Kumar,1.0
+s6571,Julie Dash,1.0
+s6574,Amman Abbasi,1.0
+s6575,Dylan Haegens,0.5
+s6575,Bas van Teylingen,0.5
+s6576,Noah Baumbach,0.5
+s6576,Jake Paltrow,0.5
+s6577,Tom Edmunds,1.0
+s6578,Tanveer Khan,1.0
+s6579,Danny J. Boyle,1.0
+s6580,Demetri Martin,1.0
+s6581,Tanuj Bhramar,1.0
+s6582,Chad Van De Keere,1.0
+s6583,Jason Priestley,1.0
+s6584,Neil LaBute,1.0
+s6585,Harrison Smith,1.0
+s6586,Clay Porter,1.0
+s6589,Anees Bazmee,1.0
+s6590,Ken Burns,0.5
+s6590,Artemis Joukowsky,0.5
+s6591,Dennis Iliadis,1.0
+s6592,Camilla Nielsson,1.0
+s6593,Christian Gudegast,1.0
+s6594,Ted Demme,1.0
+s6595,Frederick Cipoletti,1.0
+s6596,Sam Patton,1.0
+s6597,Mohamed Samy,1.0
+s6598,Christopher Smith,1.0
+s6599,Michael Feifer,1.0
+s6600,Saara Cantell,1.0
+s6601,Clay Staub,1.0
+s6603,Sumitra Bhave,0.5
+s6603,Sunil Sukthankar,0.5
+s6605,Indra Kumar,1.0
+s6606,Hark Tsui,1.0
+s6607,Ben Ryder,1.0
+s6609,Benoît Jacquot,1.0
+s6610,Lee Tamahori,1.0
+s6611,Kundan Shah,1.0
+s6613,Jay Roach,1.0
+s6615,Chia-Liang Liu,1.0
+s6616,Todd Standing,1.0
+s6617,Benjamin Arfmann,1.0
+s6618,Neill Blomkamp,1.0
+s6620,David Lean,1.0
+s6621,Paul Schrader,1.0
+s6622,Philip Marlatt,1.0
+s6623,Charles Martin Smith,1.0
+s6624,Brian De Palma,1.0
+s6625,Mahin Ibrahim,0.1
+s6625,Austin Kolodney,0.1
+s6625,Will Lowell,0.1
+s6625,David Beier,0.1
+s6625,Dave Dorsey,0.1
+s6625,Xu Zhang,0.1
+s6625,Alana Waksman,0.1
+s6625,Jon YonKondy,0.1
+s6625,Drue Metz,0.1
+s6625,Brandon Somerhalder,0.1
+s6626,Jared Hess,1.0
+s6627,Troy Nixey,1.0
+s6628,Thierry Donard,1.0
+s6629,Thierry Donard,1.0
+s6630,Thierry Donard,1.0
+s6631,Caradog W. James,1.0
+s6632,Daniel Gordon,1.0
+s6633,Mike Birbiglia,1.0
+s6634,Mike Newell,1.0
+s6635,Andrzej Bartkowiak,1.0
+s6637,Wong Jing,1.0
+s6638,John Patrick Shanley,1.0
+s6639,M.J. Isakson,1.0
+s6640,Bo Welch,1.0
+s6641,Scott Mosier,0.5
+s6641,Yarrow Cheney,0.5
+s6642,Rob Cohen,1.0
+s6643,Colin Teague,1.0
+s6644,Doug Lefler,1.0
+s6645,Patrik Syversen,1.0
+s6646,Rajiv Chilaka,1.0
+s6648,Greg MacGillivray,1.0
+s6649,Tristan Ferland Milewski,1.0
+s6650,Reiner Holzemer,1.0
+s6654,Afia Nathaniel,1.0
+s6655,Eeshwar Nivas,1.0
+s6656,Troy Miller,1.0
+s6657,Emma Hatherley,1.0
+s6658,Dave Green,1.0
+s6662,Anthony Lucero,1.0
+s6663,Will Gluck,1.0
+s6665,Ryan Murphy,1.0
+s6666,Bruce Gowers,1.0
+s6667,Ajithkumar,1.0
+s6668,Harjit Singh,1.0
+s6669,Sumitra Bhave,0.5
+s6669,Sunil Sukthankar,0.5
+s6670,Sriram Raghavan,1.0
+s6671,Philipp Stölzl,1.0
+s6676,Matías Gueilburt,1.0
+s6678,Justin Webster,1.0
+s6680,Federico Lemos,1.0
+s6681,Bassam Kurdali,1.0
+s6682,John Bridcut,1.0
+s6683,Sebastian Gutierrez,1.0
+s6684,Fabien Beziat,0.5
+s6684,Hugues Nancy,0.5
+s6685,Hugues Nancy,0.5
+s6685,Fabien Beziat,0.5
+s6686,Nils Tavernier,1.0
+s6687,Jon Spira,1.0
+s6688,Michael Thelin,1.0
+s6689,Riri Riza,1.0
+s6690,Neil Triffett,1.0
+s6692,Kim Nguyen,1.0
+s6693,Greg Coolidge,1.0
+s6695,Ajay Phansekar,1.0
+s6697,David Ayer,1.0
+s6699,Denis Villeneuve,1.0
+s6700,Jenny Carchman,1.0
+s6701,Jason James,1.0
+s6702,Robert Clouse,1.0
+s6703,Drake Doremus,1.0
+s6704,Kurt Wimmer,1.0
+s6705,Wojciech Marczewski,1.0
+s6706,Alejandro Doria,1.0
+s6707,Marcelo González,1.0
+s6709,Valeria Golino,1.0
+s6711,Tom Shadyac,1.0
+s6712,Paul W.S. Anderson,1.0
+s6713,Robi Michael,1.0
+s6714,Asghar Farhadi,1.0
+s6716,Ivan Reitman,1.0
+s6717,Alex Garland,1.0
+s6719,James Lee,1.0
+s6720,Stuart Baird,1.0
+s6721,Anders Sømme Hammer,0.25
+s6721,Marius Arnesen,0.25
+s6721,Klaus Erik Okstad,0.25
+s6721,Olav Njaastad,0.25
+s6722,Michael Whitton,1.0
+s6723,Andrzej Bartkowiak,1.0
+s6724,Joseph Mbah,1.0
+s6726,Hakan Algül,1.0
+s6727,Hakan Algül,1.0
+s6728,Hakan Algül,1.0
+s6730,Benny Fine,1.0
+s6731,Matt Toronto,1.0
+s6734,Sanjay Jadhav,1.0
+s6735,Chris Stokes,1.0
+s6736,Gregory Hoblit,1.0
+s6737,Sedat Kirtan,0.5
+s6737,Kubilay Sarikaya,0.5
+s6738,Hardik Mehta,1.0
+s6739,Keith L. Smith,1.0
+s6740,Nagraj Manjule,1.0
+s6741,Shadi Ali,1.0
+s6743,Ian Barber,1.0
+s6744,Terry Gilliam,1.0
+s6746,Peter Spirer,1.0
+s6747,Norman Jewison,1.0
+s6748,Biyi Bandele,1.0
+s6749,Luke Jurevicius,1.0
+s6750,Ari Levinson,1.0
+s6752,Tony Zierra,1.0
+s6753,Angga Dwimas Sasongko,1.0
+s6754,James Wong,1.0
+s6755,David R. Ellis,1.0
+s6756,James Wong,1.0
+s6757,Gianfranco Rosi,1.0
+s6758,Sabal Singh Shekawat,1.0
+s6759,Arthur Muhammad,1.0
+s6760,Steven C. Miller,1.0
+s6761,Nirpal Bhogal,1.0
+s6762,Keith Malloy,1.0
+s6763,Andrew Renzi,1.0
+s6765,Gerry Blaksley,1.0
+s6766,Cheh Chang,1.0
+s6768,Marc Abraham,1.0
+s6769,Khaled Marei,1.0
+s6770,Gregory Caruso,1.0
+s6772,Kang Cheng,0.5
+s6772,Shan Hua,0.5
+s6773,Asri Bendacha,1.0
+s6776,Juan Manuel Cotelo,1.0
+s6777,Tyler Perry,1.0
+s6778,Mark Helenowski,0.5
+s6778,Kevin Pang,0.5
+s6779,Dean Wright,1.0
+s6780,Mark Murphy,1.0
+s6781,Richard Miron,1.0
+s6782,Joe Camp,1.0
+s6784,Jon Carey,0.5
+s6784,Adam Darke,0.5
+s6785,Fred M. Wilcox,1.0
+s6787,Luis Ara,1.0
+s6788,Maya Zinshtein,1.0
+s6790,Lee Fulkerson,1.0
+s6791,Seth Gordon,1.0
+s6793,Mike Newell,1.0
+s6794,Gregory Hoblit,1.0
+s6795,Noah Baumbach,1.0
+s6797,Trudie Styler,1.0
+s6798,David Dobkin,1.0
+s6799,Simon Wincer,1.0
+s6800,Marc Levin,1.0
+s6801,Sameh Abdulaziz,1.0
+s6802,Wade Allain-Marcus,0.5
+s6802,Jesse Allain-Marcus,0.5
+s6803,Jude Okwudiafor Johnson,1.0
+s6805,Marcus Nispel,1.0
+s6806,Simon Verhoeven,1.0
+s6808,Mahmoud Karim,1.0
+s6809,Pierre Morel,1.0
+s6810,Heber Cannon,1.0
+s6811,Alastair Fothergill,1.0
+s6814,Courtney Hunt,1.0
+s6815,Sean Cisterna,1.0
+s6816,Bob Rose,1.0
+s6817,Le Van Kiet,1.0
+s6818,Adam Del Giudice,1.0
+s6819,Hoyt Yeatman,1.0
+s6820,Fellipe Barbosa,1.0
+s6822,Pavel Parkhomenko,1.0
+s6824,Lucky Kuswandi,1.0
+s6827,Martin Scorsese,1.0
+s6829,Ifa Isfansyah,1.0
+s6830,Rudy Soedjarwo,1.0
+s6831,Hiroshi Katagiri,1.0
+s6832,Manbhavan Singh,1.0
+s6833,P.K. Baaburaaj,1.0
+s6838,David Grossman,1.0
+s6839,Guy Vasilovich,1.0
+s6840,Nicholas Stoller,1.0
+s6841,Christopher Smith,1.0
+s6843,Peter Segal,1.0
+s6844,David Silberg,1.0
+s6845,Rajkumar Santoshi,1.0
+s6846,Rich Ragsdale,1.0
+s6847,Kazuchika Kise,0.5
+s6847,Masahiko Murata,0.5
+s6848,Mark Steven Johnson,1.0
+s6849,Kazuchika Kise,1.0
+s6851,Kazuchika Kise,1.0
+s6852,Partho Ghosh,1.0
+s6853,Riri Riza,1.0
+s6854,Vincente Minnelli,0.5
+s6854,Charles Walters,0.5
+s6855,Sally Potter,1.0
+s6856,Wenn V. Deramas,1.0
+s6857,Brett Whitcomb,1.0
+s6859,Harold Cronk,1.0
+s6860,Jedd Wider,0.5
+s6860,Todd Wider,0.5
+s6861,Gordon Chan,1.0
+s6862,Harold Cronk,1.0
+s6863,Michael Mason,1.0
+s6864,Francis Lee,1.0
+s6865,Hrishikesh Mukherjee,1.0
+s6866,Takuya Inaba,1.0
+s6867,Martin Campbell,1.0
+s6868,Sam de Jong,1.0
+s6870,Ivan Sen,1.0
+s6871,Rohit Shetty,1.0
+s6873,Mark Landre Gould,1.0
+s6874,Neslihan Yesilyurt,1.0
+s6875,Chris McCoy,1.0
+s6876,Andrew Niccol,1.0
+s6877,Wendy Jo Carlton,1.0
+s6878,Tarek Abdel Moaty,1.0
+s6879,George Clooney,1.0
+s6880,Henrik Ruben Genz,1.0
+s6881,Martin Scorsese,1.0
+s6882,Justin Chon,1.0
+s6883,Michael Dowse,1.0
+s6884,Ari Sandel,1.0
+s6885,Robert Altman,1.0
+s6887,Mathieu Kassovitz,1.0
+s6888,Ananth Narayan Mahadevan,1.0
+s6889,Clint Eastwood,1.0
+s6892,Indra Kumar,1.0
+s6893,Tanuj Chopra,1.0
+s6894,Randal Kleiser,1.0
+s6897,Jeremy Saulnier,1.0
+s6898,Abba T. Makama,1.0
+s6899,Nanette Burstein,1.0
+s6900,Eric Juhola,1.0
+s6901,Anjali Nayar,1.0
+s6903,James Woodroffe,1.0
+s6904,Esteban Vidal,1.0
+s6905,Sermiyan Midyat,1.0
+s6906,Sermiyan Midyat,1.0
+s6909,Ali Taner Baltacı,1.0
+s6910,Adam Shankman,1.0
+s6911,Shinji Aramaki,0.08333333333333333
+s6911,Mamoru Oshii,0.08333333333333333
+s6911,Hideki Futamura,0.08333333333333333
+s6911,Toshiyuki Kanno,0.08333333333333333
+s6911,Tomoki Kyoda,0.08333333333333333
+s6911,Koichi Mashimo,0.08333333333333333
+s6911,Yasushi Muraki,0.08333333333333333
+s6911,Daisuke Nishio,0.08333333333333333
+s6911,Frank O'Connor,0.08333333333333333
+s6911,Koji Sawai,0.08333333333333333
+s6911,Joseph Chou,0.08333333333333333
+s6911,Hiroshi Yamazaki,0.08333333333333333
+s6912,Ian Kirby,1.0
+s6913,Satish Kaushik,1.0
+s6914,John Irvin,1.0
+s6915,Akram Farouk,1.0
+s6916,Johnny Martin,1.0
+s6917,Joe Berlinger,1.0
+s6919,Tim Van Someren,1.0
+s6921,Joe Dietsch,0.5
+s6921,Louie Gibson,0.5
+s6922,Luis Javier M. Henaine,1.0
+s6925,Robert Osman,0.5
+s6925,Nathanael Wiseman,0.5
+s6926,Ilya Naishuller,1.0
+s6928,Jon Hurwitz,0.5
+s6928,Hayden Schlossberg,0.5
+s6929,Danny Leiner,1.0
+s6930,Daniel Raim,1.0
+s6932,Ron Oliver,1.0
+s6933,Ah Loong,1.0
+s6934,Ron Davis,1.0
+s6935,Justin Bare,0.5
+s6935,Matthew Miele,0.5
+s6937,David Dhawan,1.0
+s6939,Jon Schnitzer,1.0
+s6940,Brant Sersen,1.0
+s6941,Eddie Martin,1.0
+s6943,Andrew C. Erin,1.0
+s6944,Steven Soderbergh,1.0
+s6945,Davis Guggenheim,1.0
+s6946,Quinn Lasher,1.0
+s6947,Elle Callahan,1.0
+s6948,Ana Kokkinos,1.0
+s6949,Kelly Noonan,1.0
+s6950,David Mirkin,1.0
+s6951,Chris Sivertson,1.0
+s6953,Huang Jianming,1.0
+s6955,Tom Gianas,0.5
+s6955,Ross R. Shuman,0.5
+s6957,David Mackenzie,1.0
+s6958,Guillermo del Toro,1.0
+s6959,Spike Jonze,1.0
+s6960,Christel Gibson,1.0
+s6961,Prakash Mehra,1.0
+s6962,Rod Blackhurst,1.0
+s6963,Corey Yuen,1.0
+s6965,Timothy Woodward Jr.,1.0
+s6967,Shawn Arranha,1.0
+s6968,Liu Jie,1.0
+s6969,Scott Hicks,1.0
+s6973,Lucy van Beek,1.0
+s6974,Jennifer Lynch,1.0
+s6976,Vishnu Govindhan,1.0
+s6978,Andy Tennant,1.0
+s6979,Daniel Kontur,1.0
+s6980,Daniel Ablin,1.0
+s6981,Asim Raza,1.0
+s6983,Ali Taner Baltacı,0.5
+s6983,Cem Yılmaz,0.5
+s6984,Neil Armfield,1.0
+s6985,Anthony Scott Burns,0.1111111111111111
+s6985,Nicholas McCarthy,0.1111111111111111
+s6985,Adam Egypt Mortimer,0.1111111111111111
+s6985,Gary Shore,0.1111111111111111
+s6985,Kevin Smith,0.1111111111111111
+s6985,Sarah Adina Smith,0.1111111111111111
+s6985,Scott Stewart,0.1111111111111111
+s6985,Kevin Kolsch,0.1111111111111111
+s6985,Dennis Widmyer,0.1111111111111111
+s6986,Will Allen,1.0
+s6987,Note Chern-Yim,1.0
+s6988,Note Chern-Yim,1.0
+s6989,Rakshith Thirthahalli,1.0
+s6990,Anindya Chatterjee,1.0
+s6991,Bille Woodruff,1.0
+s6992,Bille Woodruff,1.0
+s6993,Mike Disa,1.0
+s6994,Sudip Bandyopadhyay,1.0
+s6995,Jack C. Newell,1.0
+s6996,Brodje Wemboendja,1.0
+s6998,Alexandre Aja,1.0
+s7000,Ayush Raina,1.0
+s7001,Marty Stalker,1.0
+s7002,Federico Lemos,1.0
+s7003,Scott Cooper,1.0
+s7004,Michael Polish,1.0
+s7005,Max McGill,1.0
+s7006,Akiva Schaffer,1.0
+s7008,Janusz Majewski,1.0
+s7009,Genndy Tartakovsky,1.0
+s7010,Mark Tonderai,1.0
+s7011,Sandy Chronopoulos,1.0
+s7012,Ziga Virc,1.0
+s7013,Tom O'Dell,1.0
+s7014,Ron Howard,1.0
+s7015,Ken Marino,1.0
+s7016,Lionel C. Martin,1.0
+s7017,Jerry Rothwell,1.0
+s7019,Jocelyn Moorhouse,1.0
+s7020,Cal Saville,1.0
+s7021,Amar Gupte,1.0
+s7022,Sam Liu,0.5
+s7022,Frank Paur,0.5
+s7023,Sooraj R. Barjatya,1.0
+s7024,Raj Kanwar,1.0
+s7026,Drew Casson,1.0
+s7027,Keoni Waxman,1.0
+s7028,Jonathan Mostow,1.0
+s7031,Matt Kugelman,1.0
+s7032,Matt Kugelman,1.0
+s7033,Craig Brewer,1.0
+s7035,Gabriel Grieco,1.0
+s7036,Onir,1.0
+s7037,Benjamin Turner,0.5
+s7037,Gabe Turner,0.5
+s7038,Mary Mazzio,1.0
+s7039,Laura VanZee Taylor,1.0
+s7041,Feng Xiaogang,1.0
+s7042,Adam Sjöberg,1.0
+s7043,Ross Boyask,1.0
+s7044,Chuck Russell,1.0
+s7045,Douglas McGrath,1.0
+s7046,Maria Demeshkina Peek,1.0
+s7047,Mez Tharatorn,1.0
+s7048,Ken Loach,1.0
+s7049,Brett Haley,1.0
+s7050,Steve Race,1.0
+s7052,Brett Harvey,1.0
+s7053,Law Wing-cheong,1.0
+s7054,Sachin,1.0
+s7056,Tony Leondis,1.0
+s7057,Jay Chapman,1.0
+s7058,Karey Kirkpatrick,1.0
+s7059,Walerian Borowczyk,1.0
+s7061,Taron Lexton,1.0
+s7062,Johannes Roberts,1.0
+s7063,Aytaç Ağırlar,1.0
+s7064,Eric Zaragosa,1.0
+s7065,Suman Mukhopadhyay,1.0
+s7066,Jonathan Baker,1.0
+s7067,Elizabeth Chai Vasarhelyi,1.0
+s7068,Brad Bird,1.0
+s7069,Sanjeev Gupta,1.0
+s7071,Steven Spielberg,1.0
+s7072,Steven Spielberg,1.0
+s7073,Steven Spielberg,1.0
+s7074,Steven Spielberg,1.0
+s7075,John Stewart Muller,1.0
+s7076,Jacob Kornbluth,1.0
+s7077,Luca Vullo,1.0
+s7078,Quentin Tarantino,1.0
+s7079,Iain Softley,1.0
+s7080,K. Subhash,1.0
+s7085,Eugenio Derbez,1.0
+s7087,Michael Gallagher,1.0
+s7088,Patricia Rozema,1.0
+s7089,Toshiya Shinohara,1.0
+s7090,Toshiya Shinohara,1.0
+s7091,Toshiya Shinohara,1.0
+s7092,Clint Eastwood,1.0
+s7093,Charles Officer,1.0
+s7094,John Trengove,1.0
+s7095,Nagesh Kukunoor,1.0
+s7096,Kedar Shinde,1.0
+s7097,Jacob Schwab,1.0
+s7098,Leo Riley,1.0
+s7100,V. K. Prakash,1.0
+s7103,Manish Tiwary,1.0
+s7104,Andy Tennant,1.0
+s7105,Ismail Farouk,1.0
+s7106,Maria Ripoll,1.0
+s7107,Hani Hamdi,1.0
+s7108,Zatella Beatty,1.0
+s7109,Young Jun Lee,1.0
+s7110,Shirish Kunder,1.0
+s7111,Mathias Malzieu,0.5
+s7111,Stéphane Berla,0.5
+s7112,Harvey Glazer,0.5
+s7112,Stuart Stone,0.5
+s7113,Stuart Orme,1.0
+s7114,Quentin Tarantino,1.0
+s7115,Dustin Nguyen,1.0
+s7116,Madhur Bhandarkar,1.0
+s7118,Girish Malik,1.0
+s7119,Nila Madhab Panda,1.0
+s7120,Azfar Jafri,1.0
+s7122,Kevin Smith,1.0
+s7123,Janusz Majewski,1.0
+s7125,Vlad Yudin,1.0
+s7127,Clint Eastwood,1.0
+s7128,Gerry Hoban,1.0
+s7129,C. Fitz,1.0
+s7131,Joe Boyd,1.0
+s7133,David Gelb,1.0
+s7134,Radhu Karmakar,1.0
+s7135,John Edginton,1.0
+s7136,Ashim Ahluwalia,1.0
+s7137,Andrew Stanton,1.0
+s7138,Ahishor Solomon,1.0
+s7140,Bill Oliver,1.0
+s7141,Toby Haynes,1.0
+s7142,Amardeep Singh Gill,1.0
+s7145,David Dhawan,1.0
+s7146,John Schultz,1.0
+s7147,Susannah Heath-Eves,1.0
+s7148,Nora Ephron,1.0
+s7150,Salim Akil,1.0
+s7151,Phil Morrison,1.0
+s7152,Lana Wachowski,0.5
+s7152,Lilly Wachowski,0.5
+s7153,Roger Kumble,1.0
+s7154,Johnnie To,1.0
+s7155,Jon M. Chu,1.0
+s7157,Kathryn Bigelow,1.0
+s7159,Sanjay Gupta,1.0
+s7160,Kranti Redkar,1.0
+s7161,Tinnu Anand,1.0
+s7162,Jijo Pancode,1.0
+s7163,Pa. Ranjith,1.0
+s7164,Buta Singh,1.0
+s7165,Roger Allers,0.1
+s7165,Gaëtan Brizzi,0.1
+s7165,Paul Brizzi,0.1
+s7165,Joan C. Gratz,0.1
+s7165,Mohammed Saeed Harib,0.1
+s7165,Tomm Moore,0.1
+s7165,Nina Paley,0.1
+s7165,Bill Plympton,0.1
+s7165,Joann Sfar,0.1
+s7165,Michael Socha,0.1
+s7166,Pooja Bhatt,1.0
+s7167,Rupert Jones,1.0
+s7168,Dhilip Kumar,1.0
+s7170,Satish Kaushik,1.0
+s7171,James Mangold,1.0
+s7172,Sai Paranjape,1.0
+s7173,Alphonso J. Wesson,1.0
+s7174,Vineeth Anil,1.0
+s7175,Chandrakant Kulkarni,1.0
+s7176,Ken Burns,1.0
+s7177,Ken Burns,1.0
+s7179,Leslie Small,0.5
+s7179,Tim Story,0.5
+s7180,Leslie Small,0.5
+s7180,Tim Story,0.5
+s7181,Shannon Hartman,1.0
+s7182,Lori Kaye,1.0
+s7184,Subhash Ghai,1.0
+s7187,Dibakar Banerjee,1.0
+s7189,Hrishikesh Mukherjee,1.0
+s7190,Surya S.J.,0.5
+s7190,Sunil Kumar Agrawal,0.5
+s7191,Sudipto Roy,1.0
+s7192,Dimitri Logothetis,1.0
+s7193,John Stockwell,1.0
+s7194,Noah Baumbach,1.0
+s7195,Paul Soriano,1.0
+s7196,Daniel Alfredson,1.0
+s7198,Quentin Tarantino,1.0
+s7199,Quentin Tarantino,1.0
+s7200,Steven Gomez,1.0
+s7201,Frédéric Tonolli,1.0
+s7202,Paul Tanter,1.0
+s7203,Jonathan Hensleigh,1.0
+s7204,Stephen Chiodo,1.0
+s7205,Robert Luketic,1.0
+s7206,Attila Till,1.0
+s7207,Paul Katis,1.0
+s7208,Felix Thompson,1.0
+s7209,Jeffrey W. Byrd,1.0
+s7210,Steve Greenwood,1.0
+s7211,Peter Farrelly,0.5
+s7211,Bobby Farrelly,0.5
+s7212,Deniz Gamze Ergüven,1.0
+s7213,Abbas Alibhai Burmawalla,0.5
+s7213,Mastan Alibhai Burmawalla,0.5
+s7214,Gary Fleder,1.0
+s7217,Woo Ming Jin,1.0
+s7219,Eli Roth,1.0
+s7220,Frank Capra,0.5
+s7220,Joris Ivens,0.5
+s7221,Alex Proyas,1.0
+s7222,Jonathan Taylor,1.0
+s7224,Joachim Rønning,0.5
+s7224,Espen Sandberg,0.5
+s7225,Gulzar,1.0
+s7226,Hans Petter Moland,1.0
+s7228,Munjal Shroff,0.5
+s7228,Tilak Shetty,0.5
+s7229,Munjal Shroff,0.5
+s7229,Tilak Shetty,0.5
+s7230,Tilak Shetty,1.0
+s7231,Tilak Shetty,1.0
+s7232,Tilak Shetty,1.0
+s7234,Munjal Shroff,0.5
+s7234,Tilak Shetty,0.5
+s7235,Trey Edward Shults,1.0
+s7237,Oliver Blackburn,1.0
+s7238,William H. Macy,1.0
+s7239,Remy Kohli,1.0
+s7240,Stephen Chow,1.0
+s7241,Andrés Couturier,1.0
+s7242,Tim Johnson,1.0
+s7243,Stanley Tong,1.0
+s7244,Suresh Pillai,1.0
+s7245,Nick Broomfield,1.0
+s7247,Yusuf Pirhasan,1.0
+s7248,Kundan Shah,1.0
+s7249,Devin Chanda,1.0
+s7250,Samir Karnik,1.0
+s7251,Leandro Mark,0.5
+s7251,Nicolás Silbert,0.5
+s7252,Daniel Lindsay,0.5
+s7252,T.J. Martin,0.5
+s7253,Luis Valdez,1.0
+s7254,Giulio Base,1.0
+s7259,Alejandro Lozano,1.0
+s7260,Syed Ahmad Afzal,1.0
+s7261,Sopon Sukdapisit,1.0
+s7262,Chris Nahon,1.0
+s7263,M. Night Shyamalan,1.0
+s7266,Mahesh Manjrekar,1.0
+s7268,R. Ellis Frazier,1.0
+s7270,Jaki Bradley,1.0
+s7271,Kazuaki Kiriya,1.0
+s7272,Massy Tadjedin,1.0
+s7273,Damien Piscarel,0.5
+s7273,Florent Bodin,0.5
+s7274,Emmanuel Amara,1.0
+s7275,Anand Tucker,1.0
+s7276,Roy Allen Smith,1.0
+s7277,Ron Myrick,1.0
+s7278,Ron Myrick,1.0
+s7279,Ron Myrick,1.0
+s7281,B.N. Shajeer Sha,1.0
+s7282,Vic Armstrong,1.0
+s7283,Zack Snyder,1.0
+s7284,Yang Lei,1.0
+s7285,Chia-Liang Liu,1.0
+s7287,Scott Stewart,1.0
+s7289,Andrew Tan,0.5
+s7289,Stephen Murray,0.5
+s7290,Anders Falck,0.5
+s7290,Stinus Morell Vithner,0.5
+s7293,Mario Cambi,1.0
+s7294,Pascal Blanchard,0.3333333333333333
+s7294,Sonia Dauger,0.3333333333333333
+s7294,David Dietz,0.3333333333333333
+s7295,John Huston,1.0
+s7296,Onur Ünlü,1.0
+s7297,Jenna Laurenzo,1.0
+s7299,Jeff Baena,1.0
+s7300,Ron Davis,1.0
+s7303,Justin McConnell,1.0
+s7304,Johnnie To,1.0
+s7305,Kevin Peeples,1.0
+s7306,Alfonso Arau,1.0
+s7307,Charles Stone III,1.0
+s7309,Steven Spielberg,1.0
+s7310,Karim El Sobky,1.0
+s7311,Ellen Weissbrod,1.0
+s7312,Hua Shan,1.0
+s7314,Tim Bartley,1.0
+s7315,Robyn Butler,1.0
+s7316,Ira Sachs,1.0
+s7317,Steve Brill,1.0
+s7318,Prakash Satam,1.0
+s7320,Prakash Satam,1.0
+s7321,Zach Clark,1.0
+s7323,Nick Gomez,1.0
+s7324,Werner Herzog,1.0
+s7327,Guy Ritchie,1.0
+s7328,Steven Knight,1.0
+s7329,James Mather,0.5
+s7329,Steve Saint Leger,0.5
+s7330,Fernando Sariñana,0.5
+s7330,José Luis Gutiérrez,0.5
+s7331,Michael Anderson,1.0
+s7333,Stanley Kubrick,1.0
+s7334,Jakob Verbruggen,1.0
+s7335,Jennifer Baichwal,0.5
+s7335,Nicholas de Pencier,0.5
+s7336,Sze Yu Lau,1.0
+s7337,David Wnendt,1.0
+s7338,Parambrata Chatterjee,1.0
+s7340,Ignacio López Escrivá,1.0
+s7341,Alessandro Angulo,1.0
+s7342,Sarah Moshman,1.0
+s7345,Charneice Fox,1.0
+s7346,Pang Ho-cheung,1.0
+s7347,Saandeep Patel,1.0
+s7348,Stephen Chow,1.0
+s7351,Steven Fine,1.0
+s7352,Ahmad Samir Farag,1.0
+s7353,Sridhar Jetty,1.0
+s7355,Christian Ditter,1.0
+s7356,Alma Har'el,1.0
+s7357,Katherine Brooks,1.0
+s7358,Johnnie To,1.0
+s7359,Ana Quiroga,1.0
+s7361,Radhika Rao,0.5
+s7361,Vinay Sapru,0.5
+s7362,Prabhuraj,1.0
+s7363,Ticoy Rodriguez,1.0
+s7364,Jayan Vannery,1.0
+s7365,Pratim D. Gupta,1.0
+s7366,Dylan C. Brown,1.0
+s7367,Debaloy Dey,1.0
+s7368,George Miller,1.0
+s7370,Callie Khouri,0.5
+s7370,Jesse V. Johnson,0.5
+s7371,Jim Monaco,1.0
+s7372,Chun Wong,1.0
+s7373,Nishikant Kamat,1.0
+s7374,Ben Patterson,1.0
+s7375,Aaron Burns,1.0
+s7376,Iginio Straffi,1.0
+s7378,Luc Vinciguerra,1.0
+s7379,Thierry Donard,1.0
+s7380,Benjamin Ree,1.0
+s7381,Amaan Khan,1.0
+s7385,Li Pei-Chuan,1.0
+s7387,David Dhawan,1.0
+s7388,Sooraj R. Barjatya,1.0
+s7389,Sameer Vidwans,1.0
+s7390,Michael Winnick,1.0
+s7391,Keanu Reeves,1.0
+s7392,Ben Palmer,1.0
+s7394,Shyam Benegal,1.0
+s7395,Tathagata Banerjee,1.0
+s7396,David Gordon Green,1.0
+s7397,John Upchurch,1.0
+s7398,Tom O'Brien,1.0
+s7399,Michael Roberts,1.0
+s7400,Patricia Rozema,1.0
+s7401,Rahat Kazmi,1.0
+s7402,Nicholas Kharkongor,1.0
+s7403,Clive Tonge,1.0
+s7404,Steven C. Miller,1.0
+s7406,Nathan Landeg,1.0
+s7408,Pulkit,1.0
+s7410,Everardo Gout,1.0
+s7411,Chia-Liang Liu,1.0
+s7412,David Raynr,1.0
+s7413,David Batty,1.0
+s7414,Deepika Narayan Bhardwaj,1.0
+s7415,Eric Drath,1.0
+s7416,Leo Riley,0.5
+s7416,Eric Radomski,0.5
+s7417,Hiromasa Yonebayashi,1.0
+s7418,Rob Marshall,1.0
+s7420,Shekhar Kapur,1.0
+s7421,Ui-seok Jo,1.0
+s7422,Pablo D'Alo Abba,1.0
+s7423,Sudesh Manjrekar,0.5
+s7423,Atul Kale,0.5
+s7424,Daniel Noah,1.0
+s7425,Philip Yung,1.0
+s7426,Hassan Hegazy,0.5
+s7426,Shady Ali,0.5
+s7427,Bob Hercules,0.5
+s7427,Rita Coburn Whack,0.5
+s7428,Samuel D. Pollard,1.0
+s7429,Sachin,1.0
+s7430,Jesús Magaña Vázquez,1.0
+s7431,Nathan Morlando,1.0
+s7432,Martin Scorsese,1.0
+s7433,Mina Shum,1.0
+s7434,Jacek Koprowicz,1.0
+s7435,Paul Berczeller,0.5
+s7435,Mark Radice,0.5
+s7438,Binu Ulahhannan,1.0
+s7440,Bob Odenkirk,1.0
+s7441,Shin-yeon Won,1.0
+s7442,Janet Tobias,0.5
+s7442,Claus Wehlisch,0.5
+s7443,Barry Sonnenfeld,1.0
+s7444,Barry Sonnenfeld,1.0
+s7445,John Barnard,1.0
+s7446,Gareth Evans,1.0
+s7449,Toka McBaror,1.0
+s7451,Santosh Manjrekar,1.0
+s7452,Bharat Nalluri,1.0
+s7453,Steve Carr,1.0
+s7455,Jeff Nichols,1.0
+s7457,Gus Van Sant,1.0
+s7459,Anil Thomas,1.0
+s7461,Gavin O'Connor,1.0
+s7462,Tarsem Singh,1.0
+s7463,Rakeysh Omprakash Mehra,1.0
+s7465,Keiichi Hara,1.0
+s7466,Liv Ullmann,1.0
+s7467,Kenny Young,1.0
+s7468,Jennifer Siebel Newsom,1.0
+s7470,Barbara Kopple,1.0
+s7471,Julia Hart,1.0
+s7472,David Fairhead,1.0
+s7473,David Blair,1.0
+s7474,Osman Ali,1.0
+s7475,Anna Boden,0.5
+s7475,Ryan Fleck,0.5
+s7476,Munish Bhardwaj,1.0
+s7477,Ted Geoghegan,1.0
+s7478,William Monahan,1.0
+s7479,Kunle Afolayan,1.0
+s7480,Aaron Sorkin,1.0
+s7482,Mike Newell,1.0
+s7483,Martin Rosete,1.0
+s7485,Brett Ratner,1.0
+s7487,Robert Vince,1.0
+s7488,Ahmed El Gendy,1.0
+s7489,Holger Tappe,1.0
+s7490,Steve Sacks,1.0
+s7491,William Lau,1.0
+s7492,Steve Ball,0.5
+s7492,Andrew Duncan,0.5
+s7493,William Lau,0.5
+s7493,Sylvain Blais,0.5
+s7494,Dustin McKenzie,1.0
+s7495,Victor Dal Chele,0.5
+s7495,Alfred Gimeno,0.5
+s7496,William Lau,1.0
+s7497,Mike Fetterly,0.5
+s7497,Steve Sacks,0.5
+s7498,William Lau,1.0
+s7499,Dan Fraga,0.5
+s7499,William Lau,0.5
+s7500,Audu Paden,0.5
+s7500,Eric Radomski,0.5
+s7501,Dustin McKenzie,0.3333333333333333
+s7501,Andrew Duncan,0.3333333333333333
+s7501,Audu Paden,0.3333333333333333
+s7502,Dustin McKenzie,0.5
+s7502,Steve Sacks,0.5
+s7504,Robert Luketic,1.0
+s7505,Rachel Bell,1.0
+s7507,Duncan Jones,1.0
+s7508,Barry Jenkins,1.0
+s7509,Antoine Bardou-Jacquet,1.0
+s7510,Jami,1.0
+s7511,Chad Hartigan,1.0
+s7512,Michael Mayer,1.0
+s7513,Avadhoot Gupte,1.0
+s7514,Suhas Kadav,1.0
+s7515,Jennifer Peedom,1.0
+s7516,Peter Farrelly,0.08333333333333333
+s7516,Will Graham,0.08333333333333333
+s7516,Steve Carr,0.08333333333333333
+s7516,Griffin Dunne,0.08333333333333333
+s7516,Steve Brill,0.08333333333333333
+s7516,James Duffy,0.08333333333333333
+s7516,Jonathan van Tulleken,0.08333333333333333
+s7516,Elizabeth Banks,0.08333333333333333
+s7516,Patrik Forsberg,0.08333333333333333
+s7516,Brett Ratner,0.08333333333333333
+s7516,Rusty Cundieff,0.08333333333333333
+s7516,James Gunn,0.08333333333333333
+s7517,Bruce Beresford,1.0
+s7518,Steve Brill,1.0
+s7519,Tomer Heymann,1.0
+s7520,Anthony Chan,1.0
+s7521,Craig Gillespie,1.0
+s7523,Wael Ihsan,1.0
+s7524,Jeff Nichols,1.0
+s7525,David Dhawan,1.0
+s7526,Alexandre Heboyan,0.5
+s7526,Benoît Philippon,0.5
+s7527,James Bobin,1.0
+s7528,Jeremy Saulnier,1.0
+s7531,Lewis Milestone,0.5
+s7531,Carol Reed,0.5
+s7532,Bruce McDonald,1.0
+s7533,Onir,1.0
+s7534,Waymon Boone,1.0
+s7535,Ismail Farouk,1.0
+s7536,Dash Shaw,1.0
+s7537,Nathaniel Warsh,1.0
+s7538,Alessandro Pepe,1.0
+s7540,Claude Barras,1.0
+s7542,Ishi Rudell,0.5
+s7542,Jayson Thiessen,0.5
+s7543,Jayson Thiessen,0.5
+s7543,Ishi Rudell,0.5
+s7544,Wenn V. Deramas,1.0
+s7545,Siu-hung Chung,0.5
+s7545,Wong Jing,0.5
+s7546,John Dower,1.0
+s7547,Nick Cassavetes,1.0
+s7549,Atsajun Sattakovit,1.0
+s7550,Simon Curtis,1.0
+s7551,Moataz El Tony,1.0
+s7553,Sabu Varghese,1.0
+s7554,Jared Hess,1.0
+s7555,Krishna Agazzi,0.5
+s7555,Filippo Gastaldi,0.5
+s7556,Dennis Bartok,1.0
+s7557,Ben Bowie,0.5
+s7557,Geoff Luck,0.5
+s7558,Prakash Mehra,1.0
+s7559,Heidi Saman,1.0
+s7560,Masahiko Murata,1.0
+s7561,Natalia Valdebenito,1.0
+s7562,Sonia Kennebeck,1.0
+s7563,Gene Quintano,1.0
+s7564,Greg MacGillivray,1.0
+s7565,Jon Turteltaub,1.0
+s7566,Mahesh Manjrekar,1.0
+s7567,Roman Atwood,0.5
+s7567,Ben Pluimer,0.5
+s7568,Chad L. Scheifele,1.0
+s7576,George Stevens,1.0
+s7578,Pablo Larraín,1.0
+s7579,Josh Webber,1.0
+s7580,Dennie Gordon,1.0
+s7581,Kim A. Snyder,1.0
+s7582,Lee Tamahori,1.0
+s7583,Arun Vaidyanathan,1.0
+s7584,Jordana Spiro,1.0
+s7585,Kelly Reichardt,1.0
+s7586,Dan Gilroy,1.0
+s7588,George C. Wolfe,1.0
+s7591,Anees Bazmee,1.0
+s7592,Nicolás López,1.0
+s7593,Scott Hicks,1.0
+s7595,Anthony Bell,1.0
+s7596,Tim Maltby,1.0
+s7597,Richard Finn,0.5
+s7597,Tim Maltby,0.5
+s7599,Kiki Goshay,0.5
+s7599,Jacqueline Monetta,0.5
+s7601,Rushmore DeNooyer,1.0
+s7602,Martin Gorst,1.0
+s7603,Giulia Clark,1.0
+s7604,Sarah Holt,1.0
+s7605,Terri Randall,1.0
+s7606,Doug Hamilton,1.0
+s7607,Martin Gorst,1.0
+s7608,Peter Fison,1.0
+s7609,Graham Townsley,1.0
+s7610,Paula Apsell,0.5
+s7610,Kirk Wolfinger,0.5
+s7612,Oliver Twinch,1.0
+s7613,Oliver Twinch,1.0
+s7614,Llewellyn M. Smith,1.0
+s7615,Daniel McCabe,1.0
+s7616,Peter Yost,1.0
+s7617,Tom Stubberfield,1.0
+s7618,Noel Dockstader,0.5
+s7618,Quinn Kanaly,0.5
+s7619,Gail Willumsen,1.0
+s7620,Sacha Gervasi,1.0
+s7621,Lesli Linka Glatter,1.0
+s7622,Peter Pardini,1.0
+s7623,Sam Taylor-Johnson,1.0
+s7626,Dana Doron,0.5
+s7626,Uriel Sinai,0.5
+s7627,Enrico Bisi,1.0
+s7631,Lars von Trier,1.0
+s7632,Lars von Trier,1.0
+s7634,Mat Whitecross,1.0
+s7635,Gillian Robespierre,1.0
+s7636,Jacques Perrin,0.5
+s7636,Jacques Cluzaud,0.5
+s7637,Luke Sparke,1.0
+s7638,Lewis Milestone,1.0
+s7639,Steven Soderbergh,1.0
+s7640,Steven Soderbergh,1.0
+s7642,Nacho G. Velilla,1.0
+s7643,Shawn Crahan,1.0
+s7644,Poj Arnon,1.0
+s7645,Poj Arnon,1.0
+s7646,Poj Arnon,1.0
+s7648,Barak Goodman,1.0
+s7649,Oliver Stone,1.0
+s7651,Mohamed Samy,1.0
+s7652,Clarence Yiu-leung Fok,1.0
+s7653,Heitor Dhalia,1.0
+s7654,Pradip Kurbah,1.0
+s7655,Matt Askem,1.0
+s7656,Charlie Lightening,1.0
+s7657,Charlie Lightening,1.0
+s7658,Matt Askem,1.0
+s7659,Simon Rumley,1.0
+s7660,Sergio Leone,1.0
+s7661,Banjong Pisanthanakun,1.0
+s7662,Morgan Spurlock,1.0
+s7664,Tim Rouhana,1.0
+s7665,Noah Moskin,1.0
+s7666,Jasmine D'Souza,1.0
+s7668,Nicolas Winding Refn,1.0
+s7669,Bill Guttentag,0.5
+s7669,Michael Ware,0.5
+s7670,Roger Allers,0.5
+s7670,Jill Culton,0.5
+s7671,John H. Lee,1.0
+s7673,Dante Lam,1.0
+s7674,Tiller Russell,1.0
+s7677,Dante Lam,1.0
+s7678,Logan Kibens,1.0
+s7679,Chia Tang,1.0
+s7680,Peter McDonnell,1.0
+s7681,Kiran Narayanan,1.0
+s7682,Ben C. Lucas,1.0
+s7683,Jayaraj Rajasekharan Nair,1.0
+s7684,Mark Franchetti,0.5
+s7684,Andrew Meier,0.5
+s7685,Anthony Scott Burns,1.0
+s7687,Adam Collins,0.5
+s7687,Luke Radford,0.5
+s7688,Paul Spurrier,1.0
+s7689,Kundan Shah,1.0
+s7691,Richard LaGravenese,1.0
+s7692,Chandran Narikode,1.0
+s7693,Jorge Granier,1.0
+s7695,Piti Jaturaphat,1.0
+s7696,Charles Stone III,1.0
+s7697,Amber Tamblyn,1.0
+s7698,Alex Law,1.0
+s7700,Cosima Spender,1.0
+s7701,Fernando González Molina,1.0
+s7702,David Fincher,1.0
+s7703,Bhagyaraj,1.0
+s7704,Rebecca Addelman,1.0
+s7705,Oren Peli,1.0
+s7707,Subhash Ghai,1.0
+s7708,Gafoor Y. Elliyaas,1.0
+s7709,Jennie Livingston,1.0
+s7712,Kevin Hooks,1.0
+s7713,Nikhil Advani,1.0
+s7714,Jeremy Kenyon Lockyer Corbell,1.0
+s7715,Phillip Noyce,1.0
+s7716,Kıvanç Baruönü,1.0
+s7717,Steve Carr,1.0
+s7718,Dileep Narayanan,1.0
+s7720,Paritosh Painter,1.0
+s7721,Banjong Pisanthanakun,1.0
+s7723,Paul Reubens,0.5
+s7723,Wayne Orr,0.5
+s7724,Mohd Khairul Azri Bin Md Noor,1.0
+s7725,Mark Palansky,1.0
+s7727,J.C. Falcón,1.0
+s7728,C.J. Wallis,1.0
+s7729,James Foley,1.0
+s7731,Olivier Assayas,1.0
+s7732,Tony Stone,1.0
+s7733,Will Gluck,1.0
+s7734,Karan Lalit Butani,1.0
+s7735,Jean-Loup Felicioli,0.5
+s7735,Alain Gagnol,0.5
+s7736,Jonathan Demme,1.0
+s7737,Ajay Bhuyan,0.5
+s7737,Kunal Kohli,0.5
+s7738,Banjong Pisanthanakun,0.2
+s7738,Paween Purikitpanya,0.2
+s7738,Songyos Sugmakanan,0.2
+s7738,Parkpoom Wongpoom,0.2
+s7738,Visute Poolvoralaks,0.2
+s7739,Kunle Afolayan,1.0
+s7740,Abhishek Saxena,1.0
+s7741,Dana Nachman,0.5
+s7741,Don Hardy Jr.,0.5
+s7742,Christopher Nolen,1.0
+s7743,Gajendra Ahire,1.0
+s7744,Oscar Micheaux,0.25
+s7744,Spencer Williams,0.25
+s7744,Richard E. Norman,0.25
+s7744,Richard Maurice,0.25
+s7745,Mahesh Manjrekar,1.0
+s7746,Israel Adrián Caetano,0.5
+s7746,Bruno Stagnaro,0.5
+s7747,Christophe Honoré,1.0
+s7749,Alastair Fothergill,1.0
+s7750,Sam Liu,1.0
+s7751,Rebecca Zlotowski,1.0
+s7752,Oliver Stone,1.0
+s7753,Daniel Mann,0.5
+s7753,Joseph Sargent,0.5
+s7754,Jean-Simon Chartier,1.0
+s7755,Wim Wenders,1.0
+s7756,Robert Altman,1.0
+s7758,Gabe Klinger,1.0
+s7759,Steve McLean,1.0
+s7779,Charlie Haskell,0.5
+s7779,Koichi Sakamoto,0.5
+s7789,James Barr,1.0
+s7790,Ashish R. Shukla,1.0
+s7791,Frank Capra,1.0
+s7792,Satish Rajwade,1.0
+s7793,Chris Bell,0.3333333333333333
+s7793,Josh Alexander,0.3333333333333333
+s7793,Greg Young,0.3333333333333333
+s7794,Gregory Hoblit,1.0
+s7795,Wong Jing,1.0
+s7796,Bhavik Thakore,1.0
+s7797,Stephen Cone,1.0
+s7798,Christopher Nolen,1.0
+s7800,Barry Avrich,1.0
+s7802,Rajkumar Santoshi,1.0
+s7803,Quentin Tarantino,1.0
+s7804,Anurag Singh,1.0
+s7805,Luis Prieto,1.0
+s7806,Luv Ranjan,1.0
+s7808,Michael Tolajian,1.0
+s7810,Marc Forster,1.0
+s7812,Werner Herzog,1.0
+s7815,Richard Correll,1.0
+s7817,Andy Fickman,1.0
+s7818,Jonathan Demme,1.0
+s7819,Raphael Erichsen,1.0
+s7820,Hari Viswanath,1.0
+s7821,Martin Scorsese,1.0
+s7822,Manish Gupta,1.0
+s7823,Jeremy Coon,0.5
+s7823,Tim Skousen,0.5
+s7824,Ding Sheng,1.0
+s7825,Dharmesh Darshan,1.0
+s7826,Basu Chatterjee,1.0
+s7827,Phil Johnston,0.5
+s7827,Rich Moore,0.5
+s7828,Raj Kapoor,1.0
+s7830,Eric Khoo,1.0
+s7831,Sanjay Dayma,1.0
+s7832,Kim Sung-hoon,1.0
+s7833,Girish Joshi,1.0
+s7834,Amir Mohiuddin,1.0
+s7835,Morgan Spurlock,1.0
+s7837,Husam El-Gohari,1.0
+s7838,Anees Bazmee,1.0
+s7840,Nicholas Ray,1.0
+s7842,Michael James Regan,1.0
+s7844,Craig Anderson,1.0
+s7845,John Milius,1.0
+s7846,Amitava Bhattacharya,1.0
+s7847,Marina Willer,1.0
+s7849,Clementine Malpas,0.5
+s7849,Leslie Knott,0.5
+s7850,Mohamed Samy,1.0
+s7852,Andy Capper,1.0
+s7853,Shamyl Othman,1.0
+s7854,Atom Egoyan,1.0
+s7855,Allen Coulter,1.0
+s7856,Mark Palansky,1.0
+s7858,Paul W.S. Anderson,1.0
+s7859,René Pérez Joglar,1.0
+s7860,Linda Saffire,0.5
+s7860,Adam Schlesinger,0.5
+s7861,Chia-Liang Liu,1.0
+s7862,Vijay Jayapal,1.0
+s7864,Andrew Lau Wai-Keung,0.5
+s7864,Andrew Loo,0.5
+s7865,Jani Lachauer,0.5
+s7865,Jakob Schuh,0.5
+s7866,Sam Mendes,1.0
+s7867,Fernando Frías De La Parra,1.0
+s7869,Jon Avnet,1.0
+s7870,Makarand Mane,1.0
+s7872,Devaki Singh,0.5
+s7872,Luke Kenny,0.5
+s7874,Ashok Nanda,1.0
+s7875,Amit Rai,1.0
+s7876,Ishaya Bako,1.0
+s7877,Pierfrancesco Diliberto,1.0
+s7878,Nicholas Winter,1.0
+s7880,John G. Avildsen,1.0
+s7881,Sylvester Stallone,1.0
+s7882,Sylvester Stallone,1.0
+s7883,Sylvester Stallone,1.0
+s7884,John G. Avildsen,1.0
+s7885,G.J. Echternkamp,1.0
+s7886,Sameh Abdulaziz,1.0
+s7887,Nancy Schwartzman,1.0
+s7888,Mitch Dickman,1.0
+s7889,Navaniat Singh,1.0
+s7890,Lenny Abrahamson,1.0
+s7891,Matthew Atkinson,1.0
+s7892,Max Lang,0.5
+s7892,Jani Lachauer,0.5
+s7894,Shweta Basu Prasad,1.0
+s7895,Roman Polanski,1.0
+s7896,John Dahl,1.0
+s7897,Jay Chandrasekhar,1.0
+s7899,Atanu Mukherjee,1.0
+s7900,R. Ellis Frazier,1.0
+s7901,Stanley Tong,1.0
+s7902,Rob Reiner,1.0
+s7903,Jeeva,1.0
+s7904,Garry Marshall,1.0
+s7905,David L. Cunningham,1.0
+s7906,Chris Stokes,1.0
+s7908,Robert Vince,1.0
+s7910,Dave Higby,1.0
+s7911,Dharmendra Suresh Desai,1.0
+s7912,Alex Infascelli,1.0
+s7913,Clark Johnson,1.0
+s7914,Raman Kumar,1.0
+s7915,Gianfranco Rosi,1.0
+s7916,Hakan Yonat,1.0
+s7917,Michael Seater,1.0
+s7918,Balu Mahendra,1.0
+s7919,Ehtesham Uddin,1.0
+s7920,Kireet Khurana,0.5
+s7920,Padmakumar Narasimhamurthy,0.5
+s7921,Colin Trevorrow,1.0
+s7922,Pratim D. Gupta,1.0
+s7923,Nagraj Manjule,1.0
+s7924,Sanjay Soorkar,1.0
+s7925,Mohamed Hamdy,1.0
+s7926,Partha Chakraborty,1.0
+s7927,K. Gopinathan,1.0
+s7928,Amr Arafa,1.0
+s7929,Bruce MacDonald,0.5
+s7929,Gabriel Sabloff,0.5
+s7930,Anirban Majumder,1.0
+s7931,John Huston,1.0
+s7932,Rajeev Patil,1.0
+s7933,Raj Kapoor,1.0
+s7934,Glenn Miller,1.0
+s7935,Luc Vinciguerra,1.0
+s7936,Gilles Paquet-Brenner,1.0
+s7937,Rohit Jugraj,1.0
+s7938,Rohit Jugraj,1.0
+s7939,Gajendra Ahire,1.0
+s7940,Venugopan,1.0
+s7941,Kamal Sahani,1.0
+s7942,V. Scott Balcerek,1.0
+s7944,Aditya Sarpotdar,1.0
+s7945,Raj N. Sippy,1.0
+s7946,Damon Cardasis,1.0
+s7947,Jesse V. Johnson,1.0
+s7948,Mahmoud Karim,1.0
+s7950,John Lee Hancock,1.0
+s7951,Jeffrey G. Hunt,1.0
+s7952,Lynn Shelton,1.0
+s7953,Kevan Peterson,1.0
+s7955,Dino Risi,1.0
+s7956,Keenen Ivory Wayans,1.0
+s7957,Malcolm D. Lee,1.0
+s7958,Steven Spielberg,1.0
+s7959,Spike Lee,1.0
+s7960,Hiroshi Aoyama,0.3333333333333333
+s7960,Kazumi Fukushima,0.3333333333333333
+s7960,Jim Stenstrum,0.3333333333333333
+s7961,Edgar Wright,1.0
+s7962,Wes Craven,1.0
+s7963,Wes Craven,1.0
+s7964,John Stockwell,1.0
+s7965,Steven Zaillian,1.0
+s7966,Malik Bendjelloul,1.0
+s7967,Dominic Sena,1.0
+s7968,Jay Chou,1.0
+s7970,Billy Ray,1.0
+s7971,Kasia Uscinska,1.0
+s7972,Susannah Ward,1.0
+s7973,Sam Taplin,1.0
+s7974,Kasia Uscinska,1.0
+s7975,Vicky Matthews,1.0
+s7976,Susannah Ward,1.0
+s7977,Sam Taplin,1.0
+s7978,Vicky Matthews,1.0
+s7979,Vicky Matthews,0.5
+s7979,Gareth Sacala,0.5
+s7980,Louise Wardle,1.0
+s7981,Ozan Açıktan,1.0
+s7982,Asif Kapadia,1.0
+s7984,Kenneth Müller,1.0
+s7986,Mike Gunther,1.0
+s7987,Michael Patrick King,1.0
+s7988,Michael Patrick King,1.0
+s7989,Sylvie Verheyde,1.0
+s7990,Antonio Serrano,1.0
+s7991,Max Martini,1.0
+s7993,Sudesh Manjrekar,1.0
+s7995,Krishna Vamshi,1.0
+s7996,Dibakar Banerjee,1.0
+s7997,Gurudev Bhalla,1.0
+s7998,Herman Yau,1.0
+s7999,David R. Ellis,1.0
+s8000,Samar Khan,1.0
+s8002,Måns Mårlind,0.5
+s8002,Björn Stein,0.5
+s8004,Guy Ritchie,1.0
+s8005,Ram Gopal Varma,1.0
+s8006,Raymond McGrath,1.0
+s8007,Adele K. Thomas,0.5
+s8007,Richard Bailey,0.5
+s8008,Richard Bailey,1.0
+s8009,Jitendra Tiwari,0.5
+s8009,Pranav Singh,0.5
+s8010,Destin Daniel Cretton,1.0
+s8011,Robert Rodriguez,1.0
+s8012,Barney Clay,1.0
+s8013,Adarsh Eshwarappa,1.0
+s8014,Banjong Pisanthanakun,0.5
+s8014,Parkpoom Wongpoom,0.5
+s8015,Fabio Grassadonia,0.5
+s8015,Antonio Piazza,0.5
+s8017,Vivek Wagh,1.0
+s8018,Timothy Woodward Jr.,1.0
+s8019,M.J. Bassett,1.0
+s8020,Jason Cohen,1.0
+s8024,Anil Sharma,1.0
+s8025,Raditya Dika,1.0
+s8026,Robert Kouba,1.0
+s8027,Dorian Fernández-Moris,1.0
+s8028,Gregg Bishop,1.0
+s8029,Corey Grant,1.0
+s8030,Ekachai Uekrongtham,1.0
+s8033,Renny Harlin,1.0
+s8034,Ringo Lam,1.0
+s8035,Fredric Lean,1.0
+s8036,Colin Strause,0.5
+s8036,Greg Strause,0.5
+s8037,Leslye Headland,1.0
+s8038,Joe Nussbaum,1.0
+s8039,Billy Bob Thornton,1.0
+s8040,Phillip Noyce,1.0
+s8042,John Maclean,1.0
+s8043,Joe Dante,1.0
+s8044,Noam Murro,1.0
+s8046,Alex Winter,1.0
+s8047,Fred Olen Ray,1.0
+s8048,Imtiaz Ali,1.0
+s8049,Jonathan Ignatius Green,1.0
+s8050,Hanung Bramantyo,1.0
+s8051,Alfonso Cuarón,1.0
+s8052,Ron Howard,1.0
+s8053,Ron Howard,1.0
+s8054,Michael J. Bassett,1.0
+s8055,Ian MacAllister-McDonald,1.0
+s8056,Nancy Meyers,1.0
+s8057,Julius Avery,1.0
+s8058,Jeffrey C. Bell,1.0
+s8060,Sean McNamara,1.0
+s8061,David Allensworth,0.5
+s8061,Monière,0.5
+s8062,Jerry Rothwell,0.5
+s8062,Reuben Atlas,0.5
+s8064,Sam O'Steen,1.0
+s8066,Dan Harris,1.0
+s8067,Mark Sloper,1.0
+s8068,Sam Raimi,1.0
+s8069,Peter Ramsey,0.3333333333333333
+s8069,Rodney Rothman,0.3333333333333333
+s8069,Bob Persichetti,0.3333333333333333
+s8070,David Fairhead,0.5
+s8070,Anthony Palmer,0.5
+s8072,Tom McCarthy,1.0
+s8073,Harmony Korine,1.0
+s8074,Storm Saulter,1.0
+s8075,Robert Rodriguez,1.0
+s8076,Robert Rodriguez,1.0
+s8077,Robert Rodriguez,1.0
+s8078,Javier Ruiz Caldera,1.0
+s8079,Darren Lynn Bousman,1.0
+s8080,Christopher Ray,1.0
+s8081,Adam Alleca,1.0
+s8082,Alison E. Rose,1.0
+s8083,Rian Johnson,1.0
+s8085,David Mackenzie,1.0
+s8087,Ola Flyum,0.5
+s8087,David Hebditch,0.5
+s8088,Adam McKay,1.0
+s8089,Wael Ihsan,1.0
+s8090,Akiva Goldsman,1.0
+s8091,Arjun Gourisaria,0.5
+s8091,Moinak Biswas,0.5
+s8092,Chatchai Katenut,0.25
+s8092,Manussa Vorasingha,0.25
+s8092,Tanwarin Sukkhapisit,0.25
+s8092,Poj Arnon,0.25
+s8093,Jon J. Whelan,1.0
+s8096,Brad Anderson,1.0
+s8097,Alex Holmes,1.0
+s8099,Raj B. Shetty,1.0
+s8100,James Sweeney,1.0
+s8101,Rowan Athale,1.0
+s8102,Marc Forster,1.0
+s8104,Baz Luhrmann,1.0
+s8105,Ester Gould,0.5
+s8105,Reijer Zwaan,0.5
+s8106,Ivan Reitman,1.0
+s8107,Andrew Bergman,1.0
+s8109,Afonso Poyart,1.0
+s8111,Rob Minkoff,1.0
+s8112,J.M. Berrios,1.0
+s8113,Stefano Sollima,1.0
+s8114,Chayanop Boonprakob,1.0
+s8115,Zakariya,1.0
+s8116,Benny Fredman,1.0
+s8117,Saul Dibb,1.0
+s8119,Joseph Cross,1.0
+s8120,Kasper Barfoed,1.0
+s8121,Partho Sen-Gupta,1.0
+s8123,Sumit Das,1.0
+s8124,Kevin Phillips,1.0
+s8125,Indra Kumar,1.0
+s8127,Greg Mottola,1.0
+s8128,Gordon Parks,1.0
+s8129,Bryan Singer,1.0
+s8131,Bruce McCulloch,1.0
+s8132,Angga Dwimas Sasongko,1.0
+s8134,Matthew Cooke,1.0
+s8135,Anthony Caronna,0.5
+s8135,Alexander Smith,0.5
+s8136,Matt Wechsler,1.0
+s8137,Basu Chatterjee,1.0
+s8139,Tim Burton,1.0
+s8140,Jamie M. Dagg,1.0
+s8141,Dan Kwan,0.5
+s8141,Daniel Scheinert,0.5
+s8142,Derek Yee,1.0
+s8143,Cheh Chang,1.0
+s8145,Subhash Ghai,1.0
+s8146,Santosh Sivan,1.0
+s8147,Michael Dowse,1.0
+s8150,Navneet Behal,1.0
+s8151,Julien Seri,1.0
+s8152,Chris Buck,0.5
+s8152,Kevin Lima,0.5
+s8153,Brian Smith,1.0
+s8154,Sameh Abdulaziz,1.0
+s8155,Ryu Jung-woo,1.0
+s8156,Sonia Lowman,1.0
+s8157,Leena Yadav,1.0
+s8158,John Carchietta,1.0
+s8159,Kevin Munroe,1.0
+s8160,Michael Pressman,1.0
+s8161,Steve Barron,1.0
+s8162,Farah Khan,1.0
+s8163,Einar Gabbassov,1.0
+s8164,Natalia Garagiola,1.0
+s8165,Jevons Au,0.2
+s8165,Zune Kwok,0.2
+s8165,Chow Kwun-wai,0.2
+s8165,Ng Ka-Leung,0.2
+s8165,Wong Fei-Pang,0.2
+s8167,Jonathan Mostow,1.0
+s8168,McG,1.0
+s8169,Yann Arthus-Bertrand,0.5
+s8169,Michael Pitiot,0.5
+s8170,Damien Leone,1.0
+s8171,Sukhbir Singh,1.0
+s8172,Priyadarshan,1.0
+s8173,Dheeraj Berry,1.0
+s8177,Nate Adams,0.5
+s8177,Adam Carolla,0.5
+s8178,Mitzi Vanessa Arreola,0.5
+s8178,Amir Galvan Cervera,0.5
+s8179,Matthew Shoychet,1.0
+s8180,Pamela Romanowsky,1.0
+s8182,Geoff Anderson,1.0
+s8184,Robert Rodriguez,1.0
+s8185,Steven Spielberg,1.0
+s8186,Esteban Sapir,1.0
+s8187,Jee-woon Kim,1.0
+s8188,Rob Reiner,1.0
+s8189,Andrew Douglas,1.0
+s8191,Thurop Van Orman,0.5
+s8191,John Rice,0.5
+s8192,Denis Hennelly,0.5
+s8192,Casey Suchan,0.5
+s8193,Sameh Abdulaziz,1.0
+s8195,Federico Veiroj,1.0
+s8196,Jonathan Sobol,1.0
+s8197,Christian Duguay,1.0
+s8198,Walter Hill,1.0
+s8199,André Øvredal,1.0
+s8201,Kurt Voelker,1.0
+s8202,Elliot Hegarty,1.0
+s8203,Keith Fulton,0.5
+s8203,Louis Pepe,0.5
+s8204,Johnnie To,1.0
+s8205,Brian M. Conley,0.5
+s8205,Nathan Ives,0.5
+s8206,John Ford,1.0
+s8208,Estela Renner,1.0
+s8211,Tommy Avallone,1.0
+s8212,Rolfe Kanefsky,1.0
+s8213,Osgood Perkins,1.0
+s8214,Philippe Falardeau,1.0
+s8215,Alastair Fothergill,1.0
+s8216,Kevin Ford,0.3333333333333333
+s8216,Smriti Keshari,0.3333333333333333
+s8216,Eric Schlosser,0.3333333333333333
+s8218,Albert Hughes,0.5
+s8218,Allen Hughes,0.5
+s8219,Olivier Loustau,1.0
+s8220,Andy Tennant,1.0
+s8221,Richard Kelly,1.0
+s8222,William Brent Bell,1.0
+s8223,Mark Herman,1.0
+s8224,Neil Jordan,1.0
+s8225,Ken Kushner,1.0
+s8226,Nora Twomey,1.0
+s8227,Peyton Reed,1.0
+s8228,Kunle Afolayan,1.0
+s8229,Terry Gilliam,1.0
+s8230,Rob Reiner,1.0
+s8231,Husam El-Gohari,1.0
+s8233,Stacy Title,1.0
+s8234,Graham Phillips,0.5
+s8234,Parker Phillips,0.5
+s8235,Ofir Raul Graizer,1.0
+s8236,Bumpy,1.0
+s8237,Atom Egoyan,1.0
+s8238,Elliot Silverstein,1.0
+s8239,Sean Menard,1.0
+s8240,Jon Gunn,1.0
+s8241,Tarek Al Eryan,1.0
+s8242,Kunle Afolayan,1.0
+s8243,Craig Moss,1.0
+s8245,Magdy Al-Hawwary,1.0
+s8246,Antonio Chavarrías,1.0
+s8247,David Pablos,1.0
+s8248,John Stephenson,1.0
+s8249,Michael Buster,1.0
+s8250,Norman Jewison,1.0
+s8252,John Wells,1.0
+s8253,Harvey Lowry,1.0
+s8254,Bob Nelson,1.0
+s8255,Ari Folman,1.0
+s8256,Amr Arafa,1.0
+s8257,Andrew Fleming,1.0
+s8259,Kirk De Micco,0.5
+s8259,Chris Sanders,0.5
+s8260,Alex Proyas,1.0
+s8261,Marek Piwowski,1.0
+s8262,Neil Jordan,1.0
+s8264,Jarrad Paul,0.5
+s8264,Andrew Mogel,0.5
+s8265,Satish Manwar,1.0
+s8266,Ifa Isfansyah,1.0
+s8267,Frank Oz,0.5
+s8267,Jim Henson,0.5
+s8268,Tariq Khan,1.0
+s8270,Simon Stone,1.0
+s8271,Peter Mortimer,0.5
+s8271,Josh Lowell,0.5
+s8273,Martin Scorsese,1.0
+s8274,Cecilia Atán,0.5
+s8274,Valeria Pivato,0.5
+s8275,Blair Hayes,1.0
+s8276,William Friedkin,1.0
+s8277,William Brent Bell,1.0
+s8279,Stephanie Soechtig,0.5
+s8279,Jeremy Seifert,0.5
+s8280,Alistair Legrand,1.0
+s8281,Riri Riza,1.0
+s8282,Bette Gordon,1.0
+s8284,Kieran Darcy-Smith,1.0
+s8285,Jay Chandrasekhar,1.0
+s8286,Robert Berlinger,1.0
+s8287,Paul Andrew Williams,1.0
+s8289,James Ponsoldt,1.0
+s8290,Justin Benson,0.5
+s8290,Aaron Moorhead,0.5
+s8291,Sam Raimi,1.0
+s8292,David Leveaux,1.0
+s8293,Nicolas Pesce,1.0
+s8294,Michael Samuels,1.0
+s8295,David Sington,1.0
+s8296,Jenée LaMarque,1.0
+s8297,David O. Russell,1.0
+s8298,Kunle Afolayan,1.0
+s8299,David R. Ellis,1.0
+s8300,Coerte Voorhees,0.5
+s8300,John Voorhees,0.5
+s8301,Rodrigo Van Der Put,1.0
+s8302,Hugh WIlson,1.0
+s8303,Mark Tonderai,1.0
+s8304,Cheh Chang,1.0
+s8305,Brian Levant,1.0
+s8306,Brian Levant,1.0
+s8307,Meng Hua Ho,1.0
+s8308,Rob Minkoff,1.0
+s8309,Peter Nicks,1.0
+s8310,Martin Campbell,1.0
+s8311,Oliver Frampton,1.0
+s8313,John Lee Hancock,1.0
+s8314,Toa Fraser,1.0
+s8315,Scott Walker,1.0
+s8318,Nia Dinata,1.0
+s8319,Mario Mattei,1.0
+s8320,Cody Stokes,1.0
+s8321,David Fincher,1.0
+s8323,Doron Paz,0.5
+s8323,Yoav Paz,0.5
+s8324,Paul Shoulberg,1.0
+s8325,Kasra Farahani,1.0
+s8326,Neal Brennan,1.0
+s8327,David Batty,1.0
+s8328,David Batty,1.0
+s8329,David Batty,1.0
+s8330,David Batty,1.0
+s8333,Shakti Samanta,1.0
+s8334,John Dahl,1.0
+s8336,Michel Gondry,1.0
+s8338,Michael G. Kehoe,1.0
+s8339,Mickey Liddell,1.0
+s8340,Paco Arango,1.0
+s8341,Maya Gallus,1.0
+s8342,Tate Taylor,1.0
+s8343,Chad Archibald,1.0
+s8344,Zoe Berriatúa,1.0
+s8345,Mark Columbus,0.125
+s8345,Lauren Hoekstra,0.125
+s8345,Sarah Kruchowski,0.125
+s8345,Ryan Moody,0.125
+s8345,Simon Savelyev,0.125
+s8345,Vanita Shastry,0.125
+s8345,Shadae Lamar Smith,0.125
+s8345,Jeremy David White,0.125
+s8346,Gonzalo López-Gallego,1.0
+s8347,Note Chern-Yim,1.0
+s8349,Damani Baker,1.0
+s8351,Rudradeep Bhattacharjee,1.0
+s8352,Rob W. King,1.0
+s8353,Lasse Hallström,1.0
+s8355,Rob Cohen,1.0
+s8356,Vlad Yudin,1.0
+s8357,Terry Gilliam,1.0
+s8359,Isaac Ezban,1.0
+s8360,Philip Einstein Lipski,0.3333333333333333
+s8360,Jørgen Lerdam,0.3333333333333333
+s8360,Amalie Næsby Fick,0.3333333333333333
+s8361,Brad Bird,1.0
+s8362,Frank Oz,1.0
+s8363,Steven Soderbergh,1.0
+s8364,Femi Oyeniran,0.5
+s8364,Kalvadour Peterson,0.5
+s8365,Femi Oyeniran,0.5
+s8365,Nicky Slimting Walker,0.5
+s8366,Ricky Gervais,0.5
+s8366,Matthew Robinson,0.5
+s8368,Karyn Kusama,1.0
+s8370,Phyllida Lloyd,1.0
+s8371,Benjamin Cohen,0.5
+s8371,Nicolas Cotto,0.5
+s8373,Robin Swicord,1.0
+s8375,Riri Riza,1.0
+s8376,Karen Moncrieff,1.0
+s8378,Tom Hooper,1.0
+s8381,Alejandro Agresti,1.0
+s8382,Timothy Reckart,1.0
+s8383,Pieter-Jan De Pue,1.0
+s8384,Gillian Armstrong,1.0
+s8385,Daniel Stamm,1.0
+s8386,Sean Penn,1.0
+s8387,Rodrigo Van Der Put,1.0
+s8388,Mark Craig,1.0
+s8389,Dennis Scholl,0.5
+s8389,Kareem Tabsch,0.5
+s8390,Rob Smat,1.0
+s8391,Peter Spirer,1.0
+s8392,Manish Jha,1.0
+s8394,Jeff Baena,1.0
+s8395,Blake Harris,0.5
+s8395,Chris Bouchard,0.5
+s8396,Mark Osborne,1.0
+s8397,Florian Henckel von Donnersmarck,1.0
+s8399,Yorgos Lanthimos,1.0
+s8400,Brian O'Malley,1.0
+s8401,Jay Lyons,1.0
+s8402,Robert Aldrich,1.0
+s8403,Fred Durst,1.0
+s8404,Joshua Oppenheimer,1.0
+s8405,Peter Jackson,1.0
+s8406,Peter Jackson,1.0
+s8407,Marco Schnabel,1.0
+s8408,Robert Cannan,0.5
+s8408,Ross Adam,0.5
+s8409,Stanisław Różewicz,1.0
+s8410,Johnny To,1.0
+s8411,Robert Tate,1.0
+s8413,John Mikulak,0.5
+s8413,Joshua Brown,0.5
+s8414,Martin Campbell,1.0
+s8415,Lilly Wachowski,0.5
+s8415,Lana Wachowski,0.5
+s8416,Lilly Wachowski,0.5
+s8416,Lana Wachowski,0.5
+s8417,Lilly Wachowski,0.5
+s8417,Lana Wachowski,0.5
+s8418,Ken Burns,0.3333333333333333
+s8418,Christopher Loren Ewers,0.3333333333333333
+s8418,Erik Ewers,0.3333333333333333
+s8419,Park In-je,1.0
+s8420,William Wyler,1.0
+s8421,Grant Heslov,1.0
+s8426,Mads Matthiesen,1.0
+s8427,Bryan Bertino,1.0
+s8428,John Banas,1.0
+s8431,James Bobin,1.0
+s8433,Michael Radford,1.0
+s8434,David Zucker,1.0
+s8435,David Zucker,1.0
+s8436,Barry Levinson,1.0
+s8437,Stuart Heisler,1.0
+s8439,Carly Stone,1.0
+s8441,Stefan Aust,0.5
+s8441,Dirk Laabs,0.5
+s8442,Lasse Hallström,0.5
+s8442,Joe Johnston,0.5
+s8444,Charlie McDowell,1.0
+s8445,Wenn V. Deramas,1.0
+s8446,Adam McKay,1.0
+s8447,John Duigan,1.0
+s8448,Ben A. Williams,1.0
+s8449,Mimi Leder,1.0
+s8450,Alan J. Pakula,1.0
+s8451,Jean-Pierre Devillers,1.0
+s8452,Stephen Chbosky,1.0
+s8453,Joel Schumacher,1.0
+s8454,Philipp Stölzl,1.0
+s8455,Shawn Levy,1.0
+s8456,Peggy Holmes,1.0
+s8457,Bryan Buckley,1.0
+s8458,Peter Lord,0.5
+s8458,Jeff Newitt,0.5
+s8459,Derek Cianfrance,1.0
+s8460,Keerthi,1.0
+s8461,Ahmad El-Badri,1.0
+s8462,Robert Zemeckis,1.0
+s8463,Randall Lobb,0.5
+s8463,Robert McCallum,0.5
+s8464,Chan-sang Lim,1.0
+s8465,Brian A. Miller,1.0
+s8466,Martha Coolidge,1.0
+s8467,Ron Clements,0.5
+s8467,John Musker,0.5
+s8468,Na Hyeon,1.0
+s8469,John Papola,1.0
+s8470,Gabriele Muccino,1.0
+s8471,Grant Korgan,0.5
+s8471,Brian Niles,0.5
+s8473,Riri Riza,1.0
+s8474,Francis Ford Coppola,1.0
+s8476,Miriam Chandy Menacherry,1.0
+s8478,Kevin Derek,1.0
+s8479,Shaina Allen,1.0
+s8480,Heber Cannon,0.3333333333333333
+s8480,Mariah Moore,0.3333333333333333
+s8480,Marston Sawyers,0.3333333333333333
+s8481,Alison MacLean,1.0
+s8482,Ahmed Al-Badry,1.0
+s8484,Steve Barker,1.0
+s8485,Dejan Zečević,1.0
+s8486,Hadi El Bagoury,1.0
+s8487,Gore Verbinski,1.0
+s8488,Lone Scherfig,1.0
+s8489,N.D. Wilson,1.0
+s8490,Curtis Hanson,1.0
+s8492,Paul Dugdale,1.0
+s8493,Christian E. Christiansen,1.0
+s8494,David Michôd,1.0
+s8495,Bruce Robinson,1.0
+s8496,Austin Stark,1.0
+s8497,Kristian Levring,1.0
+s8498,Wayne Blair,1.0
+s8499,Frank Oz,1.0
+s8500,Gus Van Sant,1.0
+s8501,Stephen Amezdroz,1.0
+s8502,Chris Renaud,1.0
+s8503,Tiller Russell,1.0
+s8505,Abhishek Sharma,1.0
+s8506,Giancarlo Esposito,1.0
+s8507,Dino Risi,1.0
+s8508,William Eubank,0.5
+s8508,Will Eubank,0.5
+s8509,Isaac Ezban,1.0
+s8510,Sunil Soraya,1.0
+s8512,David Fincher,1.0
+s8513,Peter Chelsom,1.0
+s8514,James Ponsoldt,1.0
+s8515,Krzysztof Zanussi,1.0
+s8516,Brian Levant,1.0
+s8517,Thomas Meadmore,1.0
+s8518,Kyle Patrick Alvarez,1.0
+s8521,Steven R. Monroe,1.0
+s8522,Cosmo Feilding-Mellen,1.0
+s8523,Stephan Rick,1.0
+s8525,Will Lockhart,0.5
+s8525,Cole D. Pruitt,0.5
+s8526,Tony Scott,1.0
+s8527,Anthony Minghella,1.0
+s8528,Tobe Hooper,1.0
+s8529,Mohammed El-Tahawy,0.5
+s8529,Mohamed Mostafa,0.5
+s8530,Lena Khan,1.0
+s8531,Leanne Gater,1.0
+s8532,Simon Wells,1.0
+s8533,Robert Schwentke,1.0
+s8535,Brendan Malloy,0.5
+s8535,Emmett Malloy,0.5
+s8536,David Koepp,1.0
+s8537,Michael Winterbottom,1.0
+s8538,Ben Brewer,0.5
+s8538,Alex Brewer,0.5
+s8539,David Briggs,1.0
+s8541,Kevin Donovan,1.0
+s8543,Robert Luketic,1.0
+s8544,Poj Arnon,1.0
+s8547,Jean-Pierre Dardenne,0.5
+s8547,Luc Dardenne,0.5
+s8548,Errol Morris,1.0
+s8549,Mark Neveldine,1.0
+s8550,Ken Burns,0.5
+s8550,Lynn Novick,0.5
+s8551,Ossama Abu El Atta,0.5
+s8551,Tarek Al Eryan,0.5
+s8553,Russell Crowe,1.0
+s8554,Jay Russell,1.0
+s8555,Frank Coraci,1.0
+s8556,Chito S. Roño,1.0
+s8557,Niyi Akinmolayan,1.0
+s8559,Robert Eggers,1.0
+s8560,Kyle Rankin,1.0
+s8562,Neil Rawles,1.0
+s8563,Emil Ben-Shimon,1.0
+s8564,Laurent Cantet,1.0
+s8565,Michael Apted,1.0
+s8566,Victoria Bromley,1.0
+s8567,George Mendeluk,1.0
+s8569,Peter Foott,1.0
+s8570,Sze Yu Lau,1.0
+s8571,Peter Svatek,1.0
+s8572,Saheed Arafath,1.0
+s8573,Charlotte Zwerin,1.0
+s8574,David Shisgall,1.0
+s8577,Derek Hui,1.0
+s8578,Wim Bonte,1.0
+s8579,Raam Reddy,1.0
+s8580,Bin Bunluerit,1.0
+s8581,Taika Waititi,1.0
+s8582,Sam Liu,1.0
+s8583,Benjamin Ross,1.0
+s8584,Stephen Hopkins,1.0
+s8585,Johnnie To,1.0
+s8586,Mohamed Hamdy,1.0
+s8587,Jordan Ross,1.0
+s8588,William Wyler,0.5
+s8588,John Sturges,0.5
+s8590,Li Jun,1.0
+s8591,Aditya Kripalani,1.0
+s8592,Sameer Vidwans,1.0
+s8595,Steve Loter,1.0
+s8596,Sonny Marler,1.0
+s8598,Edward Ellis,0.3333333333333333
+s8598,Flor Salcedo,0.3333333333333333
+s8598,Aaron Woolf,0.3333333333333333
+s8599,Beeban Kidron,1.0
+s8600,Michael Cumming,1.0
+s8602,Kyoko Miyake,1.0
+s8603,Phil Roman,1.0
+s8604,Roger Spottiswoode,1.0
+s8607,Buddhadev Dasgupta,1.0
+s8608,Maria Ripoll,1.0
+s8609,Warren P. Sonoda,1.0
+s8611,Daniel Benmayor,1.0
+s8612,Madhur Bhandarkar,1.0
+s8613,Sukum Maetawanitch,1.0
+s8614,Sang-ho Yeon,1.0
+s8615,Danny Boyle,1.0
+s8616,Jeffrey Nachmanoff,1.0
+s8617,Wally Pfister,1.0
+s8618,Stephen Daldry,1.0
+s8619,Richard Bates Jr.,1.0
+s8620,Sam Hobkinson,1.0
+s8621,Jon Reiner,0.5
+s8621,Brad Rothschild,0.5
+s8622,Ron Underwood,1.0
+s8623,S.S. Wilson,1.0
+s8624,Brent Maddock,1.0
+s8625,S.S. Wilson,1.0
+s8626,Don Michael Paul,1.0
+s8627,Don Michael Paul,1.0
+s8628,Adam Smith,1.0
+s8629,Shyam Benegal,1.0
+s8630,Mukul Anand,1.0
+s8631,Jitender Pawar,1.0
+s8632,Nicholas Zeig-Owens,1.0
+s8633,Shaul Schwarz,0.5
+s8633,Christina Clusiau,0.5
+s8635,Tekin Girgin,1.0
+s8636,Henry Hathaway,1.0
+s8637,Preston A. Whitmore II,1.0
+s8638,Jay Roach,1.0
+s8639,Eli Craig,1.0
+s8640,Chandrakant Kulkarni,1.0
+s8641,Frank Capra,0.2
+s8641,John Huston,0.2
+s8641,Hugh Stewart,0.2
+s8641,Roy Boulting,0.2
+s8641,Anthony Veiller,0.2
+s8642,David Soren,1.0
+s8643,Kevin Smith,1.0
+s8644,Hidetaka Inazuka,1.0
+s8646,Buz Wallick,1.0
+s8649,Gary Young,1.0
+s8650,Kim Nguyen,1.0
+s8651,Susan Lambert,0.5
+s8651,Stefan Moore,0.5
+s8652,James Toback,1.0
+s8653,Anurag Kashyap,1.0
+s8655,Benedict Andrews,1.0
+s8656,Paul Feig,1.0
+s8657,Michael Mazzola,1.0
+s8658,Chris Burkard,1.0
+s8659,Jonathan Glazer,1.0
+s8660,Erik Canuel,1.0
+s8661,John Ford,1.0
+s8662,Paul Andrew Williams,1.0
+s8663,Sanjay Patel,1.0
+s8664,Sherif Mandour,1.0
+s8665,Jason Reitman,1.0
+s8666,Pradeep Verma,1.0
+s8667,Mohamed Hamdy,1.0
+s8668,Mario Van Peebles,1.0
+s8669,James McTeigue,1.0
+s8671,Pete Travis,1.0
+s8672,Ram Gopal Varma,1.0
+s8673,Ashu Trikha,1.0
+s8674,Amanda Micheli,1.0
+s8675,Gurinder Chadha,1.0
+s8676,Brandon Dickerson,1.0
+s8677,David L.G. Hughes,1.0
+s8678,Harvey Lilley,1.0
+s8679,Gary Michael Schultz,1.0
+s8681,P.T. Kunju Muhammad,1.0
+s8682,Ganesh Kadam,1.0
+s8683,Yılmaz Erdoğan,1.0
+s8684,Kushal Srivastava,1.0
+s8686,Ed Lilly,1.0
+s8687,Bilal Lashari,1.0
+s8688,Param Gill,1.0
+s8689,Anu Menon,1.0
+s8690,Rob McKittrick,1.0
+s8692,Robin Swicord,1.0
+s8693,Marc Francis,0.5
+s8693,Max Pugh,0.5
+s8694,Alex Smith,0.5
+s8694,Andrew J. Smith,0.5
+s8695,Philip G. Atwell,1.0
+s8696,Faraz Haider,1.0
+s8697,Steven Spielberg,1.0
+s8698,John Michael McDonagh,1.0
+s8699,Hadi El Bagoury,1.0
+s8700,Jack Zagha Kababie,1.0
+s8702,Marina Zenovich,1.0
+s8703,Tiffanie Hsu,1.0
+s8704,Max Joseph,1.0
+s8705,Chris Stokes,1.0
+s8706,David Serrano,1.0
+s8707,Jeremiah Zagar,1.0
+s8708,Greg MacGillivray,1.0
+s8709,Alejandro Agresti,1.0
+s8710,Antoni Krauze,1.0
+s8712,Chi Fat Chan,1.0
+s8714,Ashish R. Mohan,1.0
+s8715,Stephen Donnelly,0.3333333333333333
+s8715,Olly Reid,0.3333333333333333
+s8715,Jun Falkenstein,0.3333333333333333
+s8716,Abel Ferrara,1.0
+s8717,Trevor Ryan,1.0
+s8718,Stanisław Różewicz,1.0
+s8719,Michael Fahey,1.0
+s8720,Huang Lei,1.0
+s8723,Robert Zemeckis,1.0
+s8724,Rebecca Harrison,1.0
+s8725,Josh Mendoza,1.0
+s8726,Rudy Soedjarwo,0.5
+s8726,Riri Riza,0.5
+s8728,Ritu Sarin,0.5
+s8728,Tenzing Sonam,0.5
+s8729,Heidi Brandenburg,0.5
+s8729,Mathew Orzel,0.5
+s8730,Marek Kanievska,1.0
+s8731,Scott Zabielski,1.0
+s8732,Noah Baumbach,1.0
+s8733,Paul Raschid,1.0
+s8734,Benjamin Turner,1.0
+s8735,Drew Stone,1.0
+s8736,Martin Scorsese,1.0
+s8738,Milla Harrison-Hansley,0.5
+s8738,Alicky Sussman,0.5
+s8739,Dhruv Dhawan,1.0
+s8740,Frank Capra,0.5
+s8740,Anatole Litvak,0.5
+s8743,Barry Sonnenfeld,1.0
+s8744,Paul Dano,1.0
+s8745,Morgan Matthews,1.0
+s8746,Mel Stuart,1.0
+s8747,Pascale Lamche,1.0
+s8749,John Duigan,1.0
+s8751,Debra Granik,1.0
+s8752,Zach Braff,1.0
+s8753,Theo Davies,1.0
+s8754,Adrian Murray,1.0
+s8755,Bart Freundlich,1.0
+s8757,Barak Goodman,1.0
+s8758,Oliver Stone,1.0
+s8760,Storm Theunissen,1.0
+s8761,David Guy Levy,1.0
+s8762,Yasir Nawaz,1.0
+s8763,Mikhil Musale,1.0
+s8764,John Huston,1.0
+s8765,Lawrence Kasdan,1.0
+s8766,Jovanka Vuckovic,0.25
+s8766,Annie Clark,0.25
+s8766,Roxanne Benjamin,0.25
+s8766,Karyn Kusama,0.25
+s8767,Rob Cohen,1.0
+s8768,Lee Tamahori,1.0
+s8769,Alfonso Cuarón,1.0
+s8770,N. Chandra,1.0
+s8771,Subhash Ghai,1.0
+s8772,Ksshitij Chaudhary,1.0
+s8773,Sangeeth Sivan,1.0
+s8774,Kedar Shinde,1.0
+s8775,Abu Bakr Shawky,1.0
+s8777,Christian De Vita,1.0
+s8778,Saratswadee Wongsomphet,1.0
+s8779,Saratswadee Wongsomphet,1.0
+s8780,Kirati Nakintanon,1.0
+s8782,Mark Risley,1.0
+s8783,Kevin Smith,1.0
+s8787,James Brown,1.0
+s8788,Kenny Young,1.0
+s8789,Ivona Juka,1.0
+s8790,Cathy Garcia-Molina,1.0
+s8791,Dennis Dugan,1.0
+s8792,Jason Reitman,1.0
+s8793,Mu Chu,1.0
+s8794,Raja Gosnell,1.0
+s8795,Mohamed Diab,1.0
+s8799,Chandra Prakash Dwivedi,1.0
+s8800,Avadhoot Gupte,1.0
+s8802,Majid Al Ansari,1.0
+s8803,David Fincher,1.0
+s8805,Ruben Fleischer,1.0
+s8806,Peter Hewitt,1.0
+s8807,Mozez Singh,1.0
